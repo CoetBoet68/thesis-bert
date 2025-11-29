@@ -3,7 +3,7 @@ from __future__ import annotations
 from fastapi import APIRouter, Depends, HTTPException, status
 
 from app.core.security import verify_api_key
-from app.models import InferenceRequest, InferenceResponse, ScoreItem
+from app.data_models import InferenceRequest, InferenceResponse, ScoreItem
 from app.services.model_loader import infer_labels
 
 router = APIRouter(

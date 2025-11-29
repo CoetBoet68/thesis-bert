@@ -5,7 +5,7 @@ from datetime import datetime
 from fastapi import APIRouter, Depends
 from app.core.security import verify_api_key
 from app.core.db import get_db_pool
-from app.models import TrainingExampleIn, TrainingExampleOut
+from app.data_models import TrainingExampleIn, TrainingExampleOut
 
 router = APIRouter(
     prefix="/training-examples",
