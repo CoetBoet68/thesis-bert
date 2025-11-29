@@ -34,6 +34,6 @@ jobs:
           file: ./api/Dockerfile
           push: true
           tags: |
-            ghcr.io/${{ steps.vars.outputs.owner_lc }}/thesis-api:main
-            ghcr.io/${{ steps.vars.outputs.owner_lc }}/thesis-api:v0.0.${{ github.run_number }}
-            ghcr.io/${{ steps.vars.outputs.owner_lc }}/thesis-api:sha-${{ steps.vars.outputs.short_sha }}
+            ghcr.io/${{ steps.vars.outputs.owner_lc }}/thesis-bert:main
+            ghcr.io/${{ steps.vars.outputs.owner_lc }}/thesis-bert:v0.0.${{ github.run_number }}
+            ghcr.io/${{ steps.vars.outputs.owner_lc }}/thesis-bert:sha-${{ steps.vars.outputs.short_sha }}
