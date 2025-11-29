@@ -1,0 +1,218 @@
+text,label
+leave feedback on pr #915 for org-beta/backend-service: ’nit: rename variable for clarity’!,github_action
+post a top comment on pr 508 in acme-inc/api-repo: 'benchmark results look good'!,github_action
+"Leave A Top-level Comment On Org-alpha/infra-scripts Pr #669: ""nit: Rename Variable For Clarity""…",github_action
+Retrieve The Comment Thread For Eng-606 With Expand,jira_context
+show the file server/handlers/users.py in acme-inc/infra-scripts at 9af3c1a…,github_context
+"post a top comment on pr 1021 in acme-inc/front-end-repo: ""document the new env vars""!",github_action
+list comments for ticket ops-303…,jira_context
+search jira for bugs mentioning auth failure,jira_context
+any conflicts on Thursday morning!,calendar_context
+List Single Events For Next Week Ordered By Start Time…,calendar_context
+list events on my calendar for next week…,calendar_context
+give me 10 results for query “slow query“ in OPS?,jira_context
+List Single Events For Next Week Ordered By Start Time?,calendar_context
+show issues in web where summary contains ”retry backoff”!,jira_context
+prs in acme-inc/infra-scripts ordered asc by created!,github_context
+open a new epic in web: ‘investigate /v1/rooms/{id} latency‘!,jira_action
+what meetings do i have today…,calendar_context
+open src/main.ts at head for company-x/infra-scripts,github_context
+show pr #1351 for org-alpha/infra-scripts,github_context
+show paged comments for qa-404 starting at 0…,jira_context
+comment on pr #527 in org-beta/api-repo: “guard against null here“,github_action
+Expanded Details For Items Matching ”oom”…,jira_context
+find tickets created between 2025-11-01 and 2025-11-10 that reference /healthz…,jira_context
+"delete the event ""engineering summit"" next week?",calendar_action
+fetch contents of .github/workflows/ci.yml from org-beta/front-end-repo,github_context
+list prs on org-beta/infra-scripts targeting develop,github_context
+what meetings do i have later today!,calendar_context
+Create Issue In Web With Summary ”investigate /v1/auth/login Latency”…,jira_action
+find bugs updated since 2025-11-01 mentioning retry backoff,jira_context
+open a new task in web: ‘fix oom on /v1/users‘…,jira_action
+"cancel ""platform sync"" on thursday at 11:00?",calendar_action
+show the file api/routes.py in org-beta/mobile-app at main,github_context
+what conclusions did we reach in the earlier conversation,historical_context
+list comments for ticket dev-505,jira_context
+Get Details For Pr #159 In Org-beta/backend-service,github_context
+remove the event ’bug bash’ on wednesday…,calendar_action
+Which Tickets Discuss The /v1/reports/export Endpoint?,jira_context
+what is on the team calendar next week…,calendar_context
+list events that mention ’release’!,calendar_context
+fetch first 50 comments for QA-404!,jira_context
+which tickets discuss the /healthz endpoint,jira_context
+"Return Issues Matching ”auth Failure” With Fields Assignee,labels",jira_context
+summarize past prompts related to api versioning,historical_context
+show the next 1:1,calendar_context
+Retrieve The Comment Thread For Proj-101 With Expand!,jira_context
+"create all-day event ""design review"" on 2025-10-20…",calendar_action
+which tickets discuss the /healthz endpoint?,jira_context
+list events that mention 'planning'…,calendar_context
+leave a comment on ticket ops-303: ‘reproduced in staging‘,jira_action
+List Task Issues Created Since 2025-11-01 With Text “rate Limit“!,jira_context
+create a recurring standup at 09:45 every weekday…,calendar_action
+"leave a top-level comment on org-beta/backend-service pr #1016: ""verify 429 handling on /v2/payments/charge""",github_action
+Display Src/main.ts From Company-x/api-repo Ref 9af3c1a,github_context
+file a Epic under WEB named ‘fix endpoint deprecation on /healthz‘,jira_action
+leave a comment on ticket QA-404: ”Blocked by missing credentials”,jira_action
+retrieve the comment thread for QA-404 with expand,jira_context
+post a top comment on pr 742 in org-alpha/mobile-app: ”document the new env vars”,github_action
+Show Prs In Company-x/api-repo Sorted By Updated?,github_context
+post a top comment on pr 743 in acme-inc/front-end-repo: “please add tests“…,github_action
+any conflicts on Thursday morning?,calendar_context
+list prs on acme-inc/api-repo targeting main,github_context
+What Is The Status Of Pr #1484 In Org-beta/api-repo…,github_context
+leave a top-level comment on company-x/api-repo pr #543: ”guard against null here”…,github_action
+what meetings do i have today!,calendar_context
+show events between 2025-11-12t00:00:00z and 2025-11-17t00:00:00z!,calendar_context
+add event “Team Sync“ from 2025-11-11T14:00:00Z to 2025-11-11T14:45:00Z with Dana?,calendar_action
+list prs on org-alpha/infra-scripts targeting release/1.2!,github_context
+file a bug under web named ‘fix endpoint deprecation on /healthz‘,jira_action
+get details for pr #1305 in company-x/api-repo!,github_context
+Retrieve The Comment Thread For Eng-606 With Expand?,jira_context
+give me the context from previous chats about incident response?,historical_context
+any conflicts on Friday morning!,calendar_context
+append comment to ops-303: ”blocked by missing credentials”,jira_action
+List Prs On Org-beta/api-repo Targeting Main?,github_context
+find tickets created between 2025-11-01 and 2025-11-10 that reference /v1/rooms/{id},jira_context
+find Epics updated since 2025-11-01 mentioning timeout…,jira_context
+add review comment to pr #907 on org-beta/api-repo: 'please add tests',github_action
+show the next 1:1?,calendar_context
+post a top comment on pr 792 in company-x/infra-scripts: ”verify 429 handling on /v2/payments/charge”,github_action
+what was my last meeting?,calendar_context
+show the file src/main.ts in org-beta/backend-service at v1.3.2…,github_context
+List Events On My Calendar For Tomorrow?,calendar_context
+"Post A Top Comment On Pr 507 In Org-beta/front-end-repo: ""document The New Env Vars""",github_action
+Who Reviewed Pr #1436 In Org-beta/mobile-app…,github_context
+find tickets created between 2025-11-01 and 2025-11-10 that reference /healthz,jira_context
+post a top comment on pr 133 in org-alpha/infra-scripts: ‘guard against null here‘,github_action
+"create a jira Bug in API titled ""document /v2/payments/charge responses""…",jira_action
+Open A New Epic In Api: 'fix Rate Limit On /v1/reports/export'?,jira_action
+What Meetings Do I Have Next Week…,calendar_context
+list comments for ticket QA-404?,jira_context
+what is on the team calendar next week,calendar_context
+open .github/workflows/ci.yml at main for acme-inc/api-repo?,github_context
+prs in company-x/infra-scripts ordered asc by created?,github_context
+"file a Story under API named ""investigate /v1/reports/export latency""",jira_action
+show paged comments for OPS-303 starting at 0?,jira_context
+delete the event “1:1 with manager“ next week,calendar_action
+which tickets discuss the /v1/reports/export endpoint!,jira_context
+"post a top comment on pr 921 in company-x/api-repo: ""please add tests""",github_action
+show pr #1406 for org-beta/api-repo?,github_context
+show comments on issue SEC-707 ordered by created,jira_context
+Add A Jira Ticket In Ops Called 'document /v1/users Responses'…,jira_action
+leave a top-level comment on org-beta/infra-scripts pr #49: ’please add tests’?,github_action
+open a new Bug in WEB: 'fix rate limit on /v1/reports/export'?,jira_action
+list story issues created since 2025-11-01 with text 'oom'!,jira_context
+show the file openapi.yaml in acme-inc/mobile-app at 9af3c1a?,github_context
+get latest comments for app-202?,jira_context
+Who Reviewed Pr #158 In Acme-inc/backend-service?,github_context
+leave a top-level comment on acme-inc/api-repo pr #1337: ’nit: rename variable for clarity’!,github_action
+post a comment on QA-404: 'Resolved after cache purge'?,jira_action
+"leave a top-level comment on acme-inc/api-repo pr #994: ""guard against null here""!",github_action
+Post A Top Comment On Pr 759 In Org-beta/infra-scripts: ’please Add Tests’,github_action
+add review comment to pr #573 on company-x/backend-service: ’nit: rename variable for clarity’,github_action
+List Events That Mention “retro“…,calendar_context
+what actions did we take after the last review?,historical_context
+find prs with head feature/ice-retry in company-x/backend-service,github_context
+Show Events In The Next 24 Hours?,calendar_context
+Fetch First 50 Comments For Ops-303…,jira_context
+open api/routes.py at v1.3.2 for org-beta/api-repo,github_context
+"add a jira ticket in OPS called ""investigate /v2/payments/charge latency""",jira_action
+create all-day event ’bug bash’ on 2025-10-20…,calendar_action
+list prs on company-x/infra-scripts targeting main,github_context
+"add review comment to pr #8 on org-alpha/api-repo: ""verify 429 handling on /v2/payments/charge""?",github_action
+Add A Comment To Issue Plat-808: ‘added Logs; Please Re-test‘…,jira_action
+Show Events Between 2025-11-10t00:00:00z And 2025-12-01t00:00:00z,calendar_context
+create a jira Story in API titled 'document /v1/reports/export responses',jira_action
+recap earlier decisions on code quality?,historical_context
+comment on pr #1101 in company-x/infra-scripts: “nit: rename variable for clarity“,github_action
+comment on jira issue PLAT-808 saying ”Blocked by missing credentials”!,jira_action
+"Show Issues In Plat Where Summary Contains ""null Pointer""?",jira_context
+display .github/workflows/ci.yml from org-beta/infra-scripts ref v1.3.2!,github_context
+What Was My Last Meeting?,calendar_context
+get latest comments for SEC-707,jira_context
+show issues in PLAT where summary contains ’endpoint deprecation’?,jira_context
+invite the qa team to a bug bash next Wednesday?,calendar_action
+what is the status of pr #184 in org-beta/infra-scripts…,github_context
+what conclusions did we reach in the earlier conversation…,historical_context
+File A Bug Under Plat Named 'investigate /v1/users Latency',jira_action
+What Meetings Do I Have Tomorrow!,calendar_context
+Display Readme.md From Org-beta/front-end-repo Ref Main,github_context
+List Bug Issues Created Since 2025-11-01 With Text ‘null Pointer‘…,jira_context
+create a recurring standup at 09:45 every weekday?,calendar_action
+when is sprint planning on thursday…,calendar_context
+prs in org-beta/api-repo ordered desc by created…,github_context
+summarize our prior discussion about incident response?,historical_context
+leave a comment on ticket QA-404: ‘Reproduced in staging‘,jira_action
+What Was My Last Meeting…,calendar_context
+list comments for ticket OPS-303,jira_context
+show events between 2025-11-12T00:00:00Z and 2025-11-17T00:00:00Z…,calendar_context
+Add A Comment To Issue Dev-505: ‘added Logs; Please Re-test‘,jira_action
+display .github/workflows/ci.yml from acme-inc/infra-scripts ref HEAD?,github_context
+who reviewed pr #47 in company-x/backend-service,github_context
+What Is On The Team Calendar Next Week,calendar_context
+Fetch First 50 Comments For Eng-606!,jira_context
+show paged comments for SEC-707 starting at 0…,jira_context
+List Prs On Acme-inc/mobile-app Targeting Main?,github_context
+add a jira ticket in API called ‘fix null pointer on /v1/rooms/{id}‘?,jira_action
+List Events That Mention ”retro”,calendar_context
+open a new epic in api: ”fix slow query on /healthz”!,jira_action
+Retrieve The Comment Thread For Plat-808 With Expand!,jira_context
+add a comment to issue app-202: ”cannot reproduce on latest build”,jira_action
+file a bug under ops named “document /v1/rooms/{id} responses“!,jira_action
+list events that mention “release“,calendar_context
+list single events for next week ordered by start time?,calendar_context
+create issue in ops with summary “document /v1/rooms/{id} responses“,jira_action
+"schedule ""Engineering Summit"" at 2025-11-11T14:00:00Z for 45 minutes?",calendar_action
+cancel ’sprint planning’ on thursday at 11:00…,calendar_action
+"delete the event ""design review"" next week",calendar_action
+create a 30 minute meeting with Morgan tomorrow afternoon?,calendar_action
+Append Comment To Plat-808: 'resolved After Cache Purge'!,jira_action
+When Is Sprint Planning On Thursday…,calendar_context
+cancel ’Sprint Planning’ on Thursday at 11:00,calendar_action
+what was my last meeting!,calendar_context
+Summarize Our Prior Discussion About Incident Response!,historical_context
+leave a comment on ticket QA-404: ”Cannot reproduce on latest build”,jira_action
+"create a jira epic in ops titled ""document /v2/payments/charge responses""…",jira_action
+add review comment to pr #886 on org-alpha/api-repo: ”follow-up: add e2e coverage”,github_action
+create issue in ops with summary ‘fix endpoint deprecation on /healthz‘?,jira_action
+Show The Next 1:1,calendar_context
+do i have any meetings with Riley this week?,calendar_context
+what is the status of pr #481 in org-beta/front-end-repo!,github_context
+Delete Event With Id Ev_123 From Primary…,calendar_action
+Recap Earlier Decisions On Incident Response?,historical_context
+Add Zoom Link To “1:1 With Manager“ On Friday At 11:00…,calendar_action
+post a comment on SEC-707: ‘Added logs; please re-test‘?,jira_action
+Cancel ’sprint Planning’ On Thursday At 11:00?,calendar_action
+fetch contents of api/routes.py from org-alpha/infra-scripts…,github_context
+Comment On Pr #398 In Acme-inc/infra-scripts: “please Add Tests“,github_action
+recap earlier decisions on incident response…,historical_context
+show pr #1286 for org-alpha/mobile-app,github_context
+leave feedback on pr #1381 for org-beta/mobile-app: ’verify 429 handling on /v2/payments/charge’?,github_action
+what meetings do i have tomorrow!,calendar_context
+"leave feedback on pr #1194 for org-beta/infra-scripts: ""nit: rename variable for clarity""…",github_action
+Show Paged Comments For Ops-303 Starting At 0…,jira_context
+add review comment to pr #1264 on org-alpha/backend-service: ’follow-up: add e2e coverage’,github_action
+What Is The Status Of Pr #7 In Acme-inc/api-repo…,github_context
+list single events for next week ordered by start time,calendar_context
+Show Prs In Acme-inc/backend-service Sorted By Updated?,github_context
+"return issues matching 'endpoint deprecation' with fields reporter,fixVersions…",jira_context
+Show The Next 1:1…,calendar_context
+List Events On My Calendar For Next Week?,calendar_context
+"schedule ""Design Review"" at 2025-11-11T14:00:00Z for 45 minutes",calendar_action
+do i have any meetings with Riley this week!,calendar_context
+Create A 30 Minute Meeting With Alex Tomorrow Afternoon,calendar_action
+What Meetings Do I Have This Week,calendar_context
+"leave a top-level comment on company-x/front-end-repo pr #18: ""guard against null here""",github_action
+Fetch First 50 Comments For App-202…,jira_context
+leave feedback on pr #481 for org-beta/api-repo: ’benchmark results look good’,github_action
+"open a new story in ops: ""document /v2/payments/charge responses""",jira_action
+show events in the next 24 hours!,calendar_context
+list open prs in company-x/api-repo,github_context
+"Create A Jira Task In Plat Titled ""investigate /v2/payments/charge Latency""",jira_action
+"add review comment to pr #861 on org-alpha/mobile-app: ""verify 429 handling on /v2/payments/charge""!",github_action
+post a top comment on pr 216 in org-alpha/backend-service: 'guard against null here',github_action
+display server/handlers/users.py from acme-inc/infra-scripts ref v1.3.2?,github_context
+Post A Comment On Proj-101: ‘reproduced In Staging‘!,jira_action
+get details for pr #1347 in acme-inc/backend-service!,github_context
+Create Issue In Plat With Summary 'investigate /healthz Latency'…,jira_action

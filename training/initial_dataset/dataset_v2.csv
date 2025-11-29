@@ -1,0 +1,201 @@
+text,label
+Summarize past notes on incident response,historical_context
+Schedule event 'Design Review' at 2025-11-11T14:00:00Z,calendar_action
+Open a new Epic in WEB: Fix auth failure on /v1/rooms/{id},jira_action
+Create a Jira Task in API titled 'Investigate /healthz latency',jira_action
+Add review comment to PR #220 on acme-inc/front-end-repo: Please verify /v2/payments/charge handling,github_action
+Summarize past notes on performance tuning,historical_context
+Post a top comment on PR #509 in org-beta/backend-service: Good work on /v1/auth/login,github_action
+Create a Jira Epic in WEB titled 'Investigate /v1/rooms/{id} latency',jira_action
+Create a Jira Task in PLAT titled 'Investigate /v1/reports/export latency',jira_action
+Summarize past notes on incident response,historical_context
+Find issues related to endpoint /v2/payments/charge created between 2025-11-01 and 2025-11-10,jira_context
+Show events between 2025-11-10T00:00:00Z and 2025-11-17T00:00:00Z for QA team,calendar_context
+Search Jira for Tasks mentioning timeout in API project,jira_context
+Find issues related to endpoint /healthz created between 2025-11-01 and 2025-11-10,jira_context
+Create a meeting with Dana tomorrow afternoon,calendar_action
+Add review comment to PR #672 on company-x/api-repo: Please verify /v1/rooms/{id} handling,github_action
+Post a top comment on PR #434 in org-alpha/api-repo: Good work on /v1/auth/login,github_action
+List open PRs in company-x/mobile-app sorted by created,github_context
+List open PRs in company-x/mobile-app sorted by created,github_context
+"Comment on PR #113 in company-x/front-end-repo: LGTM, consider adding tests",github_action
+Show events between 2025-11-10T00:00:00Z and 2025-11-17T00:00:00Z for QA team,calendar_context
+Create a Jira Bug in WEB titled 'Investigate /v1/auth/login latency',jira_action
+What meetings do I have this week?,calendar_context
+Comment on PR #447 in acme-inc/mobile-app: Nit: rename variable for clarity,github_action
+List comments for ticket OPS-303,jira_context
+Show file api/routes.py in acme-inc/front-end-repo at main,github_context
+Schedule event 'Sprint Planning' at 2025-11-11T14:00:00Z,calendar_action
+Add review comment to PR #107 on acme-inc/mobile-app: Please verify /healthz handling,github_action
+Create a meeting with Dana tomorrow afternoon,calendar_action
+Search Jira for Storys mentioning null pointer in PLAT project,jira_context
+Find commits touching /healthz in api-repo,github_context
+Create a Jira Epic in PLAT titled 'Investigate /healthz latency',jira_action
+Show events between 2025-11-10T00:00:00Z and 2025-11-17T00:00:00Z for QA team,calendar_context
+Create a Jira Story in PLAT titled 'Investigate /v2/payments/charge latency',jira_action
+Find issues related to endpoint /v1/users created between 2025-11-01 and 2025-11-10,jira_context
+Delete the event '1:1 with manager' next week,calendar_action
+Open a new Epic in OPS: Fix auth failure on /healthz,jira_action
+Show PR #427 for company-x/backend-service,github_context
+Schedule event 'Sprint Planning' at 2025-11-11T14:00:00Z,calendar_action
+Show PR #659 for acme-inc/infra-scripts,github_context
+Schedule event 'Sprint Planning' at 2025-11-11T14:00:00Z,calendar_action
+Show file openapi.yaml in company-x/mobile-app at main,github_context
+Search Jira for Bugs mentioning auth failure in API project,jira_context
+Comment on PR #490 in acme-inc/backend-service: Please document the API changes,github_action
+Create a meeting with Dana tomorrow afternoon,calendar_action
+File a Bug named 'Add monitoring to /healthz' under OPS,jira_action
+Comment on PR #760 in company-x/api-repo: Benchmark results look good,github_action
+Show historical context for migration to new CI,historical_context
+Do I have any conflicts on Friday morning?,calendar_context
+List events mentioning 'demo',calendar_context
+List comments for ticket DEV-505,jira_context
+Create a meeting with Alex tomorrow afternoon,calendar_action
+Post a top comment on PR #776 in org-beta/api-repo: Good work on /v1/users,github_action
+Do I have any conflicts on Friday morning?,calendar_context
+Create a meeting with Alex tomorrow afternoon,calendar_action
+Schedule event 'Design Review' at 2025-11-11T14:00:00Z,calendar_action
+Show events between 2025-11-10T00:00:00Z and 2025-11-17T00:00:00Z for Alex,calendar_context
+Schedule event 'Team Sync' at 2025-11-11T14:00:00Z,calendar_action
+What did we decide about authentication retries last month?,historical_context
+Create a meeting with Dana tomorrow afternoon,calendar_action
+Delete the event 'Bug Bash' next week,calendar_action
+Create a meeting with Alex tomorrow afternoon,calendar_action
+Search Jira for Tasks mentioning rate limit in PLAT project,jira_context
+What did we decide about deployment strategy last month?,historical_context
+What did we decide about authentication retries last month?,historical_context
+Open a new Bug in OPS: Fix timeout on /v1/rooms/{id},jira_action
+Show file openapi.yaml in org-alpha/api-repo at main,github_context
+Search Jira for Bugs mentioning timeout in OPS project,jira_context
+List open PRs in org-alpha/infra-scripts sorted by created,github_context
+Comment on PR #269 in company-x/mobile-app: Follow-up: add e2e coverage,github_action
+Show events between 2025-11-10T00:00:00Z and 2025-11-17T00:00:00Z for QA team,calendar_context
+Summarize past notes on API versioning,historical_context
+Schedule event 'Design Review' at 2025-11-11T14:00:00Z,calendar_action
+Show PR #396 for org-beta/backend-service,github_context
+Summarize past notes on incident response,historical_context
+Add review comment to PR #640 on company-x/front-end-repo: Please verify /v1/reports/export handling,github_action
+File a Bug named 'Add monitoring to /v1/users' under PLAT,jira_action
+What did we decide about deployment strategy last month?,historical_context
+Show PR #129 for org-beta/backend-service,github_context
+File a Bug named 'Add monitoring to /v1/reports/export' under API,jira_action
+Show file README.md in company-x/backend-service at main,github_context
+Search Jira for Epics mentioning endpoint deprecation in API project,jira_context
+List events mentioning 'retro',calendar_context
+Show events between 2025-11-10T00:00:00Z and 2025-11-17T00:00:00Z for Alex,calendar_context
+Open a new Bug in PLAT: Fix auth failure on /v1/auth/login,jira_action
+Search Jira for Storys mentioning null pointer in API project,jira_context
+Find issues related to endpoint /v2/payments/charge created between 2025-11-01 and 2025-11-10,jira_context
+Comment on PR #583 in org-beta/front-end-repo: Nit: rename variable for clarity,github_action
+What meetings do I have Friday?,calendar_context
+What did we decide about rate limits last month?,historical_context
+Add review comment to PR #211 on company-x/infra-scripts: Please verify /v1/rooms/{id} handling,github_action
+Show PR #133 for org-alpha/infra-scripts,github_context
+Create a Jira Task in API titled 'Investigate /v1/users latency',jira_action
+Show file src/main.ts in org-alpha/backend-service at main,github_context
+Open a new Story in WEB: Fix endpoint deprecation on /v2/payments/charge,jira_action
+List open PRs in org-beta/api-repo sorted by created,github_context
+List open PRs in acme-inc/infra-scripts sorted by created,github_context
+What meetings do I have next week?,calendar_context
+List comments for ticket APP-202,jira_context
+Show events between 2025-11-10T00:00:00Z and 2025-11-17T00:00:00Z for Alex,calendar_context
+Create a meeting with QA team tomorrow afternoon,calendar_action
+Summarize past notes on performance tuning,historical_context
+Comment on PR #488 in org-alpha/mobile-app: Follow-up: add e2e coverage,github_action
+Search Jira for Epics mentioning endpoint deprecation in OPS project,jira_context
+Show PR #363 for company-x/api-repo,github_context
+List comments for ticket PROJ-101,jira_context
+Search Jira for Tasks mentioning retry backoff in API project,jira_context
+Create a Jira Epic in OPS titled 'Investigate /healthz latency',jira_action
+List open PRs in org-beta/mobile-app sorted by created,github_context
+What did we decide about authentication retries last month?,historical_context
+Show historical context for migration to new CI,historical_context
+Search Jira for Bugs mentioning endpoint deprecation in OPS project,jira_context
+Open a new Story in API: Fix null pointer on /v1/auth/login,jira_action
+Show events between 2025-11-10T00:00:00Z and 2025-11-17T00:00:00Z for QA team,calendar_context
+Show events between 2025-11-10T00:00:00Z and 2025-11-17T00:00:00Z for Dana,calendar_context
+Summarize past notes on API versioning,historical_context
+Open a new Story in OPS: Fix timeout on /v1/auth/login,jira_action
+Create a Jira Bug in PLAT titled 'Investigate /v2/payments/charge latency',jira_action
+Comment on PR #103 in company-x/mobile-app: Benchmark results look good,github_action
+What did we decide about authentication retries last month?,historical_context
+What meetings do I have today?,calendar_context
+Find issues related to endpoint /v2/payments/charge created between 2025-11-01 and 2025-11-10,jira_context
+Show file api/routes.py in acme-inc/front-end-repo at main,github_context
+Find issues related to endpoint /v1/users created between 2025-11-01 and 2025-11-10,jira_context
+Search Jira for Tasks mentioning auth failure in OPS project,jira_context
+Find commits touching /v1/reports/export in backend-service,github_context
+Open a new Bug in OPS: Fix endpoint deprecation on /v1/rooms/{id},jira_action
+Show PR #25 for org-alpha/front-end-repo,github_context
+Search Jira for Epics mentioning rate limit in API project,jira_context
+File a Task named 'Add monitoring to /v1/auth/login' under PLAT,jira_action
+Comment on PR #37 in org-alpha/infra-scripts: Follow-up: add e2e coverage,github_action
+Do I have any conflicts on Friday morning?,calendar_context
+Create a Jira Task in OPS titled 'Investigate /v1/users latency',jira_action
+Comment on PR #504 in company-x/front-end-repo: Can we guard against null here?,github_action
+Delete the event '1:1 with manager' next week,calendar_action
+List events mentioning 'demo',calendar_context
+Add review comment to PR #496 on org-beta/front-end-repo: Please verify /v2/payments/charge handling,github_action
+Summarize past notes on performance tuning,historical_context
+Search Jira for Bugs mentioning retry backoff in OPS project,jira_context
+Comment on PR #96 in company-x/api-repo: Nit: rename variable for clarity,github_action
+Delete the event 'Bug Bash' next week,calendar_action
+List comments for ticket QA-404,jira_context
+List comments for ticket QA-404,jira_context
+Comment on PR #588 in acme-inc/mobile-app: Please document the API changes,github_action
+Find commits touching /v1/rooms/{id} in infra-scripts,github_context
+Post a top comment on PR #867 in org-alpha/front-end-repo: Good work on /v2/payments/charge,github_action
+Comment on PR #806 in acme-inc/backend-service: Can we guard against null here?,github_action
+List comments for ticket DEV-505,jira_context
+Find commits touching /v1/rooms/{id} in api-repo,github_context
+Show historical context for previous retros,historical_context
+List events mentioning '1:1',calendar_context
+Add review comment to PR #507 on org-beta/infra-scripts: Please verify /v2/payments/charge handling,github_action
+Comment on PR #77 in org-beta/front-end-repo: Nit: rename variable for clarity,github_action
+Add review comment to PR #860 on acme-inc/api-repo: Please verify /v2/payments/charge handling,github_action
+What did we decide about deployment strategy last month?,historical_context
+Schedule event 'Design Review' at 2025-11-11T14:00:00Z,calendar_action
+Show PR #131 for company-x/mobile-app,github_context
+Show file README.md in org-alpha/api-repo at main,github_context
+Search Jira for Tasks mentioning rate limit in OPS project,jira_context
+Create a Jira Story in WEB titled 'Investigate /v1/reports/export latency',jira_action
+Show events between 2025-11-10T00:00:00Z and 2025-11-17T00:00:00Z for Dana,calendar_context
+What did we decide about authentication retries last month?,historical_context
+Show PR #43 for org-beta/backend-service,github_context
+Delete the event 'Bug Bash' next week,calendar_action
+Create a Jira Epic in WEB titled 'Investigate /healthz latency',jira_action
+Create a meeting with Dana tomorrow afternoon,calendar_action
+Summarize past notes on API versioning,historical_context
+List open PRs in org-beta/api-repo sorted by created,github_context
+Show file README.md in org-alpha/front-end-repo at main,github_context
+List open PRs in acme-inc/api-repo sorted by created,github_context
+Add review comment to PR #91 on org-beta/api-repo: Please verify /v1/users handling,github_action
+Show historical context for migration to new CI,historical_context
+Delete the event 'Bug Bash' next week,calendar_action
+Summarize past notes on incident response,historical_context
+Delete the event '1:1 with manager' next week,calendar_action
+Show file openapi.yaml in org-alpha/api-repo at main,github_context
+Comment on PR #345 in org-alpha/infra-scripts: Can we guard against null here?,github_action
+Add review comment to PR #214 on company-x/front-end-repo: Please verify /v1/reports/export handling,github_action
+What meetings do I have tomorrow?,calendar_context
+List comments for ticket OPS-303,jira_context
+Create a Jira Epic in PLAT titled 'Investigate /v1/auth/login latency',jira_action
+Do I have any conflicts on Friday morning?,calendar_context
+Show file README.md in acme-inc/front-end-repo at main,github_context
+Do I have any conflicts on Friday morning?,calendar_context
+Find issues related to endpoint /v1/users created between 2025-11-01 and 2025-11-10,jira_context
+Create a meeting with Alex tomorrow afternoon,calendar_action
+Show PR #676 for org-alpha/infra-scripts,github_context
+Open a new Bug in API: Fix endpoint deprecation on /v1/reports/export,jira_action
+Create a Jira Task in WEB titled 'Investigate /v2/payments/charge latency',jira_action
+Open a new Epic in WEB: Fix endpoint deprecation on /healthz,jira_action
+List open PRs in company-x/infra-scripts sorted by created,github_context
+List open PRs in company-x/infra-scripts sorted by created,github_context
+List events mentioning 'planning',calendar_context
+Show historical context for migration to new CI,historical_context
+What did we decide about rate limits last month?,historical_context
+Find commits touching /v2/payments/charge in api-repo,github_context
+Post a top comment on PR #105 in org-beta/backend-service: Good work on /v1/reports/export,github_action
+Search Jira for Storys mentioning auth failure in WEB project,jira_context
+Create a Jira Bug in OPS titled 'Investigate /v1/reports/export latency',jira_action
+File a Task named 'Add monitoring to /healthz' under OPS,jira_action
