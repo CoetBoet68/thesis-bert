@@ -1,0 +1,10 @@
+boto3
+python-dotenv
+psycopg2-binary
+pandas
+numpy
+torch
+transformers
+datasets
+scikit-learn
+matplotlib

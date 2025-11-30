@@ -18,19 +18,19 @@ router = APIRouter(
 async def add_training_example(payload: TrainingExampleIn) -> TrainingExampleOut:
     pool = await get_db_pool()
 
-    created_at = payload.created_at or datetime.utcnow()
+    date_added = payload.created_at or datetime.utcnow()
 
     async with pool.acquire() as conn:
         row = await conn.fetchrow(
             """
-            INSERT INTO bert_training (text, label, source, created_at)
+            INSERT INTO bert_training (text, label, source, date_added)
             VALUES ($1, $2, $3, $4)
-            RETURNING id, text, label, source, created_at
+            RETURNING id, text, label, source, date_added
             """,
             payload.prompt,
             payload.label,
             payload.source,
-            created_at,
+            date_added,
         )
 
     return TrainingExampleOut(
@@ -38,5 +38,5 @@ async def add_training_example(payload: TrainingExampleIn) -> TrainingExampleOut
         prompt=row["text"],
         label=row["label"],
         source=row["source"],
-        created_at=row["created_at"],
+        created_at=row["date_added"],
     )
