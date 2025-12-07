@@ -1,14 +1,14 @@
-upload-dataset:
+upload:
 	python scripts/upload_dataset.py $(CSV)
 
 clear:
 	python scripts/clear.py
 
-list-models:
+list:
 	python scripts/list_models.py
 
-test-model:
+test:
 	python scripts/test_model.py
 
-train-intents:
+train:
 	python scripts/train_intents.py

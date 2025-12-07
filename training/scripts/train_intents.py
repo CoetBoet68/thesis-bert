@@ -35,8 +35,7 @@ LABELS = [
     "github_context",
     "github_action",
     "calendar_context",
-    "calendar_action",
-    "historical_context",
+    "calendar_action"
 ]
 LABEL2ID = {l: i for i, l in enumerate(LABELS)}
 ID2LABEL = {i: l for l, i in LABEL2ID.items()}
