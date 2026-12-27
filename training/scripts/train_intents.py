@@ -9,9 +9,8 @@ from datetime import datetime
 
 import pandas as pd
 import numpy as np
-import psycopg2
-from psycopg2.extras import RealDictCursor
 from dotenv import load_dotenv
+from reviewed import load_approved, model_files
 import boto3
 import torch
 from datasets import Dataset
@@ -54,38 +53,9 @@ def load_env():
     load_dotenv(ENV_PATH, override=True)
 
 
-def connect_pg():
-    return psycopg2.connect(
-        host=os.getenv("POSTGRES_HOST"),
-        port=int(os.getenv("POSTGRES_PORT")),
-        dbname=os.getenv("POSTGRES_DB"),
-        user=os.getenv("POSTGRES_USER"),
-        password=os.getenv("POSTGRES_PASSWORD"),
-    )
-
-
 def load_training_data():
-    conn = connect_pg()
-    try:
-        with conn.cursor(cursor_factory=RealDictCursor) as cur:
-            cur.execute("SELECT text, label FROM bert_training")
-            rows = cur.fetchall()
-    finally:
-        conn.close()
-    if not rows:
-        print("No rows in bert_training")
-        sys.exit(1)
-    df = pd.DataFrame(rows)
-    df["text"] = df["text"].astype(str).str.strip()
-    df["label"] = df["label"].astype(str).str.strip()
-    before = len(df)
-    df = df[df["label"].isin(LABELS)].copy()
-    after = len(df)
-    if after == 0:
-        print("All rows have unknown labels")
-        sys.exit(1)
-    if after < before:
-        print(f"Dropped {before - after} rows with unknown labels")
+    examples = load_approved()
+    df = pd.DataFrame([{"text": x.prompt, "label": x.label} for x in examples])
     df["labels"] = df["label"].map(LABEL2ID).astype("int64")
     return df
 
@@ -114,17 +84,14 @@ def upload_run_to_s3(run_dir: Path, run_name: str):
     if s3 is None:
         return
     bucket = os.getenv("SCW_S3_BUCKET")
-    prefix = os.getenv("SCW_S3_PREFIX").strip("/")
+    prefix = os.getenv("SCW_S3_PREFIX", "").strip("/")
     if not bucket:
         print("Missing SCW_S3_BUCKET")
         return
     base = f"{prefix}/{run_name}".strip("/")
-    for root, _, files in os.walk(run_dir):
-        for f in files:
-            p = Path(root) / f
-            rel = p.relative_to(run_dir)
-            key = f"{base}/{rel.as_posix()}"
-            s3.upload_file(str(p), bucket, key)
+    # Keep checkpoints, local reports, logs and training state private.
+    for path in model_files(run_dir):
+        s3.upload_file(str(path), bucket, f"{base}/{path.name}")
     print("Uploaded to S3")
 
 
@@ -381,6 +348,7 @@ def main():
         json.dump(
             {
                 "run_name": run_name,
+                "reviewed_dataset_sha256": os.environ["REVIEWED_SHA256"],
                 "model_alias": alias,
                 "base_model": model_name,
                 "created_at_utc": ts,
@@ -397,7 +365,8 @@ def main():
             indent=2,
         )
 
-    upload_run_to_s3(run_dir, run_name)
+    if "--upload" in sys.argv[1:]:
+        upload_run_to_s3(run_dir, run_name)
     print("Done")
 
 

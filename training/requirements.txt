@@ -8,3 +8,4 @@ transformers
 datasets
 scikit-learn
 matplotlib
+pydantic>=2.9,<3
