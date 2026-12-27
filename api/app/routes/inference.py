@@ -4,7 +4,7 @@ from fastapi import APIRouter, Depends, HTTPException, status
 
 from app.core.security import verify_api_key
 from app.data_models import InferenceRequest, InferenceResponse, ScoreItem
-from app.services.model_loader import infer_labels
+from app.services.model_loader import IntentInputTooLong, infer_labels
 
 router = APIRouter(
     prefix="/infer",
@@ -21,6 +21,12 @@ async def infer_endpoint(payload: InferenceRequest) -> InferenceResponse:
             detail="text must not be empty",
         )
 
-    prediction, scores_raw = infer_labels(payload.text, payload.top_k)
+    try:
+        prediction, scores_raw = infer_labels(payload.text, payload.top_k)
+    except IntentInputTooLong:
+        raise HTTPException(
+            status_code=422,
+            detail="intent input exceeds model token limit",
+        ) from None
     scores = [ScoreItem(**s) for s in scores_raw]
     return InferenceResponse(prediction=prediction, scores=scores)

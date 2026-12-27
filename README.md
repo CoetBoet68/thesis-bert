@@ -1,5 +1,9 @@
 # thesis-bert
 
+## Intent input size
+
+`POST /infer` accepts a complete request up to the loaded BERT checkpoint’s positional limit. The current model allows 512 tokens including the initial and final special tokens. An overlong request returns HTTP 422 with detail `intent input exceeds model token limit`. Ask the user to shorten the request before trying again. Classifying only the first part could lose a qualification or a change of destination.
+
 ## Reviewed training examples
 
 The authenticated `POST /training-examples` route records an unreviewed example. Each input consists of the trimmed prompt. The six supported labels cover Jira, GitHub and Calendar with a separate context and action intent for each provider. The timestamp columns use UTC. Naive times are read as UTC and offset times are converted before storage.

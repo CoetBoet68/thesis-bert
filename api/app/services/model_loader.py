@@ -129,12 +129,24 @@ def get_model() -> Tuple[Any, Any, Dict[int, str]]:
     return _MODEL, _TOKENIZER, _ID2LABEL  # type: ignore[return-value]
 
 
+class IntentInputTooLong(ValueError):
+    """The entire intent must fit, including tokenizer-added special tokens."""
+
+
 def infer_labels(text: str, top_k: int | None = None):
     import torch.nn.functional as F
 
     model, tokenizer, id2label = get_model()
 
-    inputs = tokenizer(text, return_tensors="pt", truncation=True, padding=True)
+    # Some tokenizers advertise an unlimited context. Allow one extra token as
+    # a sentinel so no truncated prompt can ever reach the classifier.
+    limit = model.config.max_position_embeddings
+    inputs = tokenizer(
+        text, return_tensors="pt", add_special_tokens=True,
+        truncation=True, max_length=limit + 1, padding=False,
+    )
+    if inputs["input_ids"].shape[-1] > limit:
+        raise IntentInputTooLong()
 
     if torch.cuda.is_available():
         inputs = {k: v.to("cuda") for k, v in inputs.items()}
