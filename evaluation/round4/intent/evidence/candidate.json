@@ -1,0 +1,13 @@
+{
+  "added": 5000,
+  "files": {
+    "config.json": "1205f032f835ab97d52c5d8ed1ee8940eeda44f1f687178a0f2dc67866f91cf6",
+    "model.safetensors": "d1c6518b922900203ca02497cb0f5a2f8f937d1119ad050bf69324b4181dea8b",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "tokenizer.json": "75185d67323b4060fc2c49e130c641614190768b3b12d55de6743ce3571a8f87",
+    "tokenizer_config.json": "e711904cac23112776b678356ccf702cf934babaa01125f698ac43bf9ad38e73",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "selected_epoch": 4,
+  "training_rows": 7805
+}

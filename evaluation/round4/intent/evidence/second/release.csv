@@ -1,0 +1,385 @@
+item,group,label,section,text
+b0-01-0,b0-01,jira_context,ordinary,Sven asked for a rundown of the tasks under CAT-836.
+b0-01-1,b0-01,jira_context,ordinary,Matteo asked for a rundown of the tasks under FIX-901.
+b0-01-2,b0-01,jira_context,ordinary,Esther asked for a rundown of the tasks under LOW-793.
+b0-01-3,b0-01,jira_context,ordinary,Sofia asked for a rundown of the tasks under KID-691.
+b0-02-0,b0-02,jira_context,ordinary,Remind me of the original request in Jira for message retention.
+b0-02-1,b0-02,jira_context,ordinary,Remind me of the original request in Jira for data quality.
+b0-02-2,b0-02,jira_context,ordinary,Remind me of the original request in Jira for street maps.
+b0-02-3,b0-02,jira_context,ordinary,Remind me of the original request in Jira for student funding.
+b0-03-0,b0-03,jira_context,ordinary,How long has CAT-836 been with the current assignee?
+b0-03-1,b0-03,jira_context,ordinary,How long has FIX-901 been with the current assignee?
+b0-03-2,b0-03,jira_context,ordinary,How long has LOW-793 been with the current assignee?
+b0-03-3,b0-03,jira_context,ordinary,How long has KID-691 been with the current assignee?
+b0-04-0,b0-04,jira_context,ordinary,Let me read the latest reply on Jira about message retention.
+b0-04-1,b0-04,jira_context,ordinary,Let me read the latest reply on Jira about data quality.
+b0-04-2,b0-04,jira_context,ordinary,Let me read the latest reply on Jira about street maps.
+b0-04-3,b0-04,jira_context,ordinary,Let me read the latest reply on Jira about student funding.
+b0-05-0,b0-05,jira_context,ordinary,Give me all bugs reported since Thursday.
+b0-05-1,b0-05,jira_context,ordinary,Give me all bugs reported since Monday.
+b0-05-2,b0-05,jira_context,ordinary,Give me all bugs reported since Tuesday.
+b0-05-3,b0-05,jira_context,ordinary,Give me all bugs reported since Friday.
+b0-06-0,b0-06,jira_context,ordinary,Did Sven claim the message retention story?
+b0-06-1,b0-06,jira_context,ordinary,Did Matteo claim the data quality story?
+b0-06-2,b0-06,jira_context,ordinary,Did Esther claim the street maps story?
+b0-06-3,b0-06,jira_context,ordinary,Did Sofia claim the student funding story?
+b0-07-0,b0-07,jira_context,ordinary,We're going into planning. Show me the open epics in Jira for Sven.
+b0-07-1,b0-07,jira_context,ordinary,We're going into planning. Show me the open epics in Jira for Matteo.
+b0-07-2,b0-07,jira_context,ordinary,We're going into planning. Show me the open epics in Jira for Esther.
+b0-07-3,b0-07,jira_context,ordinary,We're going into planning. Show me the open epics in Jira for Sofia.
+b0-08-0,b0-08,jira_context,ordinary,Which release is CAT-836 due for?
+b0-08-1,b0-08,jira_context,ordinary,Which release is FIX-901 due for?
+b0-08-2,b0-08,jira_context,ordinary,Which release is LOW-793 due for?
+b0-08-3,b0-08,jira_context,ordinary,Which release is KID-691 due for?
+b0-09-0,b0-09,jira_context,ordinary,Look for the ticket number for message retention.
+b0-09-1,b0-09,jira_context,ordinary,Look for the ticket number for data quality.
+b0-09-2,b0-09,jira_context,ordinary,Look for the ticket number for street maps.
+b0-09-3,b0-09,jira_context,ordinary,Look for the ticket number for student funding.
+b0-10-0,b0-10,jira_context,ordinary,Are the engineer's notes on CAT-836 still there?
+b0-10-1,b0-10,jira_context,ordinary,Are the engineer's notes on FIX-901 still there?
+b0-10-2,b0-10,jira_context,ordinary,Are the engineer's notes on LOW-793 still there?
+b0-10-3,b0-10,jira_context,ordinary,Are the engineer's notes on KID-691 still there?
+b0-11-0,b0-11,jira_context,ordinary,Does the sprint list a Jira item for message retention?
+b0-11-1,b0-11,jira_context,ordinary,Does the sprint list a Jira item for data quality?
+b0-11-2,b0-11,jira_context,ordinary,Does the sprint list a Jira item for street maps?
+b0-11-3,b0-11,jira_context,ordinary,Does the sprint list a Jira item for student funding?
+b0-12-0,b0-12,jira_context,ordinary,Was CAT-836 ever reopened?
+b0-12-1,b0-12,jira_context,ordinary,Was FIX-901 ever reopened?
+b0-12-2,b0-12,jira_context,ordinary,Was LOW-793 ever reopened?
+b0-12-3,b0-12,jira_context,ordinary,Was KID-691 ever reopened?
+b0-13-0,b0-13,jira_context,mixed,Locate the work item for PR #739 on our Jira board.
+b0-13-1,b0-13,jira_context,mixed,Locate the work item for PR #630 on our Jira board.
+b0-13-2,b0-13,jira_context,mixed,Locate the work item for PR #845 on our Jira board.
+b0-13-3,b0-13,jira_context,mixed,Locate the work item for PR #475 on our Jira board.
+b0-14-0,b0-14,jira_context,mixed,When did the ticket about missing events on Thursday arrive?
+b0-14-1,b0-14,jira_context,mixed,When did the ticket about missing events on Monday arrive?
+b0-14-2,b0-14,jira_context,mixed,When did the ticket about missing events on Tuesday arrive?
+b0-14-3,b0-14,jira_context,mixed,When did the ticket about missing events on Friday arrive?
+b0-15-0,b0-15,jira_context,mixed,What does CAT-836 say about inviting Sven to our call?
+b0-15-1,b0-15,jira_context,mixed,What does FIX-901 say about inviting Matteo to our call?
+b0-15-2,b0-15,jira_context,mixed,What does LOW-793 say about inviting Esther to our call?
+b0-15-3,b0-15,jira_context,mixed,What does KID-691 say about inviting Sofia to our call?
+b0-16-0,b0-16,jira_context,mixed,Can I read the Jira remarks from the GitHub team on message retention?
+b0-16-1,b0-16,jira_context,mixed,Can I read the Jira remarks from the GitHub team on data quality?
+b0-16-2,b0-16,jira_context,mixed,Can I read the Jira remarks from the GitHub team on street maps?
+b0-16-3,b0-16,jira_context,mixed,Can I read the Jira remarks from the GitHub team on student funding?
+b1-01-0,b1-01,jira_action,ordinary,Here's a new bug to log in Jira. The message retention page times out.
+b1-01-1,b1-01,jira_action,ordinary,Here's a new bug to log in Jira. The data quality page times out.
+b1-01-2,b1-01,jira_action,ordinary,Here's a new bug to log in Jira. The street maps page times out.
+b1-01-3,b1-01,jira_action,ordinary,Here's a new bug to log in Jira. The student funding page times out.
+b1-02-0,b1-02,jira_action,ordinary,"On CAT-836, can you add this detail as a comment? we can reproduce it."
+b1-02-1,b1-02,jira_action,ordinary,"On FIX-901, can you add this detail as a comment? it's good to go."
+b1-02-2,b1-02,jira_action,ordinary,"On LOW-793, can you add this detail as a comment? the results differ."
+b1-02-3,b1-02,jira_action,ordinary,"On KID-691, can you add this detail as a comment? we'll discuss it in person."
+b1-03-0,b1-03,jira_action,ordinary,Submit message retention to our Jira backlog as an epic.
+b1-03-1,b1-03,jira_action,ordinary,Submit data quality to our Jira backlog as an epic.
+b1-03-2,b1-03,jira_action,ordinary,Submit street maps to our Jira backlog as an epic.
+b1-03-3,b1-03,jira_action,ordinary,Submit student funding to our Jira backlog as an epic.
+b1-04-0,b1-04,jira_action,ordinary,Will you send 'we can reproduce it' as a reply under ticket CAT-836?
+b1-04-1,b1-04,jira_action,ordinary,Will you send 'it's good to go' as a reply under ticket FIX-901?
+b1-04-2,b1-04,jira_action,ordinary,Will you send 'the results differ' as a reply under ticket LOW-793?
+b1-04-3,b1-04,jira_action,ordinary,Will you send 'we'll discuss it in person' as a reply under ticket KID-691?
+b1-05-0,b1-05,jira_action,ordinary,Please get an issue started for the message retention fix.
+b1-05-1,b1-05,jira_action,ordinary,Please get an issue started for the data quality fix.
+b1-05-2,b1-05,jira_action,ordinary,Please get an issue started for the street maps fix.
+b1-05-3,b1-05,jira_action,ordinary,Please get an issue started for the student funding fix.
+b1-06-0,b1-06,jira_action,ordinary,Give me a new story in Jira for improving message retention.
+b1-06-1,b1-06,jira_action,ordinary,Give me a new story in Jira for improving data quality.
+b1-06-2,b1-06,jira_action,ordinary,Give me a new story in Jira for improving street maps.
+b1-06-3,b1-06,jira_action,ordinary,Give me a new story in Jira for improving student funding.
+b1-07-0,b1-07,jira_action,ordinary,A short update for the CAT-836 discussion please — we can reproduce it.
+b1-07-1,b1-07,jira_action,ordinary,A short update for the FIX-901 discussion please — it's good to go.
+b1-07-2,b1-07,jira_action,ordinary,A short update for the LOW-793 discussion please — the results differ.
+b1-07-3,b1-07,jira_action,ordinary,A short update for the KID-691 discussion please — we'll discuss it in person.
+b1-08-0,b1-08,jira_action,ordinary,Could you put together a task on Jira for Sven to review message retention?
+b1-08-1,b1-08,jira_action,ordinary,Could you put together a task on Jira for Matteo to review data quality?
+b1-08-2,b1-08,jira_action,ordinary,Could you put together a task on Jira for Esther to review street maps?
+b1-08-3,b1-08,jira_action,ordinary,Could you put together a task on Jira for Sofia to review student funding?
+b1-09-0,b1-09,jira_action,ordinary,Take 'we can reproduce it' and add it as a note against CAT-836.
+b1-09-1,b1-09,jira_action,ordinary,Take 'it's good to go' and add it as a note against FIX-901.
+b1-09-2,b1-09,jira_action,ordinary,Take 'the results differ' and add it as a note against LOW-793.
+b1-09-3,b1-09,jira_action,ordinary,Take 'we'll discuss it in person' and add it as a note against KID-691.
+b1-10-0,b1-10,jira_action,ordinary,Please enter message retention as a defect report in Jira.
+b1-10-1,b1-10,jira_action,ordinary,Please enter data quality as a defect report in Jira.
+b1-10-2,b1-10,jira_action,ordinary,Please enter street maps as a defect report in Jira.
+b1-10-3,b1-10,jira_action,ordinary,Please enter student funding as a defect report in Jira.
+b1-11-0,b1-11,jira_action,ordinary,File a ticket to check why message retention is slow.
+b1-11-1,b1-11,jira_action,ordinary,File a ticket to check why data quality is slow.
+b1-11-2,b1-11,jira_action,ordinary,File a ticket to check why street maps is slow.
+b1-11-3,b1-11,jira_action,ordinary,File a ticket to check why student funding is slow.
+b1-12-0,b1-12,jira_action,ordinary,Can you log 'we can reproduce it' as a response to Sven in CAT-836?
+b1-12-1,b1-12,jira_action,ordinary,Can you log 'it's good to go' as a response to Matteo in FIX-901?
+b1-12-2,b1-12,jira_action,ordinary,Can you log 'the results differ' as a response to Esther in LOW-793?
+b1-12-3,b1-12,jira_action,ordinary,Can you log 'we'll discuss it in person' as a response to Sofia in KID-691?
+b1-13-0,b1-13,jira_action,mixed,Add a task to Jira to prepare for the message retention check-in.
+b1-13-1,b1-13,jira_action,mixed,Add a task to Jira to prepare for the data quality check-in.
+b1-13-2,b1-13,jira_action,mixed,Add a task to Jira to prepare for the street maps check-in.
+b1-13-3,b1-13,jira_action,mixed,Add a task to Jira to prepare for the student funding check-in.
+b1-14-0,b1-14,jira_action,mixed,"On issue CAT-836, request a code review from Sven in a comment."
+b1-14-1,b1-14,jira_action,mixed,"On issue FIX-901, request a code review from Matteo in a comment."
+b1-14-2,b1-14,jira_action,mixed,"On issue LOW-793, request a code review from Esther in a comment."
+b1-14-3,b1-14,jira_action,mixed,"On issue KID-691, request a code review from Sofia in a comment."
+b1-15-0,b1-15,jira_action,mixed,Post 'meeting moved to Thursday' against ticket CAT-836.
+b1-15-1,b1-15,jira_action,mixed,Post 'meeting moved to Monday' against ticket FIX-901.
+b1-15-2,b1-15,jira_action,mixed,Post 'meeting moved to Tuesday' against ticket LOW-793.
+b1-15-3,b1-15,jira_action,mixed,Post 'meeting moved to Friday' against ticket KID-691.
+b1-16-0,b1-16,jira_action,mixed,Create a defect in Jira for PR #739.
+b1-16-1,b1-16,jira_action,mixed,Create a defect in Jira for PR #630.
+b1-16-2,b1-16,jira_action,mixed,Create a defect in Jira for PR #845.
+b1-16-3,b1-16,jira_action,mixed,Create a defect in Jira for PR #475.
+b2-01-0,b2-01,github_context,ordinary,Has the pull by Sven for port/wave passed review?
+b2-01-1,b2-01,github_context,ordinary,Has the pull by Matteo for wind/ace passed review?
+b2-01-2,b2-01,github_context,ordinary,Has the pull by Esther for mole/grain passed review?
+b2-01-3,b2-01,github_context,ordinary,Has the pull by Sofia for rain/hen passed review?
+b2-02-0,b2-02,github_context,ordinary,How far along is the review for PR 739?
+b2-02-1,b2-02,github_context,ordinary,How far along is the review for PR 630?
+b2-02-2,b2-02,github_context,ordinary,How far along is the review for PR 845?
+b2-02-3,b2-02,github_context,ordinary,How far along is the review for PR 475?
+b2-03-0,b2-03,github_context,ordinary,Is there a description for the message retention pull request?
+b2-03-1,b2-03,github_context,ordinary,Is there a description for the data quality pull request?
+b2-03-2,b2-03,github_context,ordinary,Is there a description for the street maps pull request?
+b2-03-3,b2-03,github_context,ordinary,Is there a description for the student funding pull request?
+b2-04-0,b2-04,github_context,ordinary,Can I get a list of the maintainers who weighed in on GitHub PR #739?
+b2-04-1,b2-04,github_context,ordinary,Can I get a list of the maintainers who weighed in on GitHub PR #630?
+b2-04-2,b2-04,github_context,ordinary,Can I get a list of the maintainers who weighed in on GitHub PR #845?
+b2-04-3,b2-04,github_context,ordinary,Can I get a list of the maintainers who weighed in on GitHub PR #475?
+b2-05-0,b2-05,github_context,ordinary,What was the feedback on my GitHub contribution to port/wave?
+b2-05-1,b2-05,github_context,ordinary,What was the feedback on my GitHub contribution to wind/ace?
+b2-05-2,b2-05,github_context,ordinary,What was the feedback on my GitHub contribution to mole/grain?
+b2-05-3,b2-05,github_context,ordinary,What was the feedback on my GitHub contribution to rain/hen?
+b2-06-0,b2-06,github_context,ordinary,Tell me which pull requests were closed on Thursday.
+b2-06-1,b2-06,github_context,ordinary,Tell me which pull requests were closed on Monday.
+b2-06-2,b2-06,github_context,ordinary,Tell me which pull requests were closed on Tuesday.
+b2-06-3,b2-06,github_context,ordinary,Tell me which pull requests were closed on Friday.
+b2-07-0,b2-07,github_context,ordinary,I've forgotten what PR 739 was meant to do.
+b2-07-1,b2-07,github_context,ordinary,I've forgotten what PR 630 was meant to do.
+b2-07-2,b2-07,github_context,ordinary,I've forgotten what PR 845 was meant to do.
+b2-07-3,b2-07,github_context,ordinary,I've forgotten what PR 475 was meant to do.
+b2-08-0,b2-08,github_context,ordinary,When can we merge pull request #739 in port/wave?
+b2-08-1,b2-08,github_context,ordinary,When can we merge pull request #630 in wind/ace?
+b2-08-2,b2-08,github_context,ordinary,When can we merge pull request #845 in mole/grain?
+b2-08-3,b2-08,github_context,ordinary,When can we merge pull request #475 in rain/hen?
+b2-09-0,b2-09,github_context,ordinary,Does the GitHub review thread include anything from Sven?
+b2-09-1,b2-09,github_context,ordinary,Does the GitHub review thread include anything from Matteo?
+b2-09-2,b2-09,github_context,ordinary,Does the GitHub review thread include anything from Esther?
+b2-09-3,b2-09,github_context,ordinary,Does the GitHub review thread include anything from Sofia?
+b2-10-0,b2-10,github_context,ordinary,Any changes waiting for sign off in the port/wave repo on GitHub?
+b2-10-1,b2-10,github_context,ordinary,Any changes waiting for sign off in the wind/ace repo on GitHub?
+b2-10-2,b2-10,github_context,ordinary,Any changes waiting for sign off in the mole/grain repo on GitHub?
+b2-10-3,b2-10,github_context,ordinary,Any changes waiting for sign off in the rain/hen repo on GitHub?
+b2-11-0,b2-11,github_context,ordinary,What was the latest reply under pull #739?
+b2-11-1,b2-11,github_context,ordinary,What was the latest reply under pull #630?
+b2-11-2,b2-11,github_context,ordinary,What was the latest reply under pull #845?
+b2-11-3,b2-11,github_context,ordinary,What was the latest reply under pull #475?
+b2-12-0,b2-12,github_context,ordinary,Take me through the PRs that are blocked for message retention.
+b2-12-1,b2-12,github_context,ordinary,Take me through the PRs that are blocked for data quality.
+b2-12-2,b2-12,github_context,ordinary,Take me through the PRs that are blocked for street maps.
+b2-12-3,b2-12,github_context,ordinary,Take me through the PRs that are blocked for student funding.
+b2-13-0,b2-13,github_context,mixed,Is there a link to the Jira task in PR 739?
+b2-13-1,b2-13,github_context,mixed,Is there a link to the Jira task in PR 630?
+b2-13-2,b2-13,github_context,mixed,Is there a link to the Jira task in PR 845?
+b2-13-3,b2-13,github_context,mixed,Is there a link to the Jira task in PR 475?
+b2-14-0,b2-14,github_context,mixed,Did anyone comment about a follow-up session on GitHub pull #739?
+b2-14-1,b2-14,github_context,mixed,Did anyone comment about a follow-up session on GitHub pull #630?
+b2-14-2,b2-14,github_context,mixed,Did anyone comment about a follow-up session on GitHub pull #845?
+b2-14-3,b2-14,github_context,mixed,Did anyone comment about a follow-up session on GitHub pull #475?
+b2-15-0,b2-15,github_context,mixed,Look up the pull request that closed CAT-836.
+b2-15-1,b2-15,github_context,mixed,Look up the pull request that closed FIX-901.
+b2-15-2,b2-15,github_context,mixed,Look up the pull request that closed LOW-793.
+b2-15-3,b2-15,github_context,mixed,Look up the pull request that closed KID-691.
+b2-16-0,b2-16,github_context,mixed,Show me GitHub reviews mentioning the calendar event message retention.
+b2-16-1,b2-16,github_context,mixed,Show me GitHub reviews mentioning the calendar event data quality.
+b2-16-2,b2-16,github_context,mixed,Show me GitHub reviews mentioning the calendar event street maps.
+b2-16-3,b2-16,github_context,mixed,Show me GitHub reviews mentioning the calendar event student funding.
+b3-01-0,b3-01,github_action,ordinary,Please pass this on in the PR #739 discussion — we can reproduce it.
+b3-01-1,b3-01,github_action,ordinary,Please pass this on in the PR #630 discussion — it's good to go.
+b3-01-2,b3-01,github_action,ordinary,Please pass this on in the PR #845 discussion — the results differ.
+b3-01-3,b3-01,github_action,ordinary,Please pass this on in the PR #475 discussion — we'll discuss it in person.
+b3-02-0,b3-02,github_action,ordinary,Post a reply in GitHub asking Sven to look at the new changes.
+b3-02-1,b3-02,github_action,ordinary,Post a reply in GitHub asking Matteo to look at the new changes.
+b3-02-2,b3-02,github_action,ordinary,Post a reply in GitHub asking Esther to look at the new changes.
+b3-02-3,b3-02,github_action,ordinary,Post a reply in GitHub asking Sofia to look at the new changes.
+b3-03-0,b3-03,github_action,ordinary,On pull request #739 please tell them 'we can reproduce it'.
+b3-03-1,b3-03,github_action,ordinary,On pull request #630 please tell them 'it's good to go'.
+b3-03-2,b3-03,github_action,ordinary,On pull request #845 please tell them 'the results differ'.
+b3-03-3,b3-03,github_action,ordinary,On pull request #475 please tell them 'we'll discuss it in person'.
+b3-04-0,b3-04,github_action,ordinary,Will you note on PR 739 that we can reproduce it?
+b3-04-1,b3-04,github_action,ordinary,Will you note on PR 630 that it's good to go?
+b3-04-2,b3-04,github_action,ordinary,Will you note on PR 845 that the results differ?
+b3-04-3,b3-04,github_action,ordinary,Will you note on PR 475 that we'll discuss it in person?
+b3-05-0,b3-05,github_action,ordinary,"For port/wave, leave a comment in the review thread of pull #739."
+b3-05-1,b3-05,github_action,ordinary,"For wind/ace, leave a comment in the review thread of pull #630."
+b3-05-2,b3-05,github_action,ordinary,"For mole/grain, leave a comment in the review thread of pull #845."
+b3-05-3,b3-05,github_action,ordinary,"For rain/hen, leave a comment in the review thread of pull #475."
+b3-06-0,b3-06,github_action,ordinary,Add my opinion about message retention to the GitHub pull discussion.
+b3-06-1,b3-06,github_action,ordinary,Add my opinion about data quality to the GitHub pull discussion.
+b3-06-2,b3-06,github_action,ordinary,Add my opinion about street maps to the GitHub pull discussion.
+b3-06-3,b3-06,github_action,ordinary,Add my opinion about student funding to the GitHub pull discussion.
+b3-07-0,b3-07,github_action,ordinary,"Under GitHub PR #739, remind Sven to rerun CI."
+b3-07-1,b3-07,github_action,ordinary,"Under GitHub PR #630, remind Matteo to rerun CI."
+b3-07-2,b3-07,github_action,ordinary,"Under GitHub PR #845, remind Esther to rerun CI."
+b3-07-3,b3-07,github_action,ordinary,"Under GitHub PR #475, remind Sofia to rerun CI."
+b3-08-0,b3-08,github_action,ordinary,I have a comment for pull request 739. Post 'we can reproduce it'.
+b3-08-1,b3-08,github_action,ordinary,I have a comment for pull request 630. Post 'it's good to go'.
+b3-08-2,b3-08,github_action,ordinary,I have a comment for pull request 845. Post 'the results differ'.
+b3-08-3,b3-08,github_action,ordinary,I have a comment for pull request 475. Post 'we'll discuss it in person'.
+b3-09-0,b3-09,github_action,ordinary,Answer the reviewer of PR 739 with 'we can reproduce it'.
+b3-09-1,b3-09,github_action,ordinary,Answer the reviewer of PR 630 with 'it's good to go'.
+b3-09-2,b3-09,github_action,ordinary,Answer the reviewer of PR 845 with 'the results differ'.
+b3-09-3,b3-09,github_action,ordinary,Answer the reviewer of PR 475 with 'we'll discuss it in person'.
+b3-10-0,b3-10,github_action,ordinary,Put my reply on GitHub for port/wave PR 739 saying 'we can reproduce it'.
+b3-10-1,b3-10,github_action,ordinary,Put my reply on GitHub for wind/ace PR 630 saying 'it's good to go'.
+b3-10-2,b3-10,github_action,ordinary,Put my reply on GitHub for mole/grain PR 845 saying 'the results differ'.
+b3-10-3,b3-10,github_action,ordinary,Put my reply on GitHub for rain/hen PR 475 saying 'we'll discuss it in person'.
+b3-11-0,b3-11,github_action,ordinary,Tell the author of PR #739 in a comment to wait for Sven.
+b3-11-1,b3-11,github_action,ordinary,Tell the author of PR #630 in a comment to wait for Matteo.
+b3-11-2,b3-11,github_action,ordinary,Tell the author of PR #845 in a comment to wait for Esther.
+b3-11-3,b3-11,github_action,ordinary,Tell the author of PR #475 in a comment to wait for Sofia.
+b3-12-0,b3-12,github_action,ordinary,Send this response under the pull request on port/wave — we can reproduce it.
+b3-12-1,b3-12,github_action,ordinary,Send this response under the pull request on wind/ace — it's good to go.
+b3-12-2,b3-12,github_action,ordinary,Send this response under the pull request on mole/grain — the results differ.
+b3-12-3,b3-12,github_action,ordinary,Send this response under the pull request on rain/hen — we'll discuss it in person.
+b3-13-0,b3-13,github_action,mixed,Put 'ticket CAT-836 is ready' in a comment on PR 739.
+b3-13-1,b3-13,github_action,mixed,Put 'ticket FIX-901 is ready' in a comment on PR 630.
+b3-13-2,b3-13,github_action,mixed,Put 'ticket LOW-793 is ready' in a comment on PR 845.
+b3-13-3,b3-13,github_action,mixed,Put 'ticket KID-691 is ready' in a comment on PR 475.
+b3-14-0,b3-14,github_action,mixed,Respond to PR 739 with a question about our next workshop.
+b3-14-1,b3-14,github_action,mixed,Respond to PR 630 with a question about our next workshop.
+b3-14-2,b3-14,github_action,mixed,Respond to PR 845 with a question about our next workshop.
+b3-14-3,b3-14,github_action,mixed,Respond to PR 475 with a question about our next workshop.
+b3-15-0,b3-15,github_action,mixed,"In a GitHub comment on port/wave, ask Sven when the event ends."
+b3-15-1,b3-15,github_action,mixed,"In a GitHub comment on wind/ace, ask Matteo when the event ends."
+b3-15-2,b3-15,github_action,mixed,"In a GitHub comment on mole/grain, ask Esther when the event ends."
+b3-15-3,b3-15,github_action,mixed,"In a GitHub comment on rain/hen, ask Sofia when the event ends."
+b3-16-0,b3-16,github_action,mixed,Publish 'file a Jira bug for message retention' on pull request 739.
+b3-16-1,b3-16,github_action,mixed,Publish 'file a Jira bug for data quality' on pull request 630.
+b3-16-2,b3-16,github_action,mixed,Publish 'file a Jira bug for street maps' on pull request 845.
+b3-16-3,b3-16,github_action,mixed,Publish 'file a Jira bug for student funding' on pull request 475.
+b4-01-0,b4-01,calendar_context,ordinary,"Before I take the train, is my diary empty on Thursday?"
+b4-01-1,b4-01,calendar_context,ordinary,"Before I take the train, is my diary empty on Monday?"
+b4-01-2,b4-01,calendar_context,ordinary,"Before I take the train, is my diary empty on Tuesday?"
+b4-01-3,b4-01,calendar_context,ordinary,"Before I take the train, is my diary empty on Friday?"
+b4-02-0,b4-02,calendar_context,ordinary,I need to know who's coming to our message retention briefing.
+b4-02-1,b4-02,calendar_context,ordinary,I need to know who's coming to our data quality briefing.
+b4-02-2,b4-02,calendar_context,ordinary,I need to know who's coming to our street maps briefing.
+b4-02-3,b4-02,calendar_context,ordinary,I need to know who's coming to our student funding briefing.
+b4-03-0,b4-03,calendar_context,ordinary,Can I see a gap of thirty minutes on Thursday?
+b4-03-1,b4-03,calendar_context,ordinary,Can I see a gap of thirty minutes on Monday?
+b4-03-2,b4-03,calendar_context,ordinary,Can I see a gap of thirty minutes on Tuesday?
+b4-03-3,b4-03,calendar_context,ordinary,Can I see a gap of thirty minutes on Friday?
+b4-04-0,b4-04,calendar_context,ordinary,What did I have booked over lunch on Thursday?
+b4-04-1,b4-04,calendar_context,ordinary,What did I have booked over lunch on Monday?
+b4-04-2,b4-04,calendar_context,ordinary,What did I have booked over lunch on Tuesday?
+b4-04-3,b4-04,calendar_context,ordinary,What did I have booked over lunch on Friday?
+b4-05-0,b4-05,calendar_context,ordinary,Has my meeting with Sven moved?
+b4-05-1,b4-05,calendar_context,ordinary,Has my meeting with Matteo moved?
+b4-05-2,b4-05,calendar_context,ordinary,Has my meeting with Esther moved?
+b4-05-3,b4-05,calendar_context,ordinary,Has my meeting with Sofia moved?
+b4-06-0,b4-06,calendar_context,ordinary,Look for an event containing message retention in the title.
+b4-06-1,b4-06,calendar_context,ordinary,Look for an event containing data quality in the title.
+b4-06-2,b4-06,calendar_context,ordinary,Look for an event containing street maps in the title.
+b4-06-3,b4-06,calendar_context,ordinary,Look for an event containing student funding in the title.
+b4-07-0,b4-07,calendar_context,ordinary,Any appointments inside the period from 07:15 until 09:20?
+b4-07-1,b4-07,calendar_context,ordinary,Any appointments inside the period from 10:40 until 11:55?
+b4-07-2,b4-07,calendar_context,ordinary,Any appointments inside the period from 12:45 until 14:30?
+b4-07-3,b4-07,calendar_context,ordinary,Any appointments inside the period from 15:45 until 17:25?
+b4-08-0,b4-08,calendar_context,ordinary,Tell me if 07:15 is already taken on Thursday.
+b4-08-1,b4-08,calendar_context,ordinary,Tell me if 10:40 is already taken on Monday.
+b4-08-2,b4-08,calendar_context,ordinary,Tell me if 12:45 is already taken on Tuesday.
+b4-08-3,b4-08,calendar_context,ordinary,Tell me if 15:45 is already taken on Friday.
+b4-09-0,b4-09,calendar_context,ordinary,What's the venue for this week's message retention review?
+b4-09-1,b4-09,calendar_context,ordinary,What's the venue for this week's data quality review?
+b4-09-2,b4-09,calendar_context,ordinary,What's the venue for this week's street maps review?
+b4-09-3,b4-09,calendar_context,ordinary,What's the venue for this week's student funding review?
+b4-10-0,b4-10,calendar_context,ordinary,Is there an invite from Sven for a quick chat?
+b4-10-1,b4-10,calendar_context,ordinary,Is there an invite from Matteo for a quick chat?
+b4-10-2,b4-10,calendar_context,ordinary,Is there an invite from Esther for a quick chat?
+b4-10-3,b4-10,calendar_context,ordinary,Is there an invite from Sofia for a quick chat?
+b4-11-0,b4-11,calendar_context,ordinary,Read off my agenda starting at 07:15.
+b4-11-1,b4-11,calendar_context,ordinary,Read off my agenda starting at 10:40.
+b4-11-2,b4-11,calendar_context,ordinary,Read off my agenda starting at 12:45.
+b4-11-3,b4-11,calendar_context,ordinary,Read off my agenda starting at 15:45.
+b4-12-0,b4-12,calendar_context,ordinary,Do my calls on Thursday include message retention?
+b4-12-1,b4-12,calendar_context,ordinary,Do my calls on Monday include data quality?
+b4-12-2,b4-12,calendar_context,ordinary,Do my calls on Tuesday include street maps?
+b4-12-3,b4-12,calendar_context,ordinary,Do my calls on Friday include student funding?
+b4-13-0,b4-13,calendar_context,mixed,Have I got a review of CAT-836 in my diary?
+b4-13-1,b4-13,calendar_context,mixed,Have I got a review of FIX-901 in my diary?
+b4-13-2,b4-13,calendar_context,mixed,Have I got a review of LOW-793 in my diary?
+b4-13-3,b4-13,calendar_context,mixed,Have I got a review of KID-691 in my diary?
+b4-14-0,b4-14,calendar_context,mixed,When is my next meeting about GitHub access for port/wave?
+b4-14-1,b4-14,calendar_context,mixed,When is my next meeting about GitHub access for wind/ace?
+b4-14-2,b4-14,calendar_context,mixed,When is my next meeting about GitHub access for mole/grain?
+b4-14-3,b4-14,calendar_context,mixed,When is my next meeting about GitHub access for rain/hen?
+b4-15-0,b4-15,calendar_context,mixed,How long is the Jira workshop on Thursday?
+b4-15-1,b4-15,calendar_context,mixed,How long is the Jira workshop on Monday?
+b4-15-2,b4-15,calendar_context,mixed,How long is the Jira workshop on Tuesday?
+b4-15-3,b4-15,calendar_context,mixed,How long is the Jira workshop on Friday?
+b4-16-0,b4-16,calendar_context,mixed,Is any time blocked in the calendar to review PR 739?
+b4-16-1,b4-16,calendar_context,mixed,Is any time blocked in the calendar to review PR 630?
+b4-16-2,b4-16,calendar_context,mixed,Is any time blocked in the calendar to review PR 845?
+b4-16-3,b4-16,calendar_context,mixed,Is any time blocked in the calendar to review PR 475?
+b5-01-0,b5-01,calendar_action,ordinary,I'll take any open time on Thursday for a chat with Sven. Please book it.
+b5-01-1,b5-01,calendar_action,ordinary,I'll take any open time on Monday for a chat with Matteo. Please book it.
+b5-01-2,b5-01,calendar_action,ordinary,I'll take any open time on Tuesday for a chat with Esther. Please book it.
+b5-01-3,b5-01,calendar_action,ordinary,I'll take any open time on Friday for a chat with Sofia. Please book it.
+b5-02-0,b5-02,calendar_action,ordinary,Could you add an appointment at 07:15 for the message retention review?
+b5-02-1,b5-02,calendar_action,ordinary,Could you add an appointment at 10:40 for the data quality review?
+b5-02-2,b5-02,calendar_action,ordinary,Could you add an appointment at 12:45 for the street maps review?
+b5-02-3,b5-02,calendar_action,ordinary,Could you add an appointment at 15:45 for the student funding review?
+b5-03-0,b5-03,calendar_action,ordinary,Send a calendar invitation to Sven for coffee on Thursday.
+b5-03-1,b5-03,calendar_action,ordinary,Send a calendar invitation to Matteo for coffee on Monday.
+b5-03-2,b5-03,calendar_action,ordinary,Send a calendar invitation to Esther for coffee on Tuesday.
+b5-03-3,b5-03,calendar_action,ordinary,Send a calendar invitation to Sofia for coffee on Friday.
+b5-04-0,b5-04,calendar_action,ordinary,Put a hold on my calendar for message retention sometime before 09:20.
+b5-04-1,b5-04,calendar_action,ordinary,Put a hold on my calendar for data quality sometime before 11:55.
+b5-04-2,b5-04,calendar_action,ordinary,Put a hold on my calendar for street maps sometime before 14:30.
+b5-04-3,b5-04,calendar_action,ordinary,Put a hold on my calendar for student funding sometime before 17:25.
+b5-05-0,b5-05,calendar_action,ordinary,"On Thursday, arrange the next catch-up in any available slot."
+b5-05-1,b5-05,calendar_action,ordinary,"On Monday, arrange the next catch-up in any available slot."
+b5-05-2,b5-05,calendar_action,ordinary,"On Tuesday, arrange the next catch-up in any available slot."
+b5-05-3,b5-05,calendar_action,ordinary,"On Friday, arrange the next catch-up in any available slot."
+b5-06-0,b5-06,calendar_action,ordinary,I want an hour blocked off for message retention whenever it fits.
+b5-06-1,b5-06,calendar_action,ordinary,I want an hour blocked off for data quality whenever it fits.
+b5-06-2,b5-06,calendar_action,ordinary,I want an hour blocked off for street maps whenever it fits.
+b5-06-3,b5-06,calendar_action,ordinary,I want an hour blocked off for student funding whenever it fits.
+b5-07-0,b5-07,calendar_action,ordinary,Make the message retention planning call happen at 07:15 on Thursday.
+b5-07-1,b5-07,calendar_action,ordinary,Make the data quality planning call happen at 10:40 on Monday.
+b5-07-2,b5-07,calendar_action,ordinary,Make the street maps planning call happen at 12:45 on Tuesday.
+b5-07-3,b5-07,calendar_action,ordinary,Make the student funding planning call happen at 15:45 on Friday.
+b5-08-0,b5-08,calendar_action,ordinary,Please put Sven in for a call when I have a gap.
+b5-08-1,b5-08,calendar_action,ordinary,Please put Matteo in for a call when I have a gap.
+b5-08-2,b5-08,calendar_action,ordinary,Please put Esther in for a call when I have a gap.
+b5-08-3,b5-08,calendar_action,ordinary,Please put Sofia in for a call when I have a gap.
+b5-09-0,b5-09,calendar_action,ordinary,Book the first slot on Thursday for our message retention catch-up.
+b5-09-1,b5-09,calendar_action,ordinary,Book the first slot on Monday for our data quality catch-up.
+b5-09-2,b5-09,calendar_action,ordinary,Book the first slot on Tuesday for our street maps catch-up.
+b5-09-3,b5-09,calendar_action,ordinary,Book the first slot on Friday for our student funding catch-up.
+b5-10-0,b5-10,calendar_action,ordinary,"Add a session with Sven to my schedule, time flexible."
+b5-10-1,b5-10,calendar_action,ordinary,"Add a session with Matteo to my schedule, time flexible."
+b5-10-2,b5-10,calendar_action,ordinary,"Add a session with Esther to my schedule, time flexible."
+b5-10-3,b5-10,calendar_action,ordinary,"Add a session with Sofia to my schedule, time flexible."
+b5-11-0,b5-11,calendar_action,ordinary,Can we get a calendar hold for message retention around 07:15?
+b5-11-1,b5-11,calendar_action,ordinary,Can we get a calendar hold for data quality around 10:40?
+b5-11-2,b5-11,calendar_action,ordinary,Can we get a calendar hold for street maps around 12:45?
+b5-11-3,b5-11,calendar_action,ordinary,Can we get a calendar hold for student funding around 15:45?
+b5-12-0,b5-12,calendar_action,ordinary,Pick any hour on Thursday and schedule our checkpoint.
+b5-12-1,b5-12,calendar_action,ordinary,Pick any hour on Monday and schedule our checkpoint.
+b5-12-2,b5-12,calendar_action,ordinary,Pick any hour on Tuesday and schedule our checkpoint.
+b5-12-3,b5-12,calendar_action,ordinary,Pick any hour on Friday and schedule our checkpoint.
+b5-13-0,b5-13,calendar_action,mixed,Set aside an hour to work through the issues in Jira on Thursday.
+b5-13-1,b5-13,calendar_action,mixed,Set aside an hour to work through the issues in Jira on Monday.
+b5-13-2,b5-13,calendar_action,mixed,Set aside an hour to work through the issues in Jira on Tuesday.
+b5-13-3,b5-13,calendar_action,mixed,Set aside an hour to work through the issues in Jira on Friday.
+b5-14-0,b5-14,calendar_action,mixed,Put a meeting called 'PR 739 review' on the team calendar.
+b5-14-1,b5-14,calendar_action,mixed,Put a meeting called 'PR 630 review' on the team calendar.
+b5-14-2,b5-14,calendar_action,mixed,Put a meeting called 'PR 845 review' on the team calendar.
+b5-14-3,b5-14,calendar_action,mixed,Put a meeting called 'PR 475 review' on the team calendar.
+b5-15-0,b5-15,calendar_action,mixed,Find a free slot after 09:20 and invite Sven to a Jira session.
+b5-15-1,b5-15,calendar_action,mixed,Find a free slot after 11:55 and invite Matteo to a Jira session.
+b5-15-2,b5-15,calendar_action,mixed,Find a free slot after 14:30 and invite Esther to a Jira session.
+b5-15-3,b5-15,calendar_action,mixed,Find a free slot after 17:25 and invite Sofia to a Jira session.
+b5-16-0,b5-16,calendar_action,mixed,Set up my next review meeting for ticket CAT-836.
+b5-16-1,b5-16,calendar_action,mixed,Set up my next review meeting for ticket FIX-901.
+b5-16-2,b5-16,calendar_action,mixed,Set up my next review meeting for ticket LOW-793.
+b5-16-3,b5-16,calendar_action,mixed,Set up my next review meeting for ticket KID-691.

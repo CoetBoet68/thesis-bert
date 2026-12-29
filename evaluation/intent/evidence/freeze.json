@@ -1,0 +1,13 @@
+{
+  "files": {
+    "audit.json": "b301ee212e6edf697d547b3f68a39061a9cbc50cb77b58a8e4bf73f72a359bf3",
+    "conflicts.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "near.csv": "f2dcd9d46fdfa3bf2f7ea947dcbc9f9575f18470984fea269f09b75d4b732917",
+    "repaired.csv": "900b21307edbbd5608d5136dc233d136bb19e85046a1e7efb77b9c5c37d17ac4",
+    "split.csv": "34d03cbc830bde3e46938f22ba47863e3a8c3e7a357344f09a2b670403150d41"
+  },
+  "seed": 31071,
+  "source_sha256": "145ffc0daeca0b5c12ba0b34ff60a916d7702fa390655bb0194ed55730a98688",
+  "split_code_sha256": "e8e1914992de444ea894bea567871d8aead8478acd58c538eb2a34777ac621d0",
+  "utc": "2026-12-27T02:00:42.482581+00:00"
+}

@@ -1,0 +1,289 @@
+item,group,label,text
+p0-01-0-0,p0-01,jira_context,I'm looking for the Jira item titled 'rail passes'.
+p0-01-0-1,p0-01,jira_action,I'm looking to file a Jira item titled 'rail passes'.
+p0-01-1-0,p0-01,jira_context,I'm looking for the Jira item titled 'activity audit'.
+p0-01-1-1,p0-01,jira_action,I'm looking to file a Jira item titled 'activity audit'.
+p0-01-2-0,p0-01,jira_context,I'm looking for the Jira item titled 'transport claims'.
+p0-01-2-1,p0-01,jira_action,I'm looking to file a Jira item titled 'transport claims'.
+p0-01-3-0,p0-01,jira_context,I'm looking for the Jira item titled 'new sensors'.
+p0-01-3-1,p0-01,jira_action,I'm looking to file a Jira item titled 'new sensors'.
+p0-02-0-0,p0-02,jira_context,Did we enter 'rail passes' as a bug?
+p0-02-0-1,p0-02,jira_action,Can you enter 'rail passes' as a bug?
+p0-02-1-0,p0-02,jira_context,Did we enter 'activity audit' as a bug?
+p0-02-1-1,p0-02,jira_action,Can you enter 'activity audit' as a bug?
+p0-02-2-0,p0-02,jira_context,Did we enter 'transport claims' as a bug?
+p0-02-2-1,p0-02,jira_action,Can you enter 'transport claims' as a bug?
+p0-02-3-0,p0-02,jira_context,Did we enter 'new sensors' as a bug?
+p0-02-3-1,p0-02,jira_action,Can you enter 'new sensors' as a bug?
+p0-03-0-0,p0-03,jira_context,Has anybody dropped 'we have a green light' into the comments on ARK-665 yet?
+p0-03-0-1,p0-03,jira_action,Drop 'we have a green light' into the comments on ARK-665 now please.
+p0-03-1-0,p0-03,jira_context,Has anybody dropped 'give us a heads up' into the comments on TAN-831 yet?
+p0-03-1-1,p0-03,jira_action,Drop 'give us a heads up' into the comments on TAN-831 now please.
+p0-03-2-0,p0-03,jira_context,Has anybody dropped 'another fix is coming' into the comments on SKY-796 yet?
+p0-03-2-1,p0-03,jira_action,Drop 'another fix is coming' into the comments on SKY-796 now please.
+p0-03-3-0,p0-03,jira_context,Has anybody dropped 'the output is wrong' into the comments on PIP-837 yet?
+p0-03-3-1,p0-03,jira_action,Drop 'the output is wrong' into the comments on PIP-837 now please.
+p0-04-0-0,p0-04,jira_context,Does the text 'send Ellis a meeting invite' appear under ARK-665?
+p0-04-0-1,p0-04,jira_action,Include the text 'send Ellis a meeting invite' under ARK-665 as a comment.
+p0-04-1-0,p0-04,jira_context,Does the text 'send Caspar a meeting invite' appear under TAN-831?
+p0-04-1-1,p0-04,jira_action,Include the text 'send Caspar a meeting invite' under TAN-831 as a comment.
+p0-04-2-0,p0-04,jira_context,Does the text 'send Helena a meeting invite' appear under SKY-796?
+p0-04-2-1,p0-04,jira_action,Include the text 'send Helena a meeting invite' under SKY-796 as a comment.
+p0-04-3-0,p0-04,jira_context,Does the text 'send Amal a meeting invite' appear under PIP-837?
+p0-04-3-1,p0-04,jira_action,Include the text 'send Amal a meeting invite' under PIP-837 as a comment.
+p0-05-0-0,p0-05,jira_context,"Re the work for rail passes, can you surface its issue in Jira?"
+p0-05-0-1,p0-05,jira_action,"Re the work for rail passes, can you submit an issue in Jira?"
+p0-05-1-0,p0-05,jira_context,"Re the work for activity audit, can you surface its issue in Jira?"
+p0-05-1-1,p0-05,jira_action,"Re the work for activity audit, can you submit an issue in Jira?"
+p0-05-2-0,p0-05,jira_context,"Re the work for transport claims, can you surface its issue in Jira?"
+p0-05-2-1,p0-05,jira_action,"Re the work for transport claims, can you submit an issue in Jira?"
+p0-05-3-0,p0-05,jira_context,"Re the work for new sensors, can you surface its issue in Jira?"
+p0-05-3-1,p0-05,jira_action,"Re the work for new sensors, can you submit an issue in Jira?"
+p0-06-0-0,p0-06,jira_context,Can you see 'we have a green light' in the issue tracker for ARK-665?
+p0-06-0-1,p0-06,jira_action,Can you record 'we have a green light' in the issue tracker for ARK-665?
+p0-06-1-0,p0-06,jira_context,Can you see 'give us a heads up' in the issue tracker for TAN-831?
+p0-06-1-1,p0-06,jira_action,Can you record 'give us a heads up' in the issue tracker for TAN-831?
+p0-06-2-0,p0-06,jira_context,Can you see 'another fix is coming' in the issue tracker for SKY-796?
+p0-06-2-1,p0-06,jira_action,Can you record 'another fix is coming' in the issue tracker for SKY-796?
+p0-06-3-0,p0-06,jira_context,Can you see 'the output is wrong' in the issue tracker for PIP-837?
+p0-06-3-1,p0-06,jira_action,Can you record 'the output is wrong' in the issue tracker for PIP-837?
+p0-07-0-0,p0-07,jira_context,I want to know whether ARK-665 has a note from Ellis.
+p0-07-0-1,p0-07,jira_action,I want ARK-665 to have a note saying 'we have a green light'.
+p0-07-1-0,p0-07,jira_context,I want to know whether TAN-831 has a note from Caspar.
+p0-07-1-1,p0-07,jira_action,I want TAN-831 to have a note saying 'give us a heads up'.
+p0-07-2-0,p0-07,jira_context,I want to know whether SKY-796 has a note from Helena.
+p0-07-2-1,p0-07,jira_action,I want SKY-796 to have a note saying 'another fix is coming'.
+p0-07-3-0,p0-07,jira_context,I want to know whether PIP-837 has a note from Amal.
+p0-07-3-1,p0-07,jira_action,I want PIP-837 to have a note saying 'the output is wrong'.
+p0-08-0-0,p0-08,jira_context,Check our Jira board for 'follow up PR 917'.
+p0-08-0-1,p0-08,jira_action,Put 'follow up PR 917' on our Jira board as a task.
+p0-08-1-0,p0-08,jira_context,Check our Jira board for 'follow up PR 504'.
+p0-08-1-1,p0-08,jira_action,Put 'follow up PR 504' on our Jira board as a task.
+p0-08-2-0,p0-08,jira_context,Check our Jira board for 'follow up PR 803'.
+p0-08-2-1,p0-08,jira_action,Put 'follow up PR 803' on our Jira board as a task.
+p0-08-3-0,p0-08,jira_context,Check our Jira board for 'follow up PR 364'.
+p0-08-3-1,p0-08,jira_action,Put 'follow up PR 364' on our Jira board as a task.
+p0-09-0-0,p0-09,jira_context,Does issue ARK-665 carry the message 'we have a green light'?
+p0-09-0-1,p0-09,jira_action,Update issue ARK-665 with the message 'we have a green light'.
+p0-09-1-0,p0-09,jira_context,Does issue TAN-831 carry the message 'give us a heads up'?
+p0-09-1-1,p0-09,jira_action,Update issue TAN-831 with the message 'give us a heads up'.
+p0-09-2-0,p0-09,jira_context,Does issue SKY-796 carry the message 'another fix is coming'?
+p0-09-2-1,p0-09,jira_action,Update issue SKY-796 with the message 'another fix is coming'.
+p0-09-3-0,p0-09,jira_context,Does issue PIP-837 carry the message 'the output is wrong'?
+p0-09-3-1,p0-09,jira_action,Update issue PIP-837 with the message 'the output is wrong'.
+p0-10-0-0,p0-10,jira_context,I need the Jira task that refers to sunrise/sky.
+p0-10-0-1,p0-10,jira_action,I need a new Jira task referring to sunrise/sky.
+p0-10-1-0,p0-10,jira_context,I need the Jira task that refers to mesa/point.
+p0-10-1-1,p0-10,jira_action,I need a new Jira task referring to mesa/point.
+p0-10-2-0,p0-10,jira_context,I need the Jira task that refers to cliff/zen.
+p0-10-2-1,p0-10,jira_action,I need a new Jira task referring to cliff/zen.
+p0-10-3-0,p0-10,jira_context,I need the Jira task that refers to plain/rose.
+p0-10-3-1,p0-10,jira_action,I need a new Jira task referring to plain/rose.
+p0-11-0-0,p0-11,jira_context,Is there a remark under ARK-665 about arranging a rail passes workshop?
+p0-11-0-1,p0-11,jira_action,Leave a remark under ARK-665 about arranging a rail passes workshop.
+p0-11-1-0,p0-11,jira_context,Is there a remark under TAN-831 about arranging a activity audit workshop?
+p0-11-1-1,p0-11,jira_action,Leave a remark under TAN-831 about arranging a activity audit workshop.
+p0-11-2-0,p0-11,jira_context,Is there a remark under SKY-796 about arranging a transport claims workshop?
+p0-11-2-1,p0-11,jira_action,Leave a remark under SKY-796 about arranging a transport claims workshop.
+p0-11-3-0,p0-11,jira_context,Is there a remark under PIP-837 about arranging a new sensors workshop?
+p0-11-3-1,p0-11,jira_action,Leave a remark under PIP-837 about arranging a new sensors workshop.
+p0-12-0-0,p0-12,jira_context,Which comment in ARK-665 suggests merging PR #917?
+p0-12-0-1,p0-12,jira_action,Post a comment in ARK-665 suggesting we merge PR #917.
+p0-12-1-0,p0-12,jira_context,Which comment in TAN-831 suggests merging PR #504?
+p0-12-1-1,p0-12,jira_action,Post a comment in TAN-831 suggesting we merge PR #504.
+p0-12-2-0,p0-12,jira_context,Which comment in SKY-796 suggests merging PR #803?
+p0-12-2-1,p0-12,jira_action,Post a comment in SKY-796 suggesting we merge PR #803.
+p0-12-3-0,p0-12,jira_context,Which comment in PIP-837 suggests merging PR #364?
+p0-12-3-1,p0-12,jira_action,Post a comment in PIP-837 suggesting we merge PR #364.
+p1-01-0-0,p1-01,github_context,Did my reply get through on GitHub pull #917?
+p1-01-0-1,p1-01,github_action,Send my reply 'we have a green light' through on GitHub pull #917.
+p1-01-1-0,p1-01,github_context,Did my reply get through on GitHub pull #504?
+p1-01-1-1,p1-01,github_action,Send my reply 'give us a heads up' through on GitHub pull #504.
+p1-01-2-0,p1-01,github_context,Did my reply get through on GitHub pull #803?
+p1-01-2-1,p1-01,github_action,Send my reply 'another fix is coming' through on GitHub pull #803.
+p1-01-3-0,p1-01,github_context,Did my reply get through on GitHub pull #364?
+p1-01-3-1,p1-01,github_action,Send my reply 'the output is wrong' through on GitHub pull #364.
+p1-02-0-0,p1-02,github_context,Can you find 'we have a green light' in the discussion of PR 917?
+p1-02-0-1,p1-02,github_action,Can you insert 'we have a green light' in the discussion of PR 917?
+p1-02-1-0,p1-02,github_context,Can you find 'give us a heads up' in the discussion of PR 504?
+p1-02-1-1,p1-02,github_action,Can you insert 'give us a heads up' in the discussion of PR 504?
+p1-02-2-0,p1-02,github_context,Can you find 'another fix is coming' in the discussion of PR 803?
+p1-02-2-1,p1-02,github_action,Can you insert 'another fix is coming' in the discussion of PR 803?
+p1-02-3-0,p1-02,github_context,Can you find 'the output is wrong' in the discussion of PR 364?
+p1-02-3-1,p1-02,github_action,Can you insert 'the output is wrong' in the discussion of PR 364?
+p1-03-0-0,p1-03,github_context,Did the reviewer comment on sunrise/sky PR 917 about our calendar?
+p1-03-0-1,p1-03,github_action,Comment on sunrise/sky PR 917 about our calendar.
+p1-03-1-0,p1-03,github_context,Did the reviewer comment on mesa/point PR 504 about our calendar?
+p1-03-1-1,p1-03,github_action,Comment on mesa/point PR 504 about our calendar.
+p1-03-2-0,p1-03,github_context,Did the reviewer comment on cliff/zen PR 803 about our calendar?
+p1-03-2-1,p1-03,github_action,Comment on cliff/zen PR 803 about our calendar.
+p1-03-3-0,p1-03,github_context,Did the reviewer comment on plain/rose PR 364 about our calendar?
+p1-03-3-1,p1-03,github_action,Comment on plain/rose PR 364 about our calendar.
+p1-04-0-0,p1-04,github_context,Does the note under pull request 917 mention ARK-665?
+p1-04-0-1,p1-04,github_action,In a note under pull request 917 mention ARK-665.
+p1-04-1-0,p1-04,github_context,Does the note under pull request 504 mention TAN-831?
+p1-04-1-1,p1-04,github_action,In a note under pull request 504 mention TAN-831.
+p1-04-2-0,p1-04,github_context,Does the note under pull request 803 mention SKY-796?
+p1-04-2-1,p1-04,github_action,In a note under pull request 803 mention SKY-796.
+p1-04-3-0,p1-04,github_context,Does the note under pull request 364 mention PIP-837?
+p1-04-3-1,p1-04,github_action,In a note under pull request 364 mention PIP-837.
+p1-05-0-0,p1-05,github_context,What does Ellis's comment on GitHub PR 917 say?
+p1-05-0-1,p1-05,github_action,Say 'we have a green light' in a comment on GitHub PR 917.
+p1-05-1-0,p1-05,github_context,What does Caspar's comment on GitHub PR 504 say?
+p1-05-1-1,p1-05,github_action,Say 'give us a heads up' in a comment on GitHub PR 504.
+p1-05-2-0,p1-05,github_context,What does Helena's comment on GitHub PR 803 say?
+p1-05-2-1,p1-05,github_action,Say 'another fix is coming' in a comment on GitHub PR 803.
+p1-05-3-0,p1-05,github_context,What does Amal's comment on GitHub PR 364 say?
+p1-05-3-1,p1-05,github_action,Say 'the output is wrong' in a comment on GitHub PR 364.
+p1-06-0-0,p1-06,github_context,Please bring up the review note 'we have a green light' in sunrise/sky on GitHub.
+p1-06-0-1,p1-06,github_action,Please submit the review note 'we have a green light' in sunrise/sky on GitHub.
+p1-06-1-0,p1-06,github_context,Please bring up the review note 'give us a heads up' in mesa/point on GitHub.
+p1-06-1-1,p1-06,github_action,Please submit the review note 'give us a heads up' in mesa/point on GitHub.
+p1-06-2-0,p1-06,github_context,Please bring up the review note 'another fix is coming' in cliff/zen on GitHub.
+p1-06-2-1,p1-06,github_action,Please submit the review note 'another fix is coming' in cliff/zen on GitHub.
+p1-06-3-0,p1-06,github_context,Please bring up the review note 'the output is wrong' in plain/rose on GitHub.
+p1-06-3-1,p1-06,github_action,Please submit the review note 'the output is wrong' in plain/rose on GitHub.
+p1-07-0-0,p1-07,github_context,Is someone asking for a meeting on pull request 917?
+p1-07-0-1,p1-07,github_action,Ask for a meeting on pull request 917.
+p1-07-1-0,p1-07,github_context,Is someone asking for a meeting on pull request 504?
+p1-07-1-1,p1-07,github_action,Ask for a meeting on pull request 504.
+p1-07-2-0,p1-07,github_context,Is someone asking for a meeting on pull request 803?
+p1-07-2-1,p1-07,github_action,Ask for a meeting on pull request 803.
+p1-07-3-0,p1-07,github_context,Is someone asking for a meeting on pull request 364?
+p1-07-3-1,p1-07,github_action,Ask for a meeting on pull request 364.
+p1-08-0-0,p1-08,github_context,Did we thank Ellis for the code on PR #917?
+p1-08-0-1,p1-08,github_action,Thank Ellis for the code in a reply on PR #917.
+p1-08-1-0,p1-08,github_context,Did we thank Caspar for the code on PR #504?
+p1-08-1-1,p1-08,github_action,Thank Caspar for the code in a reply on PR #504.
+p1-08-2-0,p1-08,github_context,Did we thank Helena for the code on PR #803?
+p1-08-2-1,p1-08,github_action,Thank Helena for the code in a reply on PR #803.
+p1-08-3-0,p1-08,github_context,Did we thank Amal for the code on PR #364?
+p1-08-3-1,p1-08,github_action,Thank Amal for the code in a reply on PR #364.
+p1-09-0-0,p1-09,github_context,Has a reminder about the Jira ticket appeared on GitHub PR 917?
+p1-09-0-1,p1-09,github_action,Leave a reminder about the Jira ticket on GitHub PR 917.
+p1-09-1-0,p1-09,github_context,Has a reminder about the Jira ticket appeared on GitHub PR 504?
+p1-09-1-1,p1-09,github_action,Leave a reminder about the Jira ticket on GitHub PR 504.
+p1-09-2-0,p1-09,github_context,Has a reminder about the Jira ticket appeared on GitHub PR 803?
+p1-09-2-1,p1-09,github_action,Leave a reminder about the Jira ticket on GitHub PR 803.
+p1-09-3-0,p1-09,github_context,Has a reminder about the Jira ticket appeared on GitHub PR 364?
+p1-09-3-1,p1-09,github_action,Leave a reminder about the Jira ticket on GitHub PR 364.
+p1-10-0-0,p1-10,github_context,Any response about rail passes in the pull request thread?
+p1-10-0-1,p1-10,github_action,Respond about rail passes in the pull request thread.
+p1-10-1-0,p1-10,github_context,Any response about activity audit in the pull request thread?
+p1-10-1-1,p1-10,github_action,Respond about activity audit in the pull request thread.
+p1-10-2-0,p1-10,github_context,Any response about transport claims in the pull request thread?
+p1-10-2-1,p1-10,github_action,Respond about transport claims in the pull request thread.
+p1-10-3-0,p1-10,github_context,Any response about new sensors in the pull request thread?
+p1-10-3-1,p1-10,github_action,Respond about new sensors in the pull request thread.
+p1-11-0-0,p1-11,github_context,Did Ellis write 'open a Jira issue' on PR 917?
+p1-11-0-1,p1-11,github_action,Write 'open a Jira issue' on PR 917.
+p1-11-1-0,p1-11,github_context,Did Caspar write 'open a Jira issue' on PR 504?
+p1-11-1-1,p1-11,github_action,Write 'open a Jira issue' on PR 504.
+p1-11-2-0,p1-11,github_context,Did Helena write 'open a Jira issue' on PR 803?
+p1-11-2-1,p1-11,github_action,Write 'open a Jira issue' on PR 803.
+p1-11-3-0,p1-11,github_context,Did Amal write 'open a Jira issue' on PR 364?
+p1-11-3-1,p1-11,github_action,Write 'open a Jira issue' on PR 364.
+p1-12-0-0,p1-12,github_context,Can you display the remark that says 'we have a green light' on pull request 917?
+p1-12-0-1,p1-12,github_action,Can you add the remark 'we have a green light' on pull request 917?
+p1-12-1-0,p1-12,github_context,Can you display the remark that says 'give us a heads up' on pull request 504?
+p1-12-1-1,p1-12,github_action,Can you add the remark 'give us a heads up' on pull request 504?
+p1-12-2-0,p1-12,github_context,Can you display the remark that says 'another fix is coming' on pull request 803?
+p1-12-2-1,p1-12,github_action,Can you add the remark 'another fix is coming' on pull request 803?
+p1-12-3-0,p1-12,github_context,Can you display the remark that says 'the output is wrong' on pull request 364?
+p1-12-3-1,p1-12,github_action,Can you add the remark 'the output is wrong' on pull request 364?
+p2-01-0-0,p2-01,calendar_context,Did I put a rail passes catch-up in my diary for next Saturday?
+p2-01-0-1,p2-01,calendar_action,Put a rail passes catch-up in my diary for next Saturday.
+p2-01-1-0,p2-01,calendar_context,Did I put a activity audit catch-up in my diary for next Sunday?
+p2-01-1-1,p2-01,calendar_action,Put a activity audit catch-up in my diary for next Sunday.
+p2-01-2-0,p2-01,calendar_context,Did I put a transport claims catch-up in my diary for Sunday?
+p2-01-2-1,p2-01,calendar_action,Put a transport claims catch-up in my diary for Sunday.
+p2-01-3-0,p2-01,calendar_context,Did I put a new sensors catch-up in my diary for Saturday?
+p2-01-3-1,p2-01,calendar_action,Put a new sensors catch-up in my diary for Saturday.
+p2-02-0-0,p2-02,calendar_context,Is my schedule blocked from 08:35 till 09:55?
+p2-02-0-1,p2-02,calendar_action,Block my schedule from 08:35 till 09:55.
+p2-02-1-0,p2-02,calendar_context,Is my schedule blocked from 10:25 till 12:20?
+p2-02-1-1,p2-02,calendar_action,Block my schedule from 10:25 till 12:20.
+p2-02-2-0,p2-02,calendar_context,Is my schedule blocked from 13:25 till 14:35?
+p2-02-2-1,p2-02,calendar_action,Block my schedule from 13:25 till 14:35.
+p2-02-3-0,p2-02,calendar_context,Is my schedule blocked from 15:50 till 16:55?
+p2-02-3-1,p2-02,calendar_action,Block my schedule from 15:50 till 16:55.
+p2-03-0-0,p2-03,calendar_context,Has an invitation to discuss PR 917 gone out yet?
+p2-03-0-1,p2-03,calendar_action,Send an invitation to discuss PR 917 when there's a free slot.
+p2-03-1-0,p2-03,calendar_context,Has an invitation to discuss PR 504 gone out yet?
+p2-03-1-1,p2-03,calendar_action,Send an invitation to discuss PR 504 when there's a free slot.
+p2-03-2-0,p2-03,calendar_context,Has an invitation to discuss PR 803 gone out yet?
+p2-03-2-1,p2-03,calendar_action,Send an invitation to discuss PR 803 when there's a free slot.
+p2-03-3-0,p2-03,calendar_context,Has an invitation to discuss PR 364 gone out yet?
+p2-03-3-1,p2-03,calendar_action,Send an invitation to discuss PR 364 when there's a free slot.
+p2-04-0-0,p2-04,calendar_context,Did the planning call on ARK-665 get a free slot?
+p2-04-0-1,p2-04,calendar_action,Give the planning call on ARK-665 the first free slot.
+p2-04-1-0,p2-04,calendar_context,Did the planning call on TAN-831 get a free slot?
+p2-04-1-1,p2-04,calendar_action,Give the planning call on TAN-831 the first free slot.
+p2-04-2-0,p2-04,calendar_context,Did the planning call on SKY-796 get a free slot?
+p2-04-2-1,p2-04,calendar_action,Give the planning call on SKY-796 the first free slot.
+p2-04-3-0,p2-04,calendar_context,Did the planning call on PIP-837 get a free slot?
+p2-04-3-1,p2-04,calendar_action,Give the planning call on PIP-837 the first free slot.
+p2-05-0-0,p2-05,calendar_context,Is some time set aside for Ellis on next Saturday?
+p2-05-0-1,p2-05,calendar_action,Set some time aside for Ellis on next Saturday.
+p2-05-1-0,p2-05,calendar_context,Is some time set aside for Caspar on next Sunday?
+p2-05-1-1,p2-05,calendar_action,Set some time aside for Caspar on next Sunday.
+p2-05-2-0,p2-05,calendar_context,Is some time set aside for Helena on Sunday?
+p2-05-2-1,p2-05,calendar_action,Set some time aside for Helena on Sunday.
+p2-05-3-0,p2-05,calendar_context,Is some time set aside for Amal on Saturday?
+p2-05-3-1,p2-05,calendar_action,Set some time aside for Amal on Saturday.
+p2-06-0-0,p2-06,calendar_context,Have we arranged anything about rail passes in the morning?
+p2-06-0-1,p2-06,calendar_action,Arrange a meeting about rail passes for any morning.
+p2-06-1-0,p2-06,calendar_context,Have we arranged anything about activity audit in the morning?
+p2-06-1-1,p2-06,calendar_action,Arrange a meeting about activity audit for any morning.
+p2-06-2-0,p2-06,calendar_context,Have we arranged anything about transport claims in the morning?
+p2-06-2-1,p2-06,calendar_action,Arrange a meeting about transport claims for any morning.
+p2-06-3-0,p2-06,calendar_context,Have we arranged anything about new sensors in the morning?
+p2-06-3-1,p2-06,calendar_action,Arrange a meeting about new sensors for any morning.
+p2-07-0-0,p2-07,calendar_context,Is the next opening for a rail passes meeting after 08:35?
+p2-07-0-1,p2-07,calendar_action,Book the next opening for a rail passes meeting after 08:35.
+p2-07-1-0,p2-07,calendar_context,Is the next opening for a activity audit meeting after 10:25?
+p2-07-1-1,p2-07,calendar_action,Book the next opening for a activity audit meeting after 10:25.
+p2-07-2-0,p2-07,calendar_context,Is the next opening for a transport claims meeting after 13:25?
+p2-07-2-1,p2-07,calendar_action,Book the next opening for a transport claims meeting after 13:25.
+p2-07-3-0,p2-07,calendar_context,Is the next opening for a new sensors meeting after 15:50?
+p2-07-3-1,p2-07,calendar_action,Book the next opening for a new sensors meeting after 15:50.
+p2-08-0-0,p2-08,calendar_context,When did we reserve the room for the Jira meeting next Saturday?
+p2-08-0-1,p2-08,calendar_action,Reserve time in my diary for the Jira meeting next Saturday.
+p2-08-1-0,p2-08,calendar_context,When did we reserve the room for the Jira meeting next Sunday?
+p2-08-1-1,p2-08,calendar_action,Reserve time in my diary for the Jira meeting next Sunday.
+p2-08-2-0,p2-08,calendar_context,When did we reserve the room for the Jira meeting Sunday?
+p2-08-2-1,p2-08,calendar_action,Reserve time in my diary for the Jira meeting Sunday.
+p2-08-3-0,p2-08,calendar_context,When did we reserve the room for the Jira meeting Saturday?
+p2-08-3-1,p2-08,calendar_action,Reserve time in my diary for the Jira meeting Saturday.
+p2-09-0-0,p2-09,calendar_context,Is there a rail passes check-in on the calendar before 09:55?
+p2-09-0-1,p2-09,calendar_action,Put a rail passes check-in on the calendar before 09:55.
+p2-09-1-0,p2-09,calendar_context,Is there a activity audit check-in on the calendar before 12:20?
+p2-09-1-1,p2-09,calendar_action,Put a activity audit check-in on the calendar before 12:20.
+p2-09-2-0,p2-09,calendar_context,Is there a transport claims check-in on the calendar before 14:35?
+p2-09-2-1,p2-09,calendar_action,Put a transport claims check-in on the calendar before 14:35.
+p2-09-3-0,p2-09,calendar_context,Is there a new sensors check-in on the calendar before 16:55?
+p2-09-3-1,p2-09,calendar_action,Put a new sensors check-in on the calendar before 16:55.
+p2-10-0-0,p2-10,calendar_context,Has a call about pull request 917 been scheduled?
+p2-10-0-1,p2-10,calendar_action,Get a call about pull request 917 scheduled whenever you can.
+p2-10-1-0,p2-10,calendar_context,Has a call about pull request 504 been scheduled?
+p2-10-1-1,p2-10,calendar_action,Get a call about pull request 504 scheduled whenever you can.
+p2-10-2-0,p2-10,calendar_context,Has a call about pull request 803 been scheduled?
+p2-10-2-1,p2-10,calendar_action,Get a call about pull request 803 scheduled whenever you can.
+p2-10-3-0,p2-10,calendar_context,Has a call about pull request 364 been scheduled?
+p2-10-3-1,p2-10,calendar_action,Get a call about pull request 364 scheduled whenever you can.
+p2-11-0-0,p2-11,calendar_context,What slots are free after 08:35 for the rail passes call?
+p2-11-0-1,p2-11,calendar_action,Use a free slot after 08:35 for the rail passes call.
+p2-11-1-0,p2-11,calendar_context,What slots are free after 10:25 for the activity audit call?
+p2-11-1-1,p2-11,calendar_action,Use a free slot after 10:25 for the activity audit call.
+p2-11-2-0,p2-11,calendar_context,What slots are free after 13:25 for the transport claims call?
+p2-11-2-1,p2-11,calendar_action,Use a free slot after 13:25 for the transport claims call.
+p2-11-3-0,p2-11,calendar_context,What slots are free after 15:50 for the new sensors call?
+p2-11-3-1,p2-11,calendar_action,Use a free slot after 15:50 for the new sensors call.
+p2-12-0-0,p2-12,calendar_context,Is there an event to go over the tasks for sunrise/sky?
+p2-12-0-1,p2-12,calendar_action,Add an event to go over the tasks for sunrise/sky.
+p2-12-1-0,p2-12,calendar_context,Is there an event to go over the tasks for mesa/point?
+p2-12-1-1,p2-12,calendar_action,Add an event to go over the tasks for mesa/point.
+p2-12-2-0,p2-12,calendar_context,Is there an event to go over the tasks for cliff/zen?
+p2-12-2-1,p2-12,calendar_action,Add an event to go over the tasks for cliff/zen.
+p2-12-3-0,p2-12,calendar_context,Is there an event to go over the tasks for plain/rose?
+p2-12-3-1,p2-12,calendar_action,Add an event to go over the tasks for plain/rose.

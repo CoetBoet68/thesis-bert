@@ -1,0 +1,79 @@
+{
+  "files": {
+    "augment.py": "c25e6dd19e94772a0513f114cc69b7264b825e44a2399dff98739257d48f46af",
+    "neural.py": "61cde9059799d28b87556dff2510ed52f7d155068f375ea926c4004664f418c8",
+    "training.txt": "a755c541ba790a4a32d4dc1af035da7fa3a412d890bce8a1ee9f00c9ec5ebddf"
+  },
+  "plan": {
+    "challenge_sha256": "22000b589db9a5281c5134b29a143e44bba352439a227e8e925e452d01ca1d39",
+    "count": 576,
+    "original_sha256": "34d03cbc830bde3e46938f22ba47863e3a8c3e7a357344f09a2b670403150d41",
+    "protocol_sha256": "cdb52073bb4ffdd97012b074d39fd2f6654572ea2dd7d6f781da15e6789ef252",
+    "recorded": "2026-12-27T11:21:24.922422+00:00",
+    "templates_sha256": "540e42ed38078b7ede76007453c58e36315708e3d2a13f32332aca9165a7ba7b"
+  },
+  "recorded": "2026-12-27T11:23:13.168829+00:00",
+  "rows": 30000,
+  "sha256": "409c9959560c7f2b4b1fec58f839ed15e5c18060e5ef2759a9cc13c499431034",
+  "sizes": {
+    "0": {
+      "groups": 0,
+      "labels": {}
+    },
+    "1000": {
+      "groups": 180,
+      "labels": {
+        "calendar_action": 166,
+        "calendar_context": 166,
+        "github_action": 167,
+        "github_context": 167,
+        "jira_action": 167,
+        "jira_context": 167
+      }
+    },
+    "5000": {
+      "groups": 180,
+      "labels": {
+        "calendar_action": 833,
+        "calendar_context": 833,
+        "github_action": 833,
+        "github_context": 833,
+        "jira_action": 834,
+        "jira_context": 834
+      }
+    },
+    "10000": {
+      "groups": 180,
+      "labels": {
+        "calendar_action": 1666,
+        "calendar_context": 1666,
+        "github_action": 1667,
+        "github_context": 1667,
+        "jira_action": 1667,
+        "jira_context": 1667
+      }
+    },
+    "15000": {
+      "groups": 180,
+      "labels": {
+        "calendar_action": 2500,
+        "calendar_context": 2500,
+        "github_action": 2500,
+        "github_context": 2500,
+        "jira_action": 2500,
+        "jira_context": 2500
+      }
+    },
+    "30000": {
+      "groups": 180,
+      "labels": {
+        "calendar_action": 5000,
+        "calendar_context": 5000,
+        "github_action": 5000,
+        "github_context": 5000,
+        "jira_action": 5000,
+        "jira_context": 5000
+      }
+    }
+  }
+}

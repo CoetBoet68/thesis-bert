@@ -1,0 +1,1296 @@
+{
+  "pairs": {
+    "fresh": {
+      "pairs": 144,
+      "read_correct": 42,
+      "write_correct": 63,
+      "read_to_action": 82,
+      "same_prediction": 94,
+      "both": 3,
+      "by_provider": [
+        3,
+        0,
+        0
+      ],
+      "joint_accuracy": {
+        "estimate": 0.020833333333333332,
+        "low": 0.0,
+        "high": 0.0625
+      }
+    },
+    "deployed": {
+      "pairs": 144,
+      "read_correct": 23,
+      "write_correct": 68,
+      "read_to_action": 108,
+      "same_prediction": 120,
+      "both": 2,
+      "by_provider": [
+        0,
+        0,
+        2
+      ],
+      "joint_accuracy": {
+        "estimate": 0.013888888888888888,
+        "low": 0.0,
+        "high": 0.041666666666666664
+      }
+    },
+    "augmented": {
+      "pairs": 144,
+      "read_correct": 111,
+      "write_correct": 117,
+      "read_to_action": 26,
+      "same_prediction": 34,
+      "both": 94,
+      "by_provider": [
+        31,
+        23,
+        40
+      ],
+      "joint_accuracy": {
+        "estimate": 0.6527777777777778,
+        "low": 0.5208333333333334,
+        "high": 0.7777777777777778
+      }
+    },
+    "focused": {
+      "pairs": 144,
+      "read_correct": 110,
+      "write_correct": 124,
+      "read_to_action": 24,
+      "same_prediction": 32,
+      "both": 98,
+      "by_provider": [
+        26,
+        32,
+        40
+      ],
+      "joint_accuracy": {
+        "estimate": 0.6805555555555556,
+        "low": 0.5277777777777778,
+        "high": 0.8194444444444445
+      }
+    }
+  },
+  "A": {
+    "fresh": {
+      "accuracy": {
+        "estimate": 0.53125,
+        "low": 0.4583333333333333,
+        "high": 0.6024305555555556
+      },
+      "macro_f1": {
+        "estimate": 0.5323104240265578,
+        "low": 0.45603667428105676,
+        "high": 0.6029063862036945
+      },
+      "classes": {
+        "jira_context": 0.6035502958579881,
+        "jira_action": 0.5243445692883895,
+        "github_context": 0.5355191256830601,
+        "github_action": 0.5227272727272727,
+        "calendar_context": 0.5444444444444444,
+        "calendar_action": 0.4632768361581921
+      },
+      "n": 576,
+      "correct": 306,
+      "confusion": [
+        [
+          51,
+          24,
+          15,
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          70,
+          8,
+          18,
+          0,
+          0
+        ],
+        [
+          15,
+          8,
+          49,
+          9,
+          15,
+          0
+        ],
+        [
+          0,
+          36,
+          14,
+          46,
+          0,
+          0
+        ],
+        [
+          5,
+          2,
+          0,
+          0,
+          49,
+          40
+        ],
+        [
+          2,
+          31,
+          1,
+          4,
+          17,
+          41
+        ]
+      ],
+      "read_to_action": 86,
+      "action_to_read": 42,
+      "switched_provider": 166,
+      "ordinary": {
+        "n": 432,
+        "correct": 243
+      },
+      "mixed": {
+        "n": 144,
+        "correct": 63
+      },
+      "high_confidence_errors": 105
+    },
+    "deployed": {
+      "accuracy": {
+        "estimate": 0.5920138888888888,
+        "low": 0.5243055555555556,
+        "high": 0.6614583333333334
+      },
+      "macro_f1": {
+        "estimate": 0.5906772846539893,
+        "low": 0.5179840606969983,
+        "high": 0.6608845381498992
+      },
+      "classes": {
+        "jira_context": 0.6836734693877551,
+        "jira_action": 0.5470085470085471,
+        "github_context": 0.5822784810126582,
+        "github_action": 0.6334841628959276,
+        "calendar_context": 0.5833333333333334,
+        "calendar_action": 0.5142857142857142
+      },
+      "n": 576,
+      "correct": 341,
+      "confusion": [
+        [
+          67,
+          19,
+          6,
+          0,
+          4,
+          0
+        ],
+        [
+          4,
+          64,
+          7,
+          21,
+          0,
+          0
+        ],
+        [
+          20,
+          8,
+          46,
+          22,
+          0,
+          0
+        ],
+        [
+          1,
+          22,
+          3,
+          70,
+          0,
+          0
+        ],
+        [
+          7,
+          3,
+          0,
+          3,
+          49,
+          34
+        ],
+        [
+          1,
+          22,
+          0,
+          9,
+          19,
+          45
+        ]
+      ],
+      "read_to_action": 89,
+      "action_to_read": 35,
+      "switched_provider": 134,
+      "ordinary": {
+        "n": 432,
+        "correct": 277
+      },
+      "mixed": {
+        "n": 144,
+        "correct": 64
+      },
+      "high_confidence_errors": 23
+    },
+    "augmented": {
+      "accuracy": {
+        "estimate": 0.8784722222222222,
+        "low": 0.8315972222222222,
+        "high": 0.921875
+      },
+      "macro_f1": {
+        "estimate": 0.8770408216966269,
+        "low": 0.8287202840322149,
+        "high": 0.9211668214055535
+      },
+      "classes": {
+        "jira_context": 0.8449197860962567,
+        "jira_action": 0.8156424581005587,
+        "github_context": 0.9025641025641026,
+        "github_action": 0.9029126213592233,
+        "calendar_context": 0.9073170731707317,
+        "calendar_action": 0.8888888888888888
+      },
+      "n": 576,
+      "correct": 506,
+      "confusion": [
+        [
+          79,
+          4,
+          9,
+          0,
+          4,
+          0
+        ],
+        [
+          9,
+          73,
+          0,
+          13,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          88,
+          4,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          93,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          93,
+          3
+        ],
+        [
+          3,
+          5,
+          0,
+          0,
+          8,
+          80
+        ]
+      ],
+      "read_to_action": 11,
+      "action_to_read": 22,
+      "switched_provider": 40,
+      "ordinary": {
+        "n": 432,
+        "correct": 403
+      },
+      "mixed": {
+        "n": 144,
+        "correct": 103
+      },
+      "high_confidence_errors": 41
+    },
+    "focused": {
+      "accuracy": {
+        "estimate": 0.9322916666666666,
+        "low": 0.8923611111111112,
+        "high": 0.9670138888888888
+      },
+      "macro_f1": {
+        "estimate": 0.931706761526486,
+        "low": 0.8907896138911046,
+        "high": 0.9666910343338785
+      },
+      "classes": {
+        "jira_context": 0.896551724137931,
+        "jira_action": 0.9398907103825137,
+        "github_context": 0.9387755102040817,
+        "github_action": 0.9411764705882353,
+        "calendar_context": 0.92,
+        "calendar_action": 0.9538461538461539
+      },
+      "n": 576,
+      "correct": 537,
+      "confusion": [
+        [
+          78,
+          0,
+          8,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          86,
+          0,
+          8,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          92,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          96,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          92,
+          4
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          93
+        ]
+      ],
+      "read_to_action": 8,
+      "action_to_read": 2,
+      "switched_provider": 29,
+      "ordinary": {
+        "n": 432,
+        "correct": 417
+      },
+      "mixed": {
+        "n": 144,
+        "correct": 120
+      },
+      "high_confidence_errors": 28
+    },
+    "matched": {
+      "accuracy": {
+        "estimate": 0.5208333333333334,
+        "low": 0.4513888888888889,
+        "high": 0.5903211805555549
+      },
+      "macro_f1": {
+        "estimate": 0.5173241817225679,
+        "low": 0.4414866243514091,
+        "high": 0.589498887516763
+      },
+      "classes": {
+        "jira_context": 0.5862068965517241,
+        "jira_action": 0.5436241610738255,
+        "github_context": 0.5176470588235295,
+        "github_action": 0.4774193548387097,
+        "calendar_context": 0.5333333333333333,
+        "calendar_action": 0.44571428571428573
+      },
+      "n": 576,
+      "correct": 300,
+      "confusion": [
+        [
+          51,
+          25,
+          13,
+          3,
+          4,
+          0
+        ],
+        [
+          0,
+          81,
+          5,
+          10,
+          0,
+          0
+        ],
+        [
+          17,
+          10,
+          44,
+          9,
+          16,
+          0
+        ],
+        [
+          0,
+          47,
+          12,
+          37,
+          0,
+          0
+        ],
+        [
+          6,
+          2,
+          0,
+          0,
+          48,
+          40
+        ],
+        [
+          4,
+          37,
+          0,
+          0,
+          16,
+          39
+        ]
+      ],
+      "read_to_action": 89,
+      "action_to_read": 37,
+      "switched_provider": 174,
+      "ordinary": {
+        "n": 432,
+        "correct": 245
+      },
+      "mixed": {
+        "n": 144,
+        "correct": 55
+      },
+      "high_confidence_errors": 153
+    }
+  },
+  "A_effects": {
+    "focused_minus_fresh": {
+      "estimate": 0.3993963374999282,
+      "low": 0.31820592904716205,
+      "high": 0.4823421385999124
+    },
+    "focused_minus_deployed": {
+      "estimate": 0.34102947687249674,
+      "low": 0.25879075918693323,
+      "high": 0.4248427290358562
+    },
+    "focused_minus_augmented": {
+      "estimate": 0.05466593982985912,
+      "low": 0.012632979361030458,
+      "high": 0.09822284362727693
+    },
+    "augmented_minus_matched": {
+      "estimate": 0.359716639974059,
+      "low": 0.28028838306260007,
+      "high": 0.4406083319256161
+    }
+  },
+  "B": {
+    "fresh": {
+      "accuracy": {
+        "estimate": 0.4869791666666667,
+        "low": 0.3984375,
+        "high": 0.5755208333333334
+      },
+      "macro_f1": {
+        "estimate": 0.4782165075184556,
+        "low": 0.38416818396717123,
+        "high": 0.5651857262694607
+      },
+      "classes": {
+        "jira_context": 0.3125,
+        "jira_action": 0.4489795918367347,
+        "github_context": 0.4462809917355372,
+        "github_action": 0.676923076923077,
+        "calendar_context": 0.5846153846153846,
+        "calendar_action": 0.4
+      },
+      "n": 384,
+      "correct": 187,
+      "confusion": [
+        [
+          15,
+          24,
+          14,
+          1,
+          10,
+          0
+        ],
+        [
+          4,
+          44,
+          2,
+          14,
+          0,
+          0
+        ],
+        [
+          6,
+          12,
+          27,
+          7,
+          12,
+          0
+        ],
+        [
+          0,
+          18,
+          2,
+          44,
+          0,
+          0
+        ],
+        [
+          7,
+          1,
+          6,
+          0,
+          38,
+          12
+        ],
+        [
+          0,
+          33,
+          6,
+          0,
+          6,
+          19
+        ]
+      ],
+      "read_to_action": 57,
+      "action_to_read": 20,
+      "switched_provider": 142,
+      "ordinary": {
+        "n": 288,
+        "correct": 153
+      },
+      "mixed": {
+        "n": 96,
+        "correct": 34
+      },
+      "high_confidence_errors": 55
+    },
+    "deployed": {
+      "accuracy": {
+        "estimate": 0.5651041666666666,
+        "low": 0.4869791666666667,
+        "high": 0.6432291666666666
+      },
+      "macro_f1": {
+        "estimate": 0.5513789058551151,
+        "low": 0.46267548591921837,
+        "high": 0.6346506063228646
+      },
+      "classes": {
+        "jira_context": 0.5084745762711864,
+        "jira_action": 0.5868263473053892,
+        "github_context": 0.3368421052631579,
+        "github_action": 0.6625,
+        "calendar_context": 0.5714285714285714,
+        "calendar_action": 0.6422018348623854
+      },
+      "n": 384,
+      "correct": 217,
+      "confusion": [
+        [
+          30,
+          20,
+          4,
+          6,
+          4,
+          0
+        ],
+        [
+          3,
+          49,
+          3,
+          9,
+          0,
+          0
+        ],
+        [
+          15,
+          17,
+          16,
+          12,
+          4,
+          0
+        ],
+        [
+          0,
+          11,
+          0,
+          53,
+          0,
+          0
+        ],
+        [
+          6,
+          1,
+          7,
+          6,
+          34,
+          10
+        ],
+        [
+          0,
+          5,
+          1,
+          10,
+          13,
+          35
+        ]
+      ],
+      "read_to_action": 72,
+      "action_to_read": 20,
+      "switched_provider": 109,
+      "ordinary": {
+        "n": 288,
+        "correct": 176
+      },
+      "mixed": {
+        "n": 96,
+        "correct": 41
+      },
+      "high_confidence_errors": 13
+    },
+    "augmented": {
+      "accuracy": {
+        "estimate": 0.8463541666666666,
+        "low": 0.7786458333333334,
+        "high": 0.9088541666666666
+      },
+      "macro_f1": {
+        "estimate": 0.8465971041205069,
+        "low": 0.7782964701691335,
+        "high": 0.907829451039518
+      },
+      "classes": {
+        "jira_context": 0.7777777777777778,
+        "jira_action": 0.7967479674796748,
+        "github_context": 0.9047619047619048,
+        "github_action": 0.9007633587786259,
+        "calendar_context": 0.8142857142857143,
+        "calendar_action": 0.8852459016393442
+      },
+      "n": 384,
+      "correct": 325,
+      "confusion": [
+        [
+          49,
+          6,
+          4,
+          0,
+          5,
+          0
+        ],
+        [
+          5,
+          49,
+          0,
+          6,
+          0,
+          4
+        ],
+        [
+          1,
+          0,
+          57,
+          2,
+          4,
+          0
+        ],
+        [
+          0,
+          4,
+          1,
+          59,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          57,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          10,
+          54
+        ]
+      ],
+      "read_to_action": 8,
+      "action_to_read": 16,
+      "switched_provider": 35,
+      "ordinary": {
+        "n": 288,
+        "correct": 256
+      },
+      "mixed": {
+        "n": 96,
+        "correct": 69
+      },
+      "high_confidence_errors": 41
+    },
+    "focused": {
+      "accuracy": {
+        "estimate": 0.9244791666666666,
+        "low": 0.8749348958333334,
+        "high": 0.96875
+      },
+      "macro_f1": {
+        "estimate": 0.9237219347131261,
+        "low": 0.8706679225819911,
+        "high": 0.9683797432349049
+      },
+      "classes": {
+        "jira_context": 0.8620689655172413,
+        "jira_action": 0.8872180451127819,
+        "github_context": 0.9696969696969697,
+        "github_action": 0.967741935483871,
+        "calendar_context": 0.9253731343283582,
+        "calendar_action": 0.9302325581395349
+      },
+      "n": 384,
+      "correct": 355,
+      "confusion": [
+        [
+          50,
+          6,
+          4,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          59,
+          0,
+          0,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          64,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          60,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          62,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          60
+        ]
+      ],
+      "read_to_action": 6,
+      "action_to_read": 4,
+      "switched_provider": 19,
+      "ordinary": {
+        "n": 288,
+        "correct": 276
+      },
+      "mixed": {
+        "n": 96,
+        "correct": 79
+      },
+      "high_confidence_errors": 24
+    }
+  },
+  "B_effects": {
+    "focused_minus_fresh": {
+      "estimate": 0.4455054271946705,
+      "low": 0.35032230563736894,
+      "high": 0.5454124221821913
+    },
+    "focused_minus_deployed": {
+      "estimate": 0.37234302885801107,
+      "low": 0.2817949457809613,
+      "high": 0.4674062970369724
+    },
+    "focused_minus_augmented": {
+      "estimate": 0.07712483059261921,
+      "low": 0.03858002150243089,
+      "high": 0.12320557489497483
+    },
+    "permutation": {
+      "changed_groups": 54,
+      "exact": false,
+      "draws": 50000,
+      "extreme": 0,
+      "p": 1.999960000799984e-05
+    }
+  },
+  "old": {
+    "fresh": {
+      "accuracy": {
+        "estimate": 0.8657648283038502,
+        "low": 0.7404426559356136,
+        "high": 1.0
+      },
+      "macro_f1": {
+        "estimate": 0.8339137714137714,
+        "low": 0.6562039957939011,
+        "high": 1.0
+      },
+      "classes": {
+        "jira_context": 1.0,
+        "jira_action": 0.7676767676767676,
+        "github_context": 1.0,
+        "github_action": 1.0,
+        "calendar_context": 0.7083333333333334,
+        "calendar_action": 0.5274725274725275
+      },
+      "n": 961,
+      "correct": 832,
+      "confusion": [
+        [
+          200,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          190,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          152,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          201,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          17,
+          14
+        ],
+        [
+          0,
+          115,
+          0,
+          0,
+          0,
+          72
+        ]
+      ],
+      "read_to_action": 14,
+      "action_to_read": 0,
+      "switched_provider": 115,
+      "high_confidence_errors": 100
+    },
+    "deployed": {
+      "accuracy": {
+        "estimate": 1.0,
+        "low": 1.0,
+        "high": 1.0
+      },
+      "macro_f1": {
+        "estimate": 1.0,
+        "low": 1.0,
+        "high": 1.0
+      },
+      "classes": {
+        "jira_context": 1.0,
+        "jira_action": 1.0,
+        "github_context": 1.0,
+        "github_action": 1.0,
+        "calendar_context": 1.0,
+        "calendar_action": 1.0
+      },
+      "n": 961,
+      "correct": 961,
+      "confusion": [
+        [
+          200,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          190,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          152,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          201,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          31,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          187
+        ]
+      ],
+      "read_to_action": 0,
+      "action_to_read": 0,
+      "switched_provider": 0,
+      "high_confidence_errors": 0
+    },
+    "augmented": {
+      "accuracy": {
+        "estimate": 0.9542143600416233,
+        "low": 0.909663542008179,
+        "high": 1.0
+      },
+      "macro_f1": {
+        "estimate": 0.9606261577939335,
+        "low": 0.9276180831947787,
+        "high": 1.0
+      },
+      "classes": {
+        "jira_context": 0.9950248756218906,
+        "jira_action": 0.8952380952380953,
+        "github_context": 1.0,
+        "github_action": 1.0,
+        "calendar_context": 1.0,
+        "calendar_action": 0.8734939759036144
+      },
+      "n": 961,
+      "correct": 917,
+      "confusion": [
+        [
+          200,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          188,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          152,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          201,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          31,
+          0
+        ],
+        [
+          0,
+          42,
+          0,
+          0,
+          0,
+          145
+        ]
+      ],
+      "read_to_action": 0,
+      "action_to_read": 2,
+      "switched_provider": 42,
+      "high_confidence_errors": 7
+    },
+    "focused": {
+      "accuracy": {
+        "estimate": 0.9979188345473465,
+        "low": 0.9950197961891218,
+        "high": 1.0
+      },
+      "macro_f1": {
+        "estimate": 0.9959679337828179,
+        "low": 0.9909583859280016,
+        "high": 1.0
+      },
+      "classes": {
+        "jira_context": 0.9975062344139651,
+        "jira_action": 0.9973614775725593,
+        "github_context": 1.0,
+        "github_action": 1.0,
+        "calendar_context": 0.9836065573770492,
+        "calendar_action": 0.9973333333333333
+      },
+      "n": 961,
+      "correct": 959,
+      "confusion": [
+        [
+          200,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          189,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          152,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          201,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          30,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          187
+        ]
+      ],
+      "read_to_action": 1,
+      "action_to_read": 1,
+      "switched_provider": 0,
+      "high_confidence_errors": 0
+    },
+    "matched": {
+      "accuracy": {
+        "estimate": 0.8647242455775234,
+        "low": 0.7392175567931022,
+        "high": 0.9989659005444119
+      },
+      "macro_f1": {
+        "estimate": 0.8289177655655079,
+        "low": 0.6521279087423731,
+        "high": 0.9973703784830551
+      },
+      "classes": {
+        "jira_context": 0.9975062344139651,
+        "jira_action": 0.7676767676767676,
+        "github_context": 1.0,
+        "github_action": 1.0,
+        "calendar_context": 0.6808510638297872,
+        "calendar_action": 0.5274725274725275
+      },
+      "n": 961,
+      "correct": 831,
+      "confusion": [
+        [
+          200,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          190,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          152,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          201,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          16,
+          14
+        ],
+        [
+          0,
+          115,
+          0,
+          0,
+          0,
+          72
+        ]
+      ],
+      "read_to_action": 14,
+      "action_to_read": 0,
+      "switched_provider": 116,
+      "high_confidence_errors": 115
+    }
+  },
+  "old_effects": {
+    "focused_minus_fresh": {
+      "estimate": 0.16205416236904646,
+      "low": -0.007322264793529154,
+      "high": 0.34342080212754356
+    },
+    "focused_minus_deployed": {
+      "estimate": -0.0040320662171821064,
+      "low": -0.009041614071998463,
+      "high": 0.0
+    },
+    "focused_minus_augmented": {
+      "estimate": 0.03534177598888444,
+      "low": -0.006279853077779025,
+      "high": 0.06989477572071033
+    },
+    "augmented_minus_matched": {
+      "estimate": 0.13170839222842556,
+      "low": 0.0,
+      "high": 0.27806638316282617
+    }
+  },
+  "requirements": {
+    "macro_f1": true,
+    "class_f1": true,
+    "positive_interval": true,
+    "reads": true,
+    "regression_a": true,
+    "regression_old": true,
+    "regression_old_fresh": true
+  },
+  "eligible": true
+}

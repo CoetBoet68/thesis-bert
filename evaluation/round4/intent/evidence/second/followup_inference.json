@@ -1,0 +1,33 @@
+{
+  "combined": {
+    "augmented": {
+      "accuracy": 0.8229166666666666,
+      "loss": 0.6590244174003601,
+      "macro_f1": 0.8229308387909247,
+      "max_tokens": 26,
+      "sha256": "29a7fce9fcdf29e0268c98cfd9bab63f577505ef25e272c944bb265145cbfbe2"
+    },
+    "deployed": {
+      "accuracy": 0.4583333333333333,
+      "loss": 1.5252972841262817,
+      "macro_f1": 0.44449161625423983,
+      "max_tokens": 26,
+      "sha256": "69ae7f8a91ce0e559ff6e3a0283be2d292412a4cb89356e8cee1a0d3ad364c59"
+    },
+    "focused": {
+      "accuracy": 0.9022435897435898,
+      "loss": 0.516614556312561,
+      "macro_f1": 0.9012709204509542,
+      "max_tokens": 26,
+      "sha256": "d1c6518b922900203ca02497cb0f5a2f8f937d1119ad050bf69324b4181dea8b"
+    },
+    "fresh": {
+      "accuracy": 0.43452380952380953,
+      "loss": 2.007469415664673,
+      "macro_f1": 0.422732566990562,
+      "max_tokens": 26,
+      "sha256": "48e26d441565cf70bfeae94a8fe23c8a9321d03414e0f0953a8bd568988248a9"
+    }
+  },
+  "finished": "2026-12-27T11:36:02.793122+00:00"
+}

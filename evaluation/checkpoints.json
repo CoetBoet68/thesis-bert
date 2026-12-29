@@ -1,0 +1,96 @@
+{
+  "repository": "CoetBoet68/thesis-bert",
+  "tag": "thesis-v2",
+  "files": {
+    "deployed/config.json": {
+      "sha256": "1205f032f835ab97d52c5d8ed1ee8940eeda44f1f687178a0f2dc67866f91cf6",
+      "bytes": 990,
+      "asset": null
+    },
+    "deployed/model.safetensors": {
+      "sha256": "a791dc48fb603cadf661e8389006773714dc856bff63ac79cedbf59dd242eb0e",
+      "bytes": 165520936,
+      "asset": "deployed.safetensors"
+    },
+    "deployed/special_tokens_map.json": {
+      "sha256": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+      "bytes": 695,
+      "asset": null
+    },
+    "deployed/tokenizer.json": {
+      "sha256": "5f218e0ea9eaa9f154815cc067351fb941bea26da81bfd12af3ded3cc66fa3ff",
+      "bytes": 711648,
+      "asset": null
+    },
+    "deployed/tokenizer_config.json": {
+      "sha256": "ddf99c736ffcc0a78d41066a51ce1b0ac595e3d219e1c77bf85b62ac76e836e3",
+      "bytes": 1403,
+      "asset": null
+    },
+    "deployed/vocab.txt": {
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "bytes": 231508,
+      "asset": null
+    },
+    "arctic/config.json": {
+      "sha256": "05b609afee480c8bee5915d03229bd7efdfbcd763bb106479cdb3f98c662309e",
+      "bytes": 1026,
+      "asset": null
+    },
+    "arctic/model.safetensors": {
+      "sha256": "6d64226d38588cb4a755d2eb94e465a7d592fcd54ef7139663581144ebcdf4b2",
+      "bytes": 90874112,
+      "asset": "arctic.safetensors"
+    },
+    "arctic/special_tokens_map.json": {
+      "sha256": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+      "bytes": 695,
+      "asset": null
+    },
+    "arctic/tokenizer.json": {
+      "sha256": "5f218e0ea9eaa9f154815cc067351fb941bea26da81bfd12af3ded3cc66fa3ff",
+      "bytes": 711648,
+      "asset": null
+    },
+    "arctic/tokenizer_config.json": {
+      "sha256": "479a5afc56069a77cc24c74a1943501275664e8d493e215f5716a81ebc0e86db",
+      "bytes": 1463,
+      "asset": null
+    },
+    "arctic/vocab.txt": {
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "bytes": 231508,
+      "asset": null
+    },
+    "lower/config.json": {
+      "sha256": "05b609afee480c8bee5915d03229bd7efdfbcd763bb106479cdb3f98c662309e",
+      "bytes": 1026,
+      "asset": null
+    },
+    "lower/model.safetensors": {
+      "sha256": "1d0b43b4b3e07f1a5215496aa86199c1205b5ca460086d49e6aaf0c6cf0ee29a",
+      "bytes": 90874112,
+      "asset": "lower.safetensors"
+    },
+    "lower/special_tokens_map.json": {
+      "sha256": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a",
+      "bytes": 695,
+      "asset": null
+    },
+    "lower/tokenizer.json": {
+      "sha256": "5f218e0ea9eaa9f154815cc067351fb941bea26da81bfd12af3ded3cc66fa3ff",
+      "bytes": 711648,
+      "asset": null
+    },
+    "lower/tokenizer_config.json": {
+      "sha256": "479a5afc56069a77cc24c74a1943501275664e8d493e215f5716a81ebc0e86db",
+      "bytes": 1463,
+      "asset": null
+    },
+    "lower/vocab.txt": {
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "bytes": 231508,
+      "asset": null
+    }
+  }
+}

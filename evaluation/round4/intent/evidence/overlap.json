@@ -1,0 +1,31 @@
+{
+  "added": {
+    "exact": 0,
+    "jaccard_at_least_80": 0,
+    "max_raw_jaccard": 0.15384615384615385,
+    "rows": 30000
+  },
+  "masked_forms": {
+    "above_80": 0,
+    "largest_round4_jaccard": 0.3,
+    "n": 144
+  },
+  "test": {
+    "exact": 0,
+    "jaccard_at_least_80": 0,
+    "max_raw_jaccard": 0.08333333333333333,
+    "rows": 961
+  },
+  "train": {
+    "exact": 0,
+    "jaccard_at_least_80": 0,
+    "max_raw_jaccard": 0.13333333333333333,
+    "rows": 2805
+  },
+  "validation": {
+    "exact": 0,
+    "jaccard_at_least_80": 0,
+    "max_raw_jaccard": 0.13636363636363635,
+    "rows": 932
+  }
+}

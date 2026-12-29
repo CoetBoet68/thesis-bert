@@ -1,0 +1,577 @@
+item,group,label,section,text
+c0-01-0,c0-01,jira_context,ordinary,Who's looking after BAY-715 at the moment?
+c0-01-1,c0-01,jira_context,ordinary,Who's looking after MST-619 at the moment?
+c0-01-2,c0-01,jira_context,ordinary,Who's looking after YES-982 at the moment?
+c0-01-3,c0-01,jira_context,ordinary,Who's looking after POD-553 at the moment?
+c0-02-0,c0-02,jira_context,ordinary,Track down any outstanding Jira work for archive migration.
+c0-02-1,c0-02,jira_context,ordinary,Track down any outstanding Jira work for delivery receipts.
+c0-02-2,c0-02,jira_context,ordinary,Track down any outstanding Jira work for service credits.
+c0-02-3,c0-02,jira_context,ordinary,Track down any outstanding Jira work for mobile signup.
+c0-03-0,c0-03,jira_context,ordinary,When did BAY-715 move into review?
+c0-03-1,c0-03,jira_context,ordinary,When did MST-619 move into review?
+c0-03-2,c0-03,jira_context,ordinary,When did YES-982 move into review?
+c0-03-3,c0-03,jira_context,ordinary,When did POD-553 move into review?
+c0-04-0,c0-04,jira_context,ordinary,Is there a ticket covering archive migration?
+c0-04-1,c0-04,jira_context,ordinary,Is there a ticket covering delivery receipts?
+c0-04-2,c0-04,jira_context,ordinary,Is there a ticket covering service credits?
+c0-04-3,c0-04,jira_context,ordinary,Is there a ticket covering mobile signup?
+c0-05-0,c0-05,jira_context,ordinary,I'd like the last few notes against BAY-715.
+c0-05-1,c0-05,jira_context,ordinary,I'd like the last few notes against MST-619.
+c0-05-2,c0-05,jira_context,ordinary,I'd like the last few notes against YES-982.
+c0-05-3,c0-05,jira_context,ordinary,I'd like the last few notes against POD-553.
+c0-06-0,c0-06,jira_context,ordinary,What's left on the Jira board around archive migration?
+c0-06-1,c0-06,jira_context,ordinary,What's left on the Jira board around delivery receipts?
+c0-06-2,c0-06,jira_context,ordinary,What's left on the Jira board around service credits?
+c0-06-3,c0-06,jira_context,ordinary,What's left on the Jira board around mobile signup?
+c0-07-0,c0-07,jira_context,ordinary,Read back the acceptance criteria on BAY-715.
+c0-07-1,c0-07,jira_context,ordinary,Read back the acceptance criteria on MST-619.
+c0-07-2,c0-07,jira_context,ordinary,Read back the acceptance criteria on YES-982.
+c0-07-3,c0-07,jira_context,ordinary,Read back the acceptance criteria on POD-553.
+c0-08-0,c0-08,jira_context,ordinary,Which bugs mention archive migration in the description?
+c0-08-1,c0-08,jira_context,ordinary,Which bugs mention delivery receipts in the description?
+c0-08-2,c0-08,jira_context,ordinary,Which bugs mention service credits in the description?
+c0-08-3,c0-08,jira_context,ordinary,Which bugs mention mobile signup in the description?
+c0-09-0,c0-09,jira_context,ordinary,Any work items under BAY-715 waiting on someone?
+c0-09-1,c0-09,jira_context,ordinary,Any work items under MST-619 waiting on someone?
+c0-09-2,c0-09,jira_context,ordinary,Any work items under YES-982 waiting on someone?
+c0-09-3,c0-09,jira_context,ordinary,Any work items under POD-553 waiting on someone?
+c0-10-0,c0-10,jira_context,ordinary,How did our discussion under BAY-715 end?
+c0-10-1,c0-10,jira_context,ordinary,How did our discussion under MST-619 end?
+c0-10-2,c0-10,jira_context,ordinary,How did our discussion under YES-982 end?
+c0-10-3,c0-10,jira_context,ordinary,How did our discussion under POD-553 end?
+c0-11-0,c0-11,jira_context,ordinary,Find the oldest unresolved Jira issue about archive migration.
+c0-11-1,c0-11,jira_context,ordinary,Find the oldest unresolved Jira issue about delivery receipts.
+c0-11-2,c0-11,jira_context,ordinary,Find the oldest unresolved Jira issue about service credits.
+c0-11-3,c0-11,jira_context,ordinary,Find the oldest unresolved Jira issue about mobile signup.
+c0-12-0,c0-12,jira_context,ordinary,Can we see the issue history for BAY-715?
+c0-12-1,c0-12,jira_context,ordinary,Can we see the issue history for MST-619?
+c0-12-2,c0-12,jira_context,ordinary,Can we see the issue history for YES-982?
+c0-12-3,c0-12,jira_context,ordinary,Can we see the issue history for POD-553?
+c0-13-0,c0-13,jira_context,ordinary,Have they added anything new to BAY-715?
+c0-13-1,c0-13,jira_context,ordinary,Have they added anything new to MST-619?
+c0-13-2,c0-13,jira_context,ordinary,Have they added anything new to YES-982?
+c0-13-3,c0-13,jira_context,ordinary,Have they added anything new to POD-553?
+c0-14-0,c0-14,jira_context,ordinary,Which Jira tasks were handed to Morgan?
+c0-14-1,c0-14,jira_context,ordinary,Which Jira tasks were handed to Tamsin?
+c0-14-2,c0-14,jira_context,ordinary,Which Jira tasks were handed to Irina?
+c0-14-3,c0-14,jira_context,ordinary,Which Jira tasks were handed to Rocco?
+c0-15-0,c0-15,jira_context,ordinary,Who raised the defect called archive migration?
+c0-15-1,c0-15,jira_context,ordinary,Who raised the defect called delivery receipts?
+c0-15-2,c0-15,jira_context,ordinary,Who raised the defect called service credits?
+c0-15-3,c0-15,jira_context,ordinary,Who raised the defect called mobile signup?
+c0-16-0,c0-16,jira_context,ordinary,"The status of BAY-715, please."
+c0-16-1,c0-16,jira_context,ordinary,"The status of MST-619, please."
+c0-16-2,c0-16,jira_context,ordinary,"The status of YES-982, please."
+c0-16-3,c0-16,jira_context,ordinary,"The status of POD-553, please."
+c0-17-0,c0-17,jira_context,ordinary,Is BAY-715 already in this sprint?
+c0-17-1,c0-17,jira_context,ordinary,Is MST-619 already in this sprint?
+c0-17-2,c0-17,jira_context,ordinary,Is YES-982 already in this sprint?
+c0-17-3,c0-17,jira_context,ordinary,Is POD-553 already in this sprint?
+c0-18-0,c0-18,jira_context,ordinary,What does BAY-715 say about archive migration?
+c0-18-1,c0-18,jira_context,ordinary,What does MST-619 say about delivery receipts?
+c0-18-2,c0-18,jira_context,ordinary,What does YES-982 say about service credits?
+c0-18-3,c0-18,jira_context,ordinary,What does POD-553 say about mobile signup?
+c0-19-0,c0-19,jira_context,mixed,Is there a Jira ticket about booking the archive migration workshop?
+c0-19-1,c0-19,jira_context,mixed,Is there a Jira ticket about booking the delivery receipts workshop?
+c0-19-2,c0-19,jira_context,mixed,Is there a Jira ticket about booking the service credits workshop?
+c0-19-3,c0-19,jira_context,mixed,Is there a Jira ticket about booking the mobile signup workshop?
+c0-20-0,c0-20,jira_context,mixed,Which issues link to pull request 287?
+c0-20-1,c0-20,jira_context,mixed,Which issues link to pull request 367?
+c0-20-2,c0-20,jira_context,mixed,Which issues link to pull request 932?
+c0-20-3,c0-20,jira_context,mixed,Which issues link to pull request 646?
+c0-21-0,c0-21,jira_context,mixed,What did Morgan comment on BAY-715 after our meeting?
+c0-21-1,c0-21,jira_context,mixed,What did Tamsin comment on MST-619 after our meeting?
+c0-21-2,c0-21,jira_context,mixed,What did Irina comment on YES-982 after our meeting?
+c0-21-3,c0-21,jira_context,mixed,What did Rocco comment on POD-553 after our meeting?
+c0-22-0,c0-22,jira_context,mixed,Did we file a Jira issue for the archive migration calendar clash?
+c0-22-1,c0-22,jira_context,mixed,Did we file a Jira issue for the delivery receipts calendar clash?
+c0-22-2,c0-22,jira_context,mixed,Did we file a Jira issue for the service credits calendar clash?
+c0-22-3,c0-22,jira_context,mixed,Did we file a Jira issue for the mobile signup calendar clash?
+c0-23-0,c0-23,jira_context,mixed,Pull up the Jira discussion of GitHub review 287.
+c0-23-1,c0-23,jira_context,mixed,Pull up the Jira discussion of GitHub review 367.
+c0-23-2,c0-23,jira_context,mixed,Pull up the Jira discussion of GitHub review 932.
+c0-23-3,c0-23,jira_context,mixed,Pull up the Jira discussion of GitHub review 646.
+c0-24-0,c0-24,jira_context,mixed,When was the note 'create a meeting about archive migration' posted on BAY-715?
+c0-24-1,c0-24,jira_context,mixed,When was the note 'create a meeting about delivery receipts' posted on MST-619?
+c0-24-2,c0-24,jira_context,mixed,When was the note 'create a meeting about service credits' posted on YES-982?
+c0-24-3,c0-24,jira_context,mixed,When was the note 'create a meeting about mobile signup' posted on POD-553?
+c1-01-0,c1-01,jira_action,ordinary,Raise a defect for archive migration under Jira.
+c1-01-1,c1-01,jira_action,ordinary,Raise a defect for delivery receipts under Jira.
+c1-01-2,c1-01,jira_action,ordinary,Raise a defect for service credits under Jira.
+c1-01-3,c1-01,jira_action,ordinary,Raise a defect for mobile signup under Jira.
+c1-02-0,c1-02,jira_action,ordinary,Let's capture archive migration as a work item.
+c1-02-1,c1-02,jira_action,ordinary,Let's capture delivery receipts as a work item.
+c1-02-2,c1-02,jira_action,ordinary,Let's capture service credits as a work item.
+c1-02-3,c1-02,jira_action,ordinary,Let's capture mobile signup as a work item.
+c1-03-0,c1-03,jira_action,ordinary,Put a note against BAY-715 saying 'these checks are useful'.
+c1-03-1,c1-03,jira_action,ordinary,Put a note against MST-619 saying 'we should try this again'.
+c1-03-2,c1-03,jira_action,ordinary,Put a note against YES-982 saying 'it looks good on my side'.
+c1-03-3,c1-03,jira_action,ordinary,Put a note against POD-553 saying 'this needs another restart'.
+c1-04-0,c1-04,jira_action,ordinary,Would you make a Jira story out of archive migration?
+c1-04-1,c1-04,jira_action,ordinary,Would you make a Jira story out of delivery receipts?
+c1-04-2,c1-04,jira_action,ordinary,Would you make a Jira story out of service credits?
+c1-04-3,c1-04,jira_action,ordinary,Would you make a Jira story out of mobile signup?
+c1-05-0,c1-05,jira_action,ordinary,BAY-715 needs a comment from us saying 'these checks are useful'.
+c1-05-1,c1-05,jira_action,ordinary,MST-619 needs a comment from us saying 'we should try this again'.
+c1-05-2,c1-05,jira_action,ordinary,YES-982 needs a comment from us saying 'it looks good on my side'.
+c1-05-3,c1-05,jira_action,ordinary,POD-553 needs a comment from us saying 'this needs another restart'.
+c1-06-0,c1-06,jira_action,ordinary,Start a new issue for archive migration in Jira.
+c1-06-1,c1-06,jira_action,ordinary,Start a new issue for delivery receipts in Jira.
+c1-06-2,c1-06,jira_action,ordinary,Start a new issue for service credits in Jira.
+c1-06-3,c1-06,jira_action,ordinary,Start a new issue for mobile signup in Jira.
+c1-07-0,c1-07,jira_action,ordinary,Drop 'these checks are useful' onto the BAY-715 discussion.
+c1-07-1,c1-07,jira_action,ordinary,Drop 'we should try this again' onto the MST-619 discussion.
+c1-07-2,c1-07,jira_action,ordinary,Drop 'it looks good on my side' onto the YES-982 discussion.
+c1-07-3,c1-07,jira_action,ordinary,Drop 'this needs another restart' onto the POD-553 discussion.
+c1-08-0,c1-08,jira_action,ordinary,Turn archive migration into a ticket and assign it to Morgan.
+c1-08-1,c1-08,jira_action,ordinary,Turn delivery receipts into a ticket and assign it to Tamsin.
+c1-08-2,c1-08,jira_action,ordinary,Turn service credits into a ticket and assign it to Irina.
+c1-08-3,c1-08,jira_action,ordinary,Turn mobile signup into a ticket and assign it to Rocco.
+c1-09-0,c1-09,jira_action,ordinary,Open a follow-up bug for archive migration.
+c1-09-1,c1-09,jira_action,ordinary,Open a follow-up bug for delivery receipts.
+c1-09-2,c1-09,jira_action,ordinary,Open a follow-up bug for service credits.
+c1-09-3,c1-09,jira_action,ordinary,Open a follow-up bug for mobile signup.
+c1-10-0,c1-10,jira_action,ordinary,We ought to log archive migration as a Jira task.
+c1-10-1,c1-10,jira_action,ordinary,We ought to log delivery receipts as a Jira task.
+c1-10-2,c1-10,jira_action,ordinary,We ought to log service credits as a Jira task.
+c1-10-3,c1-10,jira_action,ordinary,We ought to log mobile signup as a Jira task.
+c1-11-0,c1-11,jira_action,ordinary,"Under BAY-715, could you write 'these checks are useful'?"
+c1-11-1,c1-11,jira_action,ordinary,"Under MST-619, could you write 'we should try this again'?"
+c1-11-2,c1-11,jira_action,ordinary,"Under YES-982, could you write 'it looks good on my side'?"
+c1-11-3,c1-11,jira_action,ordinary,"Under POD-553, could you write 'this needs another restart'?"
+c1-12-0,c1-12,jira_action,ordinary,I need a fresh Jira epic for archive migration.
+c1-12-1,c1-12,jira_action,ordinary,I need a fresh Jira epic for delivery receipts.
+c1-12-2,c1-12,jira_action,ordinary,I need a fresh Jira epic for service credits.
+c1-12-3,c1-12,jira_action,ordinary,I need a fresh Jira epic for mobile signup.
+c1-13-0,c1-13,jira_action,ordinary,Please reply 'these checks are useful' in the thread on BAY-715.
+c1-13-1,c1-13,jira_action,ordinary,Please reply 'we should try this again' in the thread on MST-619.
+c1-13-2,c1-13,jira_action,ordinary,Please reply 'it looks good on my side' in the thread on YES-982.
+c1-13-3,c1-13,jira_action,ordinary,Please reply 'this needs another restart' in the thread on POD-553.
+c1-14-0,c1-14,jira_action,ordinary,Submit a ticket headed 'archive migration'.
+c1-14-1,c1-14,jira_action,ordinary,Submit a ticket headed 'delivery receipts'.
+c1-14-2,c1-14,jira_action,ordinary,Submit a ticket headed 'service credits'.
+c1-14-3,c1-14,jira_action,ordinary,Submit a ticket headed 'mobile signup'.
+c1-15-0,c1-15,jira_action,ordinary,Log the following against BAY-715 as feedback from Morgan — these checks are useful.
+c1-15-1,c1-15,jira_action,ordinary,Log the following against MST-619 as feedback from Tamsin — we should try this again.
+c1-15-2,c1-15,jira_action,ordinary,Log the following against YES-982 as feedback from Irina — it looks good on my side.
+c1-15-3,c1-15,jira_action,ordinary,Log the following against POD-553 as feedback from Rocco — this needs another restart.
+c1-16-0,c1-16,jira_action,ordinary,Set up a tracker issue to cover archive migration.
+c1-16-1,c1-16,jira_action,ordinary,Set up a tracker issue to cover delivery receipts.
+c1-16-2,c1-16,jira_action,ordinary,Set up a tracker issue to cover service credits.
+c1-16-3,c1-16,jira_action,ordinary,Set up a tracker issue to cover mobile signup.
+c1-17-0,c1-17,jira_action,ordinary,Leave a response to Morgan on BAY-715 with the text 'these checks are useful'.
+c1-17-1,c1-17,jira_action,ordinary,Leave a response to Tamsin on MST-619 with the text 'we should try this again'.
+c1-17-2,c1-17,jira_action,ordinary,Leave a response to Irina on YES-982 with the text 'it looks good on my side'.
+c1-17-3,c1-17,jira_action,ordinary,Leave a response to Rocco on POD-553 with the text 'this needs another restart'.
+c1-18-0,c1-18,jira_action,ordinary,"For archive migration, can we have a new task on our Jira board?"
+c1-18-1,c1-18,jira_action,ordinary,"For delivery receipts, can we have a new task on our Jira board?"
+c1-18-2,c1-18,jira_action,ordinary,"For service credits, can we have a new task on our Jira board?"
+c1-18-3,c1-18,jira_action,ordinary,"For mobile signup, can we have a new task on our Jira board?"
+c1-19-0,c1-19,jira_action,mixed,Tell Morgan in a comment on BAY-715 to review pull request 287.
+c1-19-1,c1-19,jira_action,mixed,Tell Tamsin in a comment on MST-619 to review pull request 367.
+c1-19-2,c1-19,jira_action,mixed,Tell Irina in a comment on YES-982 to review pull request 932.
+c1-19-3,c1-19,jira_action,mixed,Tell Rocco in a comment on POD-553 to review pull request 646.
+c1-20-0,c1-20,jira_action,mixed,"In Jira, file a bug about the archive migration meeting reminders."
+c1-20-1,c1-20,jira_action,mixed,"In Jira, file a bug about the delivery receipts meeting reminders."
+c1-20-2,c1-20,jira_action,mixed,"In Jira, file a bug about the service credits meeting reminders."
+c1-20-3,c1-20,jira_action,mixed,"In Jira, file a bug about the mobile signup meeting reminders."
+c1-21-0,c1-21,jira_action,mixed,Add 'the GitHub review passed' to the discussion on BAY-715.
+c1-21-1,c1-21,jira_action,mixed,Add 'the GitHub review passed' to the discussion on MST-619.
+c1-21-2,c1-21,jira_action,mixed,Add 'the GitHub review passed' to the discussion on YES-982.
+c1-21-3,c1-21,jira_action,mixed,Add 'the GitHub review passed' to the discussion on POD-553.
+c1-22-0,c1-22,jira_action,mixed,Can you ticket the problem with the archive migration calendar feed in Jira?
+c1-22-1,c1-22,jira_action,mixed,Can you ticket the problem with the delivery receipts calendar feed in Jira?
+c1-22-2,c1-22,jira_action,mixed,Can you ticket the problem with the service credits calendar feed in Jira?
+c1-22-3,c1-22,jira_action,mixed,Can you ticket the problem with the mobile signup calendar feed in Jira?
+c1-23-0,c1-23,jira_action,mixed,Create a Jira task named 'close PR 287'.
+c1-23-1,c1-23,jira_action,mixed,Create a Jira task named 'close PR 367'.
+c1-23-2,c1-23,jira_action,mixed,Create a Jira task named 'close PR 932'.
+c1-23-3,c1-23,jira_action,mixed,Create a Jira task named 'close PR 646'.
+c1-24-0,c1-24,jira_action,mixed,Post a comment on BAY-715 asking when the archive migration call starts.
+c1-24-1,c1-24,jira_action,mixed,Post a comment on MST-619 asking when the delivery receipts call starts.
+c1-24-2,c1-24,jira_action,mixed,Post a comment on YES-982 asking when the service credits call starts.
+c1-24-3,c1-24,jira_action,mixed,Post a comment on POD-553 asking when the mobile signup call starts.
+c2-01-0,c2-01,github_context,ordinary,Has anybody reviewed PR #287 yet?
+c2-01-1,c2-01,github_context,ordinary,Has anybody reviewed PR #367 yet?
+c2-01-2,c2-01,github_context,ordinary,Has anybody reviewed PR #932 yet?
+c2-01-3,c2-01,github_context,ordinary,Has anybody reviewed PR #646 yet?
+c2-02-0,c2-02,github_context,ordinary,Read out the title of opal/barge pull request 287.
+c2-02-1,c2-02,github_context,ordinary,Read out the title of brook/zephyr pull request 367.
+c2-02-2,c2-02,github_context,ordinary,Read out the title of coast/orbit pull request 932.
+c2-02-3,c2-02,github_context,ordinary,Read out the title of prism/echo pull request 646.
+c2-03-0,c2-03,github_context,ordinary,Which pull requests are waiting for my approval in opal/barge?
+c2-03-1,c2-03,github_context,ordinary,Which pull requests are waiting for my approval in brook/zephyr?
+c2-03-2,c2-03,github_context,ordinary,Which pull requests are waiting for my approval in coast/orbit?
+c2-03-3,c2-03,github_context,ordinary,Which pull requests are waiting for my approval in prism/echo?
+c2-04-0,c2-04,github_context,ordinary,What branch does GitHub PR 287 target?
+c2-04-1,c2-04,github_context,ordinary,What branch does GitHub PR 367 target?
+c2-04-2,c2-04,github_context,ordinary,What branch does GitHub PR 932 target?
+c2-04-3,c2-04,github_context,ordinary,What branch does GitHub PR 646 target?
+c2-05-0,c2-05,github_context,ordinary,Which of my pull requests got merged into opal/barge?
+c2-05-1,c2-05,github_context,ordinary,Which of my pull requests got merged into brook/zephyr?
+c2-05-2,c2-05,github_context,ordinary,Which of my pull requests got merged into coast/orbit?
+c2-05-3,c2-05,github_context,ordinary,Which of my pull requests got merged into prism/echo?
+c2-06-0,c2-06,github_context,ordinary,Did Morgan open PR 287?
+c2-06-1,c2-06,github_context,ordinary,Did Tamsin open PR 367?
+c2-06-2,c2-06,github_context,ordinary,Did Irina open PR 932?
+c2-06-3,c2-06,github_context,ordinary,Did Rocco open PR 646?
+c2-07-0,c2-07,github_context,ordinary,Walk me through the changes on opal/barge pull #287.
+c2-07-1,c2-07,github_context,ordinary,Walk me through the changes on brook/zephyr pull #367.
+c2-07-2,c2-07,github_context,ordinary,Walk me through the changes on coast/orbit pull #932.
+c2-07-3,c2-07,github_context,ordinary,Walk me through the changes on prism/echo pull #646.
+c2-08-0,c2-08,github_context,ordinary,What do reviewers think of pull request 287?
+c2-08-1,c2-08,github_context,ordinary,What do reviewers think of pull request 367?
+c2-08-2,c2-08,github_context,ordinary,What do reviewers think of pull request 932?
+c2-08-3,c2-08,github_context,ordinary,What do reviewers think of pull request 646?
+c2-09-0,c2-09,github_context,ordinary,Anything left for us to review on GitHub in opal/barge?
+c2-09-1,c2-09,github_context,ordinary,Anything left for us to review on GitHub in brook/zephyr?
+c2-09-2,c2-09,github_context,ordinary,Anything left for us to review on GitHub in coast/orbit?
+c2-09-3,c2-09,github_context,ordinary,Anything left for us to review on GitHub in prism/echo?
+c2-10-0,c2-10,github_context,ordinary,Is GitHub #287 still in draft?
+c2-10-1,c2-10,github_context,ordinary,Is GitHub #367 still in draft?
+c2-10-2,c2-10,github_context,ordinary,Is GitHub #932 still in draft?
+c2-10-3,c2-10,github_context,ordinary,Is GitHub #646 still in draft?
+c2-11-0,c2-11,github_context,ordinary,Show the oldest open pull for opal/barge.
+c2-11-1,c2-11,github_context,ordinary,Show the oldest open pull for brook/zephyr.
+c2-11-2,c2-11,github_context,ordinary,Show the oldest open pull for coast/orbit.
+c2-11-3,c2-11,github_context,ordinary,Show the oldest open pull for prism/echo.
+c2-12-0,c2-12,github_context,ordinary,Can I see what Morgan submitted for review in GitHub?
+c2-12-1,c2-12,github_context,ordinary,Can I see what Tamsin submitted for review in GitHub?
+c2-12-2,c2-12,github_context,ordinary,Can I see what Irina submitted for review in GitHub?
+c2-12-3,c2-12,github_context,ordinary,Can I see what Rocco submitted for review in GitHub?
+c2-13-0,c2-13,github_context,ordinary,What was the last comment on PR 287?
+c2-13-1,c2-13,github_context,ordinary,What was the last comment on PR 367?
+c2-13-2,c2-13,github_context,ordinary,What was the last comment on PR 932?
+c2-13-3,c2-13,github_context,ordinary,What was the last comment on PR 646?
+c2-14-0,c2-14,github_context,ordinary,I want the review state of opal/barge pull request #287.
+c2-14-1,c2-14,github_context,ordinary,I want the review state of brook/zephyr pull request #367.
+c2-14-2,c2-14,github_context,ordinary,I want the review state of coast/orbit pull request #932.
+c2-14-3,c2-14,github_context,ordinary,I want the review state of prism/echo pull request #646.
+c2-15-0,c2-15,github_context,ordinary,Can you tell whether PR 287 was approved?
+c2-15-1,c2-15,github_context,ordinary,Can you tell whether PR 367 was approved?
+c2-15-2,c2-15,github_context,ordinary,Can you tell whether PR 932 was approved?
+c2-15-3,c2-15,github_context,ordinary,Can you tell whether PR 646 was approved?
+c2-16-0,c2-16,github_context,ordinary,Which pull requests mention archive migration?
+c2-16-1,c2-16,github_context,ordinary,Which pull requests mention delivery receipts?
+c2-16-2,c2-16,github_context,ordinary,Which pull requests mention service credits?
+c2-16-3,c2-16,github_context,ordinary,Which pull requests mention mobile signup?
+c2-17-0,c2-17,github_context,ordinary,"On GitHub, who's been asked to review #287?"
+c2-17-1,c2-17,github_context,ordinary,"On GitHub, who's been asked to review #367?"
+c2-17-2,c2-17,github_context,ordinary,"On GitHub, who's been asked to review #932?"
+c2-17-3,c2-17,github_context,ordinary,"On GitHub, who's been asked to review #646?"
+c2-18-0,c2-18,github_context,ordinary,Did PR 287 get a response from Morgan?
+c2-18-1,c2-18,github_context,ordinary,Did PR 367 get a response from Tamsin?
+c2-18-2,c2-18,github_context,ordinary,Did PR 932 get a response from Irina?
+c2-18-3,c2-18,github_context,ordinary,Did PR 646 get a response from Rocco?
+c2-19-0,c2-19,github_context,mixed,Which pull request implements BAY-715?
+c2-19-1,c2-19,github_context,mixed,Which pull request implements MST-619?
+c2-19-2,c2-19,github_context,mixed,Which pull request implements YES-982?
+c2-19-3,c2-19,github_context,mixed,Which pull request implements POD-553?
+c2-20-0,c2-20,github_context,mixed,What did Morgan say on GitHub about scheduling archive migration?
+c2-20-1,c2-20,github_context,mixed,What did Tamsin say on GitHub about scheduling delivery receipts?
+c2-20-2,c2-20,github_context,mixed,What did Irina say on GitHub about scheduling service credits?
+c2-20-3,c2-20,github_context,mixed,What did Rocco say on GitHub about scheduling mobile signup?
+c2-21-0,c2-21,github_context,mixed,Read the comments on PR 287 that mention a Jira issue.
+c2-21-1,c2-21,github_context,mixed,Read the comments on PR 367 that mention a Jira issue.
+c2-21-2,c2-21,github_context,mixed,Read the comments on PR 932 that mention a Jira issue.
+c2-21-3,c2-21,github_context,mixed,Read the comments on PR 646 that mention a Jira issue.
+c2-22-0,c2-22,github_context,mixed,Does the review on PR 287 mention creating a task?
+c2-22-1,c2-22,github_context,mixed,Does the review on PR 367 mention creating a task?
+c2-22-2,c2-22,github_context,mixed,Does the review on PR 932 mention creating a task?
+c2-22-3,c2-22,github_context,mixed,Does the review on PR 646 mention creating a task?
+c2-23-0,c2-23,github_context,mixed,How many pull requests are still open after the archive migration meeting?
+c2-23-1,c2-23,github_context,mixed,How many pull requests are still open after the delivery receipts meeting?
+c2-23-2,c2-23,github_context,mixed,How many pull requests are still open after the service credits meeting?
+c2-23-3,c2-23,github_context,mixed,How many pull requests are still open after the mobile signup meeting?
+c2-24-0,c2-24,github_context,mixed,Is there an open PR covering the ticket BAY-715?
+c2-24-1,c2-24,github_context,mixed,Is there an open PR covering the ticket MST-619?
+c2-24-2,c2-24,github_context,mixed,Is there an open PR covering the ticket YES-982?
+c2-24-3,c2-24,github_context,mixed,Is there an open PR covering the ticket POD-553?
+c3-01-0,c3-01,github_action,ordinary,Leave 'these checks are useful' for the author of PR #287.
+c3-01-1,c3-01,github_action,ordinary,Leave 'we should try this again' for the author of PR #367.
+c3-01-2,c3-01,github_action,ordinary,Leave 'it looks good on my side' for the author of PR #932.
+c3-01-3,c3-01,github_action,ordinary,Leave 'this needs another restart' for the author of PR #646.
+c3-02-0,c3-02,github_action,ordinary,Reply on opal/barge pull request 287 with 'these checks are useful'.
+c3-02-1,c3-02,github_action,ordinary,Reply on brook/zephyr pull request 367 with 'we should try this again'.
+c3-02-2,c3-02,github_action,ordinary,Reply on coast/orbit pull request 932 with 'it looks good on my side'.
+c3-02-3,c3-02,github_action,ordinary,Reply on prism/echo pull request 646 with 'this needs another restart'.
+c3-03-0,c3-03,github_action,ordinary,Could you add my review note on GitHub #287 saying 'these checks are useful'?
+c3-03-1,c3-03,github_action,ordinary,Could you add my review note on GitHub #367 saying 'we should try this again'?
+c3-03-2,c3-03,github_action,ordinary,Could you add my review note on GitHub #932 saying 'it looks good on my side'?
+c3-03-3,c3-03,github_action,ordinary,Could you add my review note on GitHub #646 saying 'this needs another restart'?
+c3-04-0,c3-04,github_action,ordinary,Write 'these checks are useful' under PR 287 in opal/barge.
+c3-04-1,c3-04,github_action,ordinary,Write 'we should try this again' under PR 367 in brook/zephyr.
+c3-04-2,c3-04,github_action,ordinary,Write 'it looks good on my side' under PR 932 in coast/orbit.
+c3-04-3,c3-04,github_action,ordinary,Write 'this needs another restart' under PR 646 in prism/echo.
+c3-05-0,c3-05,github_action,ordinary,I want to tell the author of pull request 287 that these checks are useful.
+c3-05-1,c3-05,github_action,ordinary,I want to tell the author of pull request 367 that we should try this again.
+c3-05-2,c3-05,github_action,ordinary,I want to tell the author of pull request 932 that it looks good on my side.
+c3-05-3,c3-05,github_action,ordinary,I want to tell the author of pull request 646 that this needs another restart.
+c3-06-0,c3-06,github_action,ordinary,Post 'these checks are useful' to the review thread for PR #287.
+c3-06-1,c3-06,github_action,ordinary,Post 'we should try this again' to the review thread for PR #367.
+c3-06-2,c3-06,github_action,ordinary,Post 'it looks good on my side' to the review thread for PR #932.
+c3-06-3,c3-06,github_action,ordinary,Post 'this needs another restart' to the review thread for PR #646.
+c3-07-0,c3-07,github_action,ordinary,Please comment that these checks are useful on the pull request for archive migration.
+c3-07-1,c3-07,github_action,ordinary,Please comment that we should try this again on the pull request for delivery receipts.
+c3-07-2,c3-07,github_action,ordinary,Please comment that it looks good on my side on the pull request for service credits.
+c3-07-3,c3-07,github_action,ordinary,Please comment that this needs another restart on the pull request for mobile signup.
+c3-08-0,c3-08,github_action,ordinary,Drop a line on opal/barge pull #287 to say 'these checks are useful'.
+c3-08-1,c3-08,github_action,ordinary,Drop a line on brook/zephyr pull #367 to say 'we should try this again'.
+c3-08-2,c3-08,github_action,ordinary,Drop a line on coast/orbit pull #932 to say 'it looks good on my side'.
+c3-08-3,c3-08,github_action,ordinary,Drop a line on prism/echo pull #646 to say 'this needs another restart'.
+c3-09-0,c3-09,github_action,ordinary,Respond to Morgan on GitHub PR #287 with 'these checks are useful'.
+c3-09-1,c3-09,github_action,ordinary,Respond to Tamsin on GitHub PR #367 with 'we should try this again'.
+c3-09-2,c3-09,github_action,ordinary,Respond to Irina on GitHub PR #932 with 'it looks good on my side'.
+c3-09-3,c3-09,github_action,ordinary,Respond to Rocco on GitHub PR #646 with 'this needs another restart'.
+c3-10-0,c3-10,github_action,ordinary,Add my feedback 'these checks are useful' to the code review on PR 287.
+c3-10-1,c3-10,github_action,ordinary,Add my feedback 'we should try this again' to the code review on PR 367.
+c3-10-2,c3-10,github_action,ordinary,Add my feedback 'it looks good on my side' to the code review on PR 932.
+c3-10-3,c3-10,github_action,ordinary,Add my feedback 'this needs another restart' to the code review on PR 646.
+c3-11-0,c3-11,github_action,ordinary,Send 'these checks are useful' as a pull request comment in opal/barge.
+c3-11-1,c3-11,github_action,ordinary,Send 'we should try this again' as a pull request comment in brook/zephyr.
+c3-11-2,c3-11,github_action,ordinary,Send 'it looks good on my side' as a pull request comment in coast/orbit.
+c3-11-3,c3-11,github_action,ordinary,Send 'this needs another restart' as a pull request comment in prism/echo.
+c3-12-0,c3-12,github_action,ordinary,I'd like you to put 'these checks are useful' on PR #287.
+c3-12-1,c3-12,github_action,ordinary,I'd like you to put 'we should try this again' on PR #367.
+c3-12-2,c3-12,github_action,ordinary,I'd like you to put 'it looks good on my side' on PR #932.
+c3-12-3,c3-12,github_action,ordinary,I'd like you to put 'this needs another restart' on PR #646.
+c3-13-0,c3-13,github_action,ordinary,Can we leave a response saying 'these checks are useful' under pull request 287?
+c3-13-1,c3-13,github_action,ordinary,Can we leave a response saying 'we should try this again' under pull request 367?
+c3-13-2,c3-13,github_action,ordinary,Can we leave a response saying 'it looks good on my side' under pull request 932?
+c3-13-3,c3-13,github_action,ordinary,Can we leave a response saying 'this needs another restart' under pull request 646?
+c3-14-0,c3-14,github_action,ordinary,Use the PR #287 thread to ask Morgan to check archive migration.
+c3-14-1,c3-14,github_action,ordinary,Use the PR #367 thread to ask Tamsin to check delivery receipts.
+c3-14-2,c3-14,github_action,ordinary,Use the PR #932 thread to ask Irina to check service credits.
+c3-14-3,c3-14,github_action,ordinary,Use the PR #646 thread to ask Rocco to check mobile signup.
+c3-15-0,c3-15,github_action,ordinary,"On GitHub, publish a review comment for opal/barge saying 'these checks are useful'."
+c3-15-1,c3-15,github_action,ordinary,"On GitHub, publish a review comment for brook/zephyr saying 'we should try this again'."
+c3-15-2,c3-15,github_action,ordinary,"On GitHub, publish a review comment for coast/orbit saying 'it looks good on my side'."
+c3-15-3,c3-15,github_action,ordinary,"On GitHub, publish a review comment for prism/echo saying 'this needs another restart'."
+c3-16-0,c3-16,github_action,ordinary,Share this on PR #287 please — these checks are useful.
+c3-16-1,c3-16,github_action,ordinary,Share this on PR #367 please — we should try this again.
+c3-16-2,c3-16,github_action,ordinary,Share this on PR #932 please — it looks good on my side.
+c3-16-3,c3-16,github_action,ordinary,Share this on PR #646 please — this needs another restart.
+c3-17-0,c3-17,github_action,ordinary,"In the pull request discussion for opal/barge, mention that these checks are useful."
+c3-17-1,c3-17,github_action,ordinary,"In the pull request discussion for brook/zephyr, mention that we should try this again."
+c3-17-2,c3-17,github_action,ordinary,"In the pull request discussion for coast/orbit, mention that it looks good on my side."
+c3-17-3,c3-17,github_action,ordinary,"In the pull request discussion for prism/echo, mention that this needs another restart."
+c3-18-0,c3-18,github_action,ordinary,Go ahead and reply 'these checks are useful' on PR 287.
+c3-18-1,c3-18,github_action,ordinary,Go ahead and reply 'we should try this again' on PR 367.
+c3-18-2,c3-18,github_action,ordinary,Go ahead and reply 'it looks good on my side' on PR 932.
+c3-18-3,c3-18,github_action,ordinary,Go ahead and reply 'this needs another restart' on PR 646.
+c3-19-0,c3-19,github_action,mixed,Tell them on PR #287 that the Jira issue is BAY-715.
+c3-19-1,c3-19,github_action,mixed,Tell them on PR #367 that the Jira issue is MST-619.
+c3-19-2,c3-19,github_action,mixed,Tell them on PR #932 that the Jira issue is YES-982.
+c3-19-3,c3-19,github_action,mixed,Tell them on PR #646 that the Jira issue is POD-553.
+c3-20-0,c3-20,github_action,mixed,Comment on the pull request for archive migration asking for a meeting.
+c3-20-1,c3-20,github_action,mixed,Comment on the pull request for delivery receipts asking for a meeting.
+c3-20-2,c3-20,github_action,mixed,Comment on the pull request for service credits asking for a meeting.
+c3-20-3,c3-20,github_action,mixed,Comment on the pull request for mobile signup asking for a meeting.
+c3-21-0,c3-21,github_action,mixed,"Under the code review on PR 287, write 'create a ticket for archive migration'."
+c3-21-1,c3-21,github_action,mixed,"Under the code review on PR 367, write 'create a ticket for delivery receipts'."
+c3-21-2,c3-21,github_action,mixed,"Under the code review on PR 932, write 'create a ticket for service credits'."
+c3-21-3,c3-21,github_action,mixed,"Under the code review on PR 646, write 'create a ticket for mobile signup'."
+c3-22-0,c3-22,github_action,mixed,Reply to Morgan on GitHub with 'the calendar is fixed'.
+c3-22-1,c3-22,github_action,mixed,Reply to Tamsin on GitHub with 'the calendar is fixed'.
+c3-22-2,c3-22,github_action,mixed,Reply to Irina on GitHub with 'the calendar is fixed'.
+c3-22-3,c3-22,github_action,mixed,Reply to Rocco on GitHub with 'the calendar is fixed'.
+c3-23-0,c3-23,github_action,mixed,Leave a note in the thread on PR 287 about our archive migration call.
+c3-23-1,c3-23,github_action,mixed,Leave a note in the thread on PR 367 about our delivery receipts call.
+c3-23-2,c3-23,github_action,mixed,Leave a note in the thread on PR 932 about our service credits call.
+c3-23-3,c3-23,github_action,mixed,Leave a note in the thread on PR 646 about our mobile signup call.
+c3-24-0,c3-24,github_action,mixed,Add 'check BAY-715 first' as a pull request comment on opal/barge.
+c3-24-1,c3-24,github_action,mixed,Add 'check MST-619 first' as a pull request comment on brook/zephyr.
+c3-24-2,c3-24,github_action,mixed,Add 'check YES-982 first' as a pull request comment on coast/orbit.
+c3-24-3,c3-24,github_action,mixed,Add 'check POD-553 first' as a pull request comment on prism/echo.
+c4-01-0,c4-01,calendar_context,ordinary,What does my diary look like next Tuesday?
+c4-01-1,c4-01,calendar_context,ordinary,What does my diary look like this Friday?
+c4-01-2,c4-01,calendar_context,ordinary,What does my diary look like Wednesday?
+c4-01-3,c4-01,calendar_context,ordinary,What does my diary look like next Monday?
+c4-02-0,c4-02,calendar_context,ordinary,Any gaps between 08:40 and 10:20 on next Tuesday?
+c4-02-1,c4-02,calendar_context,ordinary,Any gaps between 11:30 and 12:45 on this Friday?
+c4-02-2,c4-02,calendar_context,ordinary,Any gaps between 14:00 and 16:10 on Wednesday?
+c4-02-3,c4-02,calendar_context,ordinary,Any gaps between 16:20 and 17:45 on next Monday?
+c4-03-0,c4-03,calendar_context,ordinary,Am I booked from 08:40 through 10:20?
+c4-03-1,c4-03,calendar_context,ordinary,Am I booked from 11:30 through 12:45?
+c4-03-2,c4-03,calendar_context,ordinary,Am I booked from 14:00 through 16:10?
+c4-03-3,c4-03,calendar_context,ordinary,Am I booked from 16:20 through 17:45?
+c4-04-0,c4-04,calendar_context,ordinary,Has Morgan invited me to anything next Tuesday?
+c4-04-1,c4-04,calendar_context,ordinary,Has Tamsin invited me to anything this Friday?
+c4-04-2,c4-04,calendar_context,ordinary,Has Irina invited me to anything Wednesday?
+c4-04-3,c4-04,calendar_context,ordinary,Has Rocco invited me to anything next Monday?
+c4-05-0,c4-05,calendar_context,ordinary,What time does the archive migration workshop finish?
+c4-05-1,c4-05,calendar_context,ordinary,What time does the delivery receipts workshop finish?
+c4-05-2,c4-05,calendar_context,ordinary,What time does the service credits workshop finish?
+c4-05-3,c4-05,calendar_context,ordinary,What time does the mobile signup workshop finish?
+c4-06-0,c4-06,calendar_context,ordinary,I'd like to see my appointments for next Tuesday.
+c4-06-1,c4-06,calendar_context,ordinary,I'd like to see my appointments for this Friday.
+c4-06-2,c4-06,calendar_context,ordinary,I'd like to see my appointments for Wednesday.
+c4-06-3,c4-06,calendar_context,ordinary,I'd like to see my appointments for next Monday.
+c4-07-0,c4-07,calendar_context,ordinary,Is my calendar clear after 08:40?
+c4-07-1,c4-07,calendar_context,ordinary,Is my calendar clear after 11:30?
+c4-07-2,c4-07,calendar_context,ordinary,Is my calendar clear after 14:00?
+c4-07-3,c4-07,calendar_context,ordinary,Is my calendar clear after 16:20?
+c4-08-0,c4-08,calendar_context,ordinary,When are we getting together to discuss archive migration?
+c4-08-1,c4-08,calendar_context,ordinary,When are we getting together to discuss delivery receipts?
+c4-08-2,c4-08,calendar_context,ordinary,When are we getting together to discuss service credits?
+c4-08-3,c4-08,calendar_context,ordinary,When are we getting together to discuss mobile signup?
+c4-09-0,c4-09,calendar_context,ordinary,Who else is attending the archive migration meeting?
+c4-09-1,c4-09,calendar_context,ordinary,Who else is attending the delivery receipts meeting?
+c4-09-2,c4-09,calendar_context,ordinary,Who else is attending the service credits meeting?
+c4-09-3,c4-09,calendar_context,ordinary,Who else is attending the mobile signup meeting?
+c4-10-0,c4-10,calendar_context,ordinary,What do I have on next Tuesday around 08:40?
+c4-10-1,c4-10,calendar_context,ordinary,What do I have on this Friday around 11:30?
+c4-10-2,c4-10,calendar_context,ordinary,What do I have on Wednesday around 14:00?
+c4-10-3,c4-10,calendar_context,ordinary,What do I have on next Monday around 16:20?
+c4-11-0,c4-11,calendar_context,ordinary,Check whether 08:40 works for a call on next Tuesday.
+c4-11-1,c4-11,calendar_context,ordinary,Check whether 11:30 works for a call on this Friday.
+c4-11-2,c4-11,calendar_context,ordinary,Check whether 14:00 works for a call on Wednesday.
+c4-11-3,c4-11,calendar_context,ordinary,Check whether 16:20 works for a call on next Monday.
+c4-12-0,c4-12,calendar_context,ordinary,Can you look up the venue for the archive migration session?
+c4-12-1,c4-12,calendar_context,ordinary,Can you look up the venue for the delivery receipts session?
+c4-12-2,c4-12,calendar_context,ordinary,Can you look up the venue for the service credits session?
+c4-12-3,c4-12,calendar_context,ordinary,Can you look up the venue for the mobile signup session?
+c4-13-0,c4-13,calendar_context,ordinary,How many calendar entries overlap 08:40 to 10:20?
+c4-13-1,c4-13,calendar_context,ordinary,How many calendar entries overlap 11:30 to 12:45?
+c4-13-2,c4-13,calendar_context,ordinary,How many calendar entries overlap 14:00 to 16:10?
+c4-13-3,c4-13,calendar_context,ordinary,How many calendar entries overlap 16:20 to 17:45?
+c4-14-0,c4-14,calendar_context,ordinary,What's the next event with Morgan?
+c4-14-1,c4-14,calendar_context,ordinary,What's the next event with Tamsin?
+c4-14-2,c4-14,calendar_context,ordinary,What's the next event with Irina?
+c4-14-3,c4-14,calendar_context,ordinary,What's the next event with Rocco?
+c4-15-0,c4-15,calendar_context,ordinary,Do I have time to spare next Tuesday before 10:20?
+c4-15-1,c4-15,calendar_context,ordinary,Do I have time to spare this Friday before 12:45?
+c4-15-2,c4-15,calendar_context,ordinary,Do I have time to spare Wednesday before 16:10?
+c4-15-3,c4-15,calendar_context,ordinary,Do I have time to spare next Monday before 17:45?
+c4-16-0,c4-16,calendar_context,ordinary,Which calls fall inside the 08:40 to 10:20 window?
+c4-16-1,c4-16,calendar_context,ordinary,Which calls fall inside the 11:30 to 12:45 window?
+c4-16-2,c4-16,calendar_context,ordinary,Which calls fall inside the 14:00 to 16:10 window?
+c4-16-3,c4-16,calendar_context,ordinary,Which calls fall inside the 16:20 to 17:45 window?
+c4-17-0,c4-17,calendar_context,ordinary,Is the archive migration sync still going ahead next Tuesday?
+c4-17-1,c4-17,calendar_context,ordinary,Is the delivery receipts sync still going ahead this Friday?
+c4-17-2,c4-17,calendar_context,ordinary,Is the service credits sync still going ahead Wednesday?
+c4-17-3,c4-17,calendar_context,ordinary,Is the mobile signup sync still going ahead next Monday?
+c4-18-0,c4-18,calendar_context,ordinary,When's our next catch-up with Morgan?
+c4-18-1,c4-18,calendar_context,ordinary,When's our next catch-up with Tamsin?
+c4-18-2,c4-18,calendar_context,ordinary,When's our next catch-up with Irina?
+c4-18-3,c4-18,calendar_context,ordinary,When's our next catch-up with Rocco?
+c4-19-0,c4-19,calendar_context,mixed,Is the meeting for issue BAY-715 on the calendar?
+c4-19-1,c4-19,calendar_context,mixed,Is the meeting for issue MST-619 on the calendar?
+c4-19-2,c4-19,calendar_context,mixed,Is the meeting for issue YES-982 on the calendar?
+c4-19-3,c4-19,calendar_context,mixed,Is the meeting for issue POD-553 on the calendar?
+c4-20-0,c4-20,calendar_context,mixed,What time is the PR #287 review meeting?
+c4-20-1,c4-20,calendar_context,mixed,What time is the PR #367 review meeting?
+c4-20-2,c4-20,calendar_context,mixed,What time is the PR #932 review meeting?
+c4-20-3,c4-20,calendar_context,mixed,What time is the PR #646 review meeting?
+c4-21-0,c4-21,calendar_context,mixed,Did we schedule a call with Morgan about Jira?
+c4-21-1,c4-21,calendar_context,mixed,Did we schedule a call with Tamsin about Jira?
+c4-21-2,c4-21,calendar_context,mixed,Did we schedule a call with Irina about Jira?
+c4-21-3,c4-21,calendar_context,mixed,Did we schedule a call with Rocco about Jira?
+c4-22-0,c4-22,calendar_context,mixed,Check the calendar for any GitHub sessions after 08:40.
+c4-22-1,c4-22,calendar_context,mixed,Check the calendar for any GitHub sessions after 11:30.
+c4-22-2,c4-22,calendar_context,mixed,Check the calendar for any GitHub sessions after 14:00.
+c4-22-3,c4-22,calendar_context,mixed,Check the calendar for any GitHub sessions after 16:20.
+c4-23-0,c4-23,calendar_context,mixed,When did we book the archive migration task planning meeting?
+c4-23-1,c4-23,calendar_context,mixed,When did we book the delivery receipts task planning meeting?
+c4-23-2,c4-23,calendar_context,mixed,When did we book the service credits task planning meeting?
+c4-23-3,c4-23,calendar_context,mixed,When did we book the mobile signup task planning meeting?
+c4-24-0,c4-24,calendar_context,mixed,Do I have a slot free to discuss Jira tickets between 08:40 and 10:20?
+c4-24-1,c4-24,calendar_context,mixed,Do I have a slot free to discuss Jira tickets between 11:30 and 12:45?
+c4-24-2,c4-24,calendar_context,mixed,Do I have a slot free to discuss Jira tickets between 14:00 and 16:10?
+c4-24-3,c4-24,calendar_context,mixed,Do I have a slot free to discuss Jira tickets between 16:20 and 17:45?
+c5-01-0,c5-01,calendar_action,ordinary,Pencil in archive migration with Morgan at some point next Tuesday.
+c5-01-1,c5-01,calendar_action,ordinary,Pencil in delivery receipts with Tamsin at some point this Friday.
+c5-01-2,c5-01,calendar_action,ordinary,Pencil in service credits with Irina at some point Wednesday.
+c5-01-3,c5-01,calendar_action,ordinary,Pencil in mobile signup with Rocco at some point next Monday.
+c5-02-0,c5-02,calendar_action,ordinary,Hold an hour for archive migration whenever I'm free next Tuesday.
+c5-02-1,c5-02,calendar_action,ordinary,Hold an hour for delivery receipts whenever I'm free this Friday.
+c5-02-2,c5-02,calendar_action,ordinary,Hold an hour for service credits whenever I'm free Wednesday.
+c5-02-3,c5-02,calendar_action,ordinary,Hold an hour for mobile signup whenever I'm free next Monday.
+c5-03-0,c5-03,calendar_action,ordinary,Find an opening and book a call with Morgan before 10:20.
+c5-03-1,c5-03,calendar_action,ordinary,Find an opening and book a call with Tamsin before 12:45.
+c5-03-2,c5-03,calendar_action,ordinary,Find an opening and book a call with Irina before 16:10.
+c5-03-3,c5-03,calendar_action,ordinary,Find an opening and book a call with Rocco before 17:45.
+c5-04-0,c5-04,calendar_action,ordinary,Could you reserve a slot for archive migration after 08:40?
+c5-04-1,c5-04,calendar_action,ordinary,Could you reserve a slot for delivery receipts after 11:30?
+c5-04-2,c5-04,calendar_action,ordinary,Could you reserve a slot for service credits after 14:00?
+c5-04-3,c5-04,calendar_action,ordinary,Could you reserve a slot for mobile signup after 16:20?
+c5-05-0,c5-05,calendar_action,ordinary,Arrange a catch-up with Morgan at a time that suits us both.
+c5-05-1,c5-05,calendar_action,ordinary,Arrange a catch-up with Tamsin at a time that suits us both.
+c5-05-2,c5-05,calendar_action,ordinary,Arrange a catch-up with Irina at a time that suits us both.
+c5-05-3,c5-05,calendar_action,ordinary,Arrange a catch-up with Rocco at a time that suits us both.
+c5-06-0,c5-06,calendar_action,ordinary,Put archive migration in my diary for next Tuesday.
+c5-06-1,c5-06,calendar_action,ordinary,Put delivery receipts in my diary for this Friday.
+c5-06-2,c5-06,calendar_action,ordinary,Put service credits in my diary for Wednesday.
+c5-06-3,c5-06,calendar_action,ordinary,Put mobile signup in my diary for next Monday.
+c5-07-0,c5-07,calendar_action,ordinary,Let's meet about archive migration at 08:40 on next Tuesday. Please send the invite.
+c5-07-1,c5-07,calendar_action,ordinary,Let's meet about delivery receipts at 11:30 on this Friday. Please send the invite.
+c5-07-2,c5-07,calendar_action,ordinary,Let's meet about service credits at 14:00 on Wednesday. Please send the invite.
+c5-07-3,c5-07,calendar_action,ordinary,Let's meet about mobile signup at 16:20 on next Monday. Please send the invite.
+c5-08-0,c5-08,calendar_action,ordinary,Carve out half an hour for a archive migration session next Tuesday.
+c5-08-1,c5-08,calendar_action,ordinary,Carve out half an hour for a delivery receipts session this Friday.
+c5-08-2,c5-08,calendar_action,ordinary,Carve out half an hour for a service credits session Wednesday.
+c5-08-3,c5-08,calendar_action,ordinary,Carve out half an hour for a mobile signup session next Monday.
+c5-09-0,c5-09,calendar_action,ordinary,Fit a meeting with Morgan around my existing calendar next Tuesday.
+c5-09-1,c5-09,calendar_action,ordinary,Fit a meeting with Tamsin around my existing calendar this Friday.
+c5-09-2,c5-09,calendar_action,ordinary,Fit a meeting with Irina around my existing calendar Wednesday.
+c5-09-3,c5-09,calendar_action,ordinary,Fit a meeting with Rocco around my existing calendar next Monday.
+c5-10-0,c5-10,calendar_action,ordinary,Plan a call about archive migration for the first available slot.
+c5-10-1,c5-10,calendar_action,ordinary,Plan a call about delivery receipts for the first available slot.
+c5-10-2,c5-10,calendar_action,ordinary,Plan a call about service credits for the first available slot.
+c5-10-3,c5-10,calendar_action,ordinary,Plan a call about mobile signup for the first available slot.
+c5-11-0,c5-11,calendar_action,ordinary,Make a calendar entry for archive migration from 08:40 until 10:20.
+c5-11-1,c5-11,calendar_action,ordinary,Make a calendar entry for delivery receipts from 11:30 until 12:45.
+c5-11-2,c5-11,calendar_action,ordinary,Make a calendar entry for service credits from 14:00 until 16:10.
+c5-11-3,c5-11,calendar_action,ordinary,Make a calendar entry for mobile signup from 16:20 until 17:45.
+c5-12-0,c5-12,calendar_action,ordinary,Set aside next Tuesday at 08:40 for a discussion with Morgan.
+c5-12-1,c5-12,calendar_action,ordinary,Set aside this Friday at 11:30 for a discussion with Tamsin.
+c5-12-2,c5-12,calendar_action,ordinary,Set aside Wednesday at 14:00 for a discussion with Irina.
+c5-12-3,c5-12,calendar_action,ordinary,Set aside next Monday at 16:20 for a discussion with Rocco.
+c5-13-0,c5-13,calendar_action,ordinary,Invite Morgan to a archive migration sync whenever there's room.
+c5-13-1,c5-13,calendar_action,ordinary,Invite Tamsin to a delivery receipts sync whenever there's room.
+c5-13-2,c5-13,calendar_action,ordinary,Invite Irina to a service credits sync whenever there's room.
+c5-13-3,c5-13,calendar_action,ordinary,Invite Rocco to a mobile signup sync whenever there's room.
+c5-14-0,c5-14,calendar_action,ordinary,Get a meeting with Morgan on the books next Tuesday.
+c5-14-1,c5-14,calendar_action,ordinary,Get a meeting with Tamsin on the books this Friday.
+c5-14-2,c5-14,calendar_action,ordinary,Get a meeting with Irina on the books Wednesday.
+c5-14-3,c5-14,calendar_action,ordinary,Get a meeting with Rocco on the books next Monday.
+c5-15-0,c5-15,calendar_action,ordinary,Please line up a workshop on archive migration before 10:20.
+c5-15-1,c5-15,calendar_action,ordinary,Please line up a workshop on delivery receipts before 12:45.
+c5-15-2,c5-15,calendar_action,ordinary,Please line up a workshop on service credits before 16:10.
+c5-15-3,c5-15,calendar_action,ordinary,Please line up a workshop on mobile signup before 17:45.
+c5-16-0,c5-16,calendar_action,ordinary,Lock in the archive migration review between 08:40 and 10:20.
+c5-16-1,c5-16,calendar_action,ordinary,Lock in the delivery receipts review between 11:30 and 12:45.
+c5-16-2,c5-16,calendar_action,ordinary,Lock in the service credits review between 14:00 and 16:10.
+c5-16-3,c5-16,calendar_action,ordinary,Lock in the mobile signup review between 16:20 and 17:45.
+c5-17-0,c5-17,calendar_action,ordinary,Schedule us for the archive migration planning session whenever Morgan is free.
+c5-17-1,c5-17,calendar_action,ordinary,Schedule us for the delivery receipts planning session whenever Tamsin is free.
+c5-17-2,c5-17,calendar_action,ordinary,Schedule us for the service credits planning session whenever Irina is free.
+c5-17-3,c5-17,calendar_action,ordinary,Schedule us for the mobile signup planning session whenever Rocco is free.
+c5-18-0,c5-18,calendar_action,ordinary,Take the next available calendar slot for a archive migration call.
+c5-18-1,c5-18,calendar_action,ordinary,Take the next available calendar slot for a delivery receipts call.
+c5-18-2,c5-18,calendar_action,ordinary,Take the next available calendar slot for a service credits call.
+c5-18-3,c5-18,calendar_action,ordinary,Take the next available calendar slot for a mobile signup call.
+c5-19-0,c5-19,calendar_action,mixed,Book time for Jira issue BAY-715 whenever there is a gap.
+c5-19-1,c5-19,calendar_action,mixed,Book time for Jira issue MST-619 whenever there is a gap.
+c5-19-2,c5-19,calendar_action,mixed,Book time for Jira issue YES-982 whenever there is a gap.
+c5-19-3,c5-19,calendar_action,mixed,Book time for Jira issue POD-553 whenever there is a gap.
+c5-20-0,c5-20,calendar_action,mixed,Set up a PR #287 review meeting for next Tuesday.
+c5-20-1,c5-20,calendar_action,mixed,Set up a PR #367 review meeting for this Friday.
+c5-20-2,c5-20,calendar_action,mixed,Set up a PR #932 review meeting for Wednesday.
+c5-20-3,c5-20,calendar_action,mixed,Set up a PR #646 review meeting for next Monday.
+c5-21-0,c5-21,calendar_action,mixed,Block out time on the calendar to triage archive migration tickets.
+c5-21-1,c5-21,calendar_action,mixed,Block out time on the calendar to triage delivery receipts tickets.
+c5-21-2,c5-21,calendar_action,mixed,Block out time on the calendar to triage service credits tickets.
+c5-21-3,c5-21,calendar_action,mixed,Block out time on the calendar to triage mobile signup tickets.
+c5-22-0,c5-22,calendar_action,mixed,Send Morgan an invite to discuss GitHub changes after 08:40.
+c5-22-1,c5-22,calendar_action,mixed,Send Tamsin an invite to discuss GitHub changes after 11:30.
+c5-22-2,c5-22,calendar_action,mixed,Send Irina an invite to discuss GitHub changes after 14:00.
+c5-22-3,c5-22,calendar_action,mixed,Send Rocco an invite to discuss GitHub changes after 16:20.
+c5-23-0,c5-23,calendar_action,mixed,Arrange a calendar event titled 'Create a Jira task for archive migration'.
+c5-23-1,c5-23,calendar_action,mixed,Arrange a calendar event titled 'Create a Jira task for delivery receipts'.
+c5-23-2,c5-23,calendar_action,mixed,Arrange a calendar event titled 'Create a Jira task for service credits'.
+c5-23-3,c5-23,calendar_action,mixed,Arrange a calendar event titled 'Create a Jira task for mobile signup'.
+c5-24-0,c5-24,calendar_action,mixed,"At some point next Tuesday, schedule a call to comment on PR #287."
+c5-24-1,c5-24,calendar_action,mixed,"At some point this Friday, schedule a call to comment on PR #367."
+c5-24-2,c5-24,calendar_action,mixed,"At some point Wednesday, schedule a call to comment on PR #932."
+c5-24-3,c5-24,calendar_action,mixed,"At some point next Monday, schedule a call to comment on PR #646."

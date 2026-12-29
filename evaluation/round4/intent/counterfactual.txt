@@ -1,0 +1,83 @@
+[jira_context]
+I'm looking for the Jira item titled '{topic}'.
+Did we enter '{topic}' as a bug?
+Has anybody dropped '{msg}' into the comments on {key} yet?
+Does the text 'send {person} a meeting invite' appear under {key}?
+Re the work for {topic}, can you surface its issue in Jira?
+Can you see '{msg}' in the issue tracker for {key}?
+I want to know whether {key} has a note from {person}.
+Check our Jira board for 'follow up PR {num}'.
+Does issue {key} carry the message '{msg}'?
+I need the Jira task that refers to {repo}.
+Is there a remark under {key} about arranging a {topic} workshop?
+Which comment in {key} suggests merging PR #{num}?
+
+[jira_action]
+I'm looking to file a Jira item titled '{topic}'.
+Can you enter '{topic}' as a bug?
+Drop '{msg}' into the comments on {key} now please.
+Include the text 'send {person} a meeting invite' under {key} as a comment.
+Re the work for {topic}, can you submit an issue in Jira?
+Can you record '{msg}' in the issue tracker for {key}?
+I want {key} to have a note saying '{msg}'.
+Put 'follow up PR {num}' on our Jira board as a task.
+Update issue {key} with the message '{msg}'.
+I need a new Jira task referring to {repo}.
+Leave a remark under {key} about arranging a {topic} workshop.
+Post a comment in {key} suggesting we merge PR #{num}.
+
+[github_context]
+Did my reply get through on GitHub pull #{num}?
+Can you find '{msg}' in the discussion of PR {num}?
+Did the reviewer comment on {repo} PR {num} about our calendar?
+Does the note under pull request {num} mention {key}?
+What does {person}'s comment on GitHub PR {num} say?
+Please bring up the review note '{msg}' in {repo} on GitHub.
+Is someone asking for a meeting on pull request {num}?
+Did we thank {person} for the code on PR #{num}?
+Has a reminder about the Jira ticket appeared on GitHub PR {num}?
+Any response about {topic} in the pull request thread?
+Did {person} write 'open a Jira issue' on PR {num}?
+Can you display the remark that says '{msg}' on pull request {num}?
+
+[github_action]
+Send my reply '{msg}' through on GitHub pull #{num}.
+Can you insert '{msg}' in the discussion of PR {num}?
+Comment on {repo} PR {num} about our calendar.
+In a note under pull request {num} mention {key}.
+Say '{msg}' in a comment on GitHub PR {num}.
+Please submit the review note '{msg}' in {repo} on GitHub.
+Ask for a meeting on pull request {num}.
+Thank {person} for the code in a reply on PR #{num}.
+Leave a reminder about the Jira ticket on GitHub PR {num}.
+Respond about {topic} in the pull request thread.
+Write 'open a Jira issue' on PR {num}.
+Can you add the remark '{msg}' on pull request {num}?
+
+[calendar_context]
+Did I put a {topic} catch-up in my diary for {day}?
+Is my schedule blocked from {start} till {end}?
+Has an invitation to discuss PR {num} gone out yet?
+Did the planning call on {key} get a free slot?
+Is some time set aside for {person} on {day}?
+Have we arranged anything about {topic} in the morning?
+Is the next opening for a {topic} meeting after {start}?
+When did we reserve the room for the Jira meeting {day}?
+Is there a {topic} check-in on the calendar before {end}?
+Has a call about pull request {num} been scheduled?
+What slots are free after {start} for the {topic} call?
+Is there an event to go over the tasks for {repo}?
+
+[calendar_action]
+Put a {topic} catch-up in my diary for {day}.
+Block my schedule from {start} till {end}.
+Send an invitation to discuss PR {num} when there's a free slot.
+Give the planning call on {key} the first free slot.
+Set some time aside for {person} on {day}.
+Arrange a meeting about {topic} for any morning.
+Book the next opening for a {topic} meeting after {start}.
+Reserve time in my diary for the Jira meeting {day}.
+Put a {topic} check-in on the calendar before {end}.
+Get a call about pull request {num} scheduled whenever you can.
+Use a free slot after {start} for the {topic} call.
+Add an event to go over the tasks for {repo}.

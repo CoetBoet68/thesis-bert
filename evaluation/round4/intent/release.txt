@@ -1,0 +1,107 @@
+[jira_context]
+{person} asked for a rundown of the tasks under {key}.
+Remind me of the original request in Jira for {topic}.
+How long has {key} been with the current assignee?
+Let me read the latest reply on Jira about {topic}.
+Give me all bugs reported since {day}.
+Did {person} claim the {topic} story?
+We're going into planning. Show me the open epics in Jira for {person}.
+Which release is {key} due for?
+Look for the ticket number for {topic}.
+Are the engineer's notes on {key} still there?
+Does the sprint list a Jira item for {topic}?
+Was {key} ever reopened?
+Locate the work item for PR #{num} on our Jira board.
+When did the ticket about missing events on {day} arrive?
+What does {key} say about inviting {person} to our call?
+Can I read the Jira remarks from the GitHub team on {topic}?
+
+[jira_action]
+Here's a new bug to log in Jira. The {topic} page times out.
+On {key}, can you add this detail as a comment? {msg}.
+Submit {topic} to our Jira backlog as an epic.
+Will you send '{msg}' as a reply under ticket {key}?
+Please get an issue started for the {topic} fix.
+Give me a new story in Jira for improving {topic}.
+A short update for the {key} discussion please — {msg}.
+Could you put together a task on Jira for {person} to review {topic}?
+Take '{msg}' and add it as a note against {key}.
+Please enter {topic} as a defect report in Jira.
+File a ticket to check why {topic} is slow.
+Can you log '{msg}' as a response to {person} in {key}?
+Add a task to Jira to prepare for the {topic} check-in.
+On issue {key}, request a code review from {person} in a comment.
+Post 'meeting moved to {day}' against ticket {key}.
+Create a defect in Jira for PR #{num}.
+
+[github_context]
+Has the pull by {person} for {repo} passed review?
+How far along is the review for PR {num}?
+Is there a description for the {topic} pull request?
+Can I get a list of the maintainers who weighed in on GitHub PR #{num}?
+What was the feedback on my GitHub contribution to {repo}?
+Tell me which pull requests were closed on {day}.
+I've forgotten what PR {num} was meant to do.
+When can we merge pull request #{num} in {repo}?
+Does the GitHub review thread include anything from {person}?
+Any changes waiting for sign off in the {repo} repo on GitHub?
+What was the latest reply under pull #{num}?
+Take me through the PRs that are blocked for {topic}.
+Is there a link to the Jira task in PR {num}?
+Did anyone comment about a follow-up session on GitHub pull #{num}?
+Look up the pull request that closed {key}.
+Show me GitHub reviews mentioning the calendar event {topic}.
+
+[github_action]
+Please pass this on in the PR #{num} discussion — {msg}.
+Post a reply in GitHub asking {person} to look at the new changes.
+On pull request #{num} please tell them '{msg}'.
+Will you note on PR {num} that {msg}?
+For {repo}, leave a comment in the review thread of pull #{num}.
+Add my opinion about {topic} to the GitHub pull discussion.
+Under GitHub PR #{num}, remind {person} to rerun CI.
+I have a comment for pull request {num}. Post '{msg}'.
+Answer the reviewer of PR {num} with '{msg}'.
+Put my reply on GitHub for {repo} PR {num} saying '{msg}'.
+Tell the author of PR #{num} in a comment to wait for {person}.
+Send this response under the pull request on {repo} — {msg}.
+Put 'ticket {key} is ready' in a comment on PR {num}.
+Respond to PR {num} with a question about our next workshop.
+In a GitHub comment on {repo}, ask {person} when the event ends.
+Publish 'file a Jira bug for {topic}' on pull request {num}.
+
+[calendar_context]
+Before I take the train, is my diary empty on {day}?
+I need to know who's coming to our {topic} briefing.
+Can I see a gap of thirty minutes on {day}?
+What did I have booked over lunch on {day}?
+Has my meeting with {person} moved?
+Look for an event containing {topic} in the title.
+Any appointments inside the period from {start} until {end}?
+Tell me if {start} is already taken on {day}.
+What's the venue for this week's {topic} review?
+Is there an invite from {person} for a quick chat?
+Read off my agenda starting at {start}.
+Do my calls on {day} include {topic}?
+Have I got a review of {key} in my diary?
+When is my next meeting about GitHub access for {repo}?
+How long is the Jira workshop on {day}?
+Is any time blocked in the calendar to review PR {num}?
+
+[calendar_action]
+I'll take any open time on {day} for a chat with {person}. Please book it.
+Could you add an appointment at {start} for the {topic} review?
+Send a calendar invitation to {person} for coffee on {day}.
+Put a hold on my calendar for {topic} sometime before {end}.
+On {day}, arrange the next catch-up in any available slot.
+I want an hour blocked off for {topic} whenever it fits.
+Make the {topic} planning call happen at {start} on {day}.
+Please put {person} in for a call when I have a gap.
+Book the first slot on {day} for our {topic} catch-up.
+Add a session with {person} to my schedule, time flexible.
+Can we get a calendar hold for {topic} around {start}?
+Pick any hour on {day} and schedule our checkpoint.
+Set aside an hour to work through the issues in Jira on {day}.
+Put a meeting called 'PR {num} review' on the team calendar.
+Find a free slot after {end} and invite {person} to a Jira session.
+Set up my next review meeting for ticket {key}.

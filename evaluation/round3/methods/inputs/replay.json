@@ -1,0 +1,26 @@
+{
+  "dose.csv": {
+    "sha256": "7dcf35f17a4137821e7e00ddb91fbc7813de286194fb9ffec11ee2e908b770f1",
+    "rows": 50
+  },
+  "dose_stream.csv": {
+    "sha256": "9a924ed8252c1c4db6ec075bd7b572bf5ad8ef727b07c62c8afd459663017fd5",
+    "rows": 14025
+  },
+  "dose_predictions.csv": {
+    "sha256": "214e6092915a78e5b33ebc9a93908cf4bfb528900cde64388b3c8b600f104cce",
+    "rows": 48050
+  },
+  "majority_test.csv": {
+    "sha256": "de9270b53213e11adcfde2b610f99e499f543aef85ae39979a6e169c4c587471",
+    "rows": 961
+  },
+  "rules_test.csv": {
+    "sha256": "9865a6f117a41f105bd9aba4b7ea25d1c16116897eac4bacd542ae2d5012256a",
+    "rows": 961
+  },
+  "svm_test.csv": {
+    "sha256": "fa600b191d21777bed33f48d400917b8722370ed863b60f297fa2ab7d29deb6b",
+    "rows": 961
+  }
+}

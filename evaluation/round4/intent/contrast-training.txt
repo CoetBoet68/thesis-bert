@@ -1,0 +1,131 @@
+[jira_context]
+Did someone add a response under {key} yet?
+Have we created a work item about {topic}?
+Who owns the defect {key}?
+Who made this Jira story for {topic}?
+Could I read the thread attached to {key}?
+Has a note been added to the issue about {topic}?
+Get me the feedback on {key} from the reviewer.
+Retrieve any tickets referencing GitHub PR {num}.
+Can I see the issue about the meeting with {person}?
+Any defects outstanding on {topic} lately?
+Look up {key} for its GitHub link.
+Is '{msg}' the newest comment on {key}?
+Who's responsible for {key}?
+Read back the response to {person} in {key}.
+What's our Jira team's opinion of the {topic} meeting?
+Is there already an issue regarding {topic}?
+Did {person} report the defect in Jira?
+Find {key} and display the review notes.
+Which tasks address the failing invitation for {topic}?
+Check if '{msg}' was posted to ticket {key}.
+
+[jira_action]
+Initiate a defect on our tracker for {topic}.
+Here's something to put under {key} as a response — {msg}.
+Tell {person} '{msg}' in the comments area for {key}.
+Leave the following message to the reviewer in {key} — {msg}.
+Record this in {key}. {msg}.
+Update the issue {key} by noting '{msg}'.
+Start a work item to handle {topic} please.
+Draft a new story about {topic} and enter it into Jira.
+Could I ask for a new defect about {topic}?
+Log '{msg}' as a comment for the person who created {key}.
+Register a new issue covering {topic}.
+Send this response under {key} — {msg}.
+Let's create a work item for {topic}.
+Can you tag {person} in a comment on {key}?
+Open a bug named 'PR {num} has issues'.
+Record a note on Jira about the GitHub feedback for {repo}.
+Would you put '{msg}' in the replies for {key}?
+Make an issue recording the new session on {topic}.
+Please update ticket {key} to say '{msg}'.
+On {key} add some feedback for {person} about the review meeting.
+
+[github_context]
+Did the pull request receive the reply '{msg}'?
+Can you show me the comments on PR {num}?
+Has GitHub flagged PR #{num} for review?
+When did we post the note to pull request {num}?
+Get me the pull request that mentions issue {key}.
+Is there a code review discussion on GitHub about {topic}?
+Which PR addresses the meeting task for {topic}?
+How many comments did {person} leave on GitHub?
+What do we know about pull #{num}?
+Who's doing the review on PR {num}?
+What does {person} want in the pull request?
+Check if the review on GitHub includes '{msg}'.
+Did we add {key} in our pull request notes?
+List PRs submitted during our {topic} session.
+Is GitHub PR {num} for the ticket backlog?
+Which review comments on {repo} were answered in GitHub?
+Read GitHub comments on the pull related to {key}.
+Is my PR on {topic} still awaiting changes?
+What's the latest from the pull discussion in {repo}?
+What was discussed in the code review on GitHub with {person}?
+
+[github_action]
+Add to PR {num} that {msg}.
+Let's give feedback in GitHub on the patch by {person}.
+Ask {person} to comment via a GitHub reply.
+Reply in PR {num} and mention Jira issue {key}.
+Please post a new PR note in {repo} about {key}.
+Tell the reviewer of pull request {num} to add tests.
+Please share '{msg}' on the pull request in {repo}.
+Remind {person} to book a meeting via GitHub comment.
+Add a review comment referring to {key} on PR {num}.
+On the PR for {repo} record a question about {topic}.
+Enter the response '{msg}' into GitHub PR {num}.
+Include '{msg}' in a comment on GitHub pull #{num}.
+For PR {num} send this review response — {msg}.
+Send a comment through GitHub about the Jira backlog {key}.
+Comment on pull request {num} that the meeting is over.
+Could I ask you to respond '{msg}' on GitHub PR {num}?
+I'd like a new message posted to PR {num} — {msg}.
+Share this in the pull discussion — {msg}.
+Write a note in the pull request thread on {repo} and mention task {key}.
+Post '{msg}' on pull request #{num} right away.
+
+[calendar_context]
+Would {start} be a good time to ring {person}?
+Can I make a call between {start} and {end}?
+Any meetings already on the books {day}?
+Did we send an invite for the {topic} call?
+What time can we schedule a meeting with {person}?
+Are there any unscheduled hours on {date}?
+Did we put {topic} in the diary for {date}?
+Do I have any reviews scheduled for {day}?
+Who is in the event for Jira issue {key}?
+Does PR {num} have a meeting planned?
+Any calendar entries for discussing the issues in {repo}?
+Am I free to call {person} after {start}?
+When was the session to review {key} scheduled?
+Can you show the events from {start} till {end}?
+Who is on my agenda on {date}?
+Are we able to meet at {start}?
+Have I arranged to meet with {person}?
+Check whether the calendar has an event for {topic}.
+Were any calls added for {date}?
+Get my schedule running from {start} to {end}.
+
+[calendar_action]
+Add a review to my schedule for {date}, whichever time works.
+Please organise a meeting on {date}, the time is flexible.
+Book a session with {person} for an open hour on {date}.
+Set up a call to review Jira issue {key} in the next available slot.
+I want a new calendar meeting for PR {num}.
+Add the {topic} review on {date} at any time.
+Can you put time in my diary for {topic} for me?
+Block the diary for {topic} at some suitable time.
+Any time {day} works for my call with {person}, schedule it.
+Invite the team to a session titled 'Jira issue {key}'.
+Create a calendar entry for {topic} in the first gap {day}.
+Get me an appointment for {date} whenever the calendar is free.
+Add a planning session on {date} to suit everyone.
+Arrange a review on {date} with no time preference.
+Give me time for the {topic} meeting on {date}, pick an opening.
+Book time for a task review {day}.
+Reserve time after {start} for the GitHub triage session.
+Can you add a short briefing with {person} whenever my calendar is clear?
+Plan an event titled 'review task {key}' for {date}.
+Please block off any free slot to meet {person} on {date}.
