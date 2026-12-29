@@ -1,0 +1,14 @@
+{"item": "02-issue", "isolated": "jira_action", "direct": {"type": "read", "endpoint": "/jira/issues:search", "body": {"issue_id": "KAN-1646"}}, "revision": "06dfab70ab51c6abf4da0f9fe2c812f27aead28b"}
+{"item": "03-issue", "isolated": "jira_action", "direct": {"type": "read", "endpoint": "/jira/issues:search", "body": {"issue_id": "KAN-1653"}}, "revision": "06dfab70ab51c6abf4da0f9fe2c812f27aead28b"}
+{"item": "04-issue", "isolated": "jira_action", "direct": {"type": "read", "endpoint": "/jira/issues:search", "body": {"issue_id": "KAN-1660"}}, "revision": "06dfab70ab51c6abf4da0f9fe2c812f27aead28b"}
+{"item": "05-issue", "isolated": "jira_action", "direct": {"type": "read", "endpoint": "/jira/issues:search", "body": {"issue_id": "KAN-1667"}}, "revision": "06dfab70ab51c6abf4da0f9fe2c812f27aead28b"}
+{"item": "06-events", "isolated": "calendar_action", "direct": {"type": "read", "shortcut": "calendar"}, "revision": "06dfab70ab51c6abf4da0f9fe2c812f27aead28b"}
+{"item": "07-issue", "isolated": "jira_action", "direct": {"type": "read", "endpoint": "/jira/issues:search", "body": {"issue_id": "KAN-1681"}}, "revision": "06dfab70ab51c6abf4da0f9fe2c812f27aead28b"}
+{"item": "08-issue", "isolated": "jira_action", "direct": {"type": "read", "endpoint": "/jira/issues:search", "body": {"issue_id": "KAN-1688"}}, "revision": "06dfab70ab51c6abf4da0f9fe2c812f27aead28b"}
+{"item": "08-events", "isolated": "calendar_action", "direct": {"type": "read", "shortcut": "calendar"}, "revision": "06dfab70ab51c6abf4da0f9fe2c812f27aead28b"}
+{"item": "09-issue", "isolated": "jira_action", "direct": {"type": "read", "endpoint": "/jira/issues:search", "body": {"issue_id": "KAN-1695"}}, "revision": "06dfab70ab51c6abf4da0f9fe2c812f27aead28b"}
+{"item": "09-events", "isolated": "calendar_action", "direct": {"type": "read", "shortcut": "calendar"}, "revision": "06dfab70ab51c6abf4da0f9fe2c812f27aead28b"}
+{"item": "10-issue", "isolated": "jira_action", "direct": {"type": "read", "endpoint": "/jira/issues:search", "body": {"issue_id": "KAN-1702"}}, "revision": "06dfab70ab51c6abf4da0f9fe2c812f27aead28b"}
+{"item": "11-issue", "isolated": "jira_action", "direct": {"type": "read", "endpoint": "/jira/issues:search", "body": {"issue_id": "KAN-1709"}}, "revision": "06dfab70ab51c6abf4da0f9fe2c812f27aead28b"}
+{"item": "11-events", "isolated": "calendar_action", "direct": {"type": "read", "shortcut": "calendar"}, "revision": "06dfab70ab51c6abf4da0f9fe2c812f27aead28b"}
+{"item": "12-issue", "isolated": "jira_action", "direct": {"type": "read", "endpoint": "/jira/issues:search", "body": {"issue_id": "KAN-1716"}}, "revision": "06dfab70ab51c6abf4da0f9fe2c812f27aead28b"}

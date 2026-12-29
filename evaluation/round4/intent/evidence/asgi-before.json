@@ -1,0 +1,10 @@
+{
+  "model_sha256": "29a7fce9fcdf29e0268c98cfd9bab63f577505ef25e272c944bb265145cbfbe2",
+  "routes_sha256": "2a5028225d8d222edc1e3aab3bf4c5e00e2c39fae5545f90ee9ca08f95139b83",
+  "loader_sha256": "542c29476e408fce2dc6e0c142ff1d5b8c0ad32cced93c15225bab2e6852004e",
+  "cases": 576,
+  "prediction_differences": [],
+  "correct": 506,
+  "missing_key": 401,
+  "blank": 400
+}

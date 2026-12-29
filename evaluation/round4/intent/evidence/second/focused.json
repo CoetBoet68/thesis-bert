@@ -1,0 +1,10 @@
+{
+  "files": {
+    "contrast-training.txt": "60e9ccf5953e502cb28891d7f0ac7b29709e4b864ef3cacf031afbeeb613b8bc",
+    "followup.py": "78a53314a69fef0ede41ce8da6b99c4d37d580ef348fa3982beb4569d091fd10",
+    "second.md": "a7d5faeb93ad32e852725134dee8a69cdf4fca359795d7913146f3576b17dabb"
+  },
+  "recorded": "2026-12-27T11:29:34.311663+00:00",
+  "rows": 5000,
+  "sha256": "b0bb7fb6920e83b08623d9728c805c8fd5dcb7bc9a58e25bb43d4ed91b9032ec"
+}

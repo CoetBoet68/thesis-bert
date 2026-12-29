@@ -1,0 +1,65 @@
+{
+  "legacy": {
+    "n": 323,
+    "deployed": {
+      "correct": 217,
+      "read_to_action": 25,
+      "macro_f1": 0.6289661033962722
+    },
+    "focused": {
+      "correct": 295,
+      "read_to_action": 3,
+      "macro_f1": 0.8900349537710809
+    }
+  },
+  "outside": {
+    "n": 18,
+    "deployed": {
+      "forced": {
+        "jira_context": 14,
+        "jira_action": 1,
+        "calendar_context": 3
+      },
+      "high": 3
+    },
+    "focused": {
+      "forced": {
+        "jira_context": 18
+      },
+      "high": 15
+    }
+  },
+  "mapper_core": {
+    "n": 384,
+    "deployed": {
+      "correct": 288,
+      "read_to_action": 57
+    },
+    "focused": {
+      "correct": 365,
+      "read_to_action": 18
+    }
+  },
+  "mapper_hard": {
+    "n": 96,
+    "deployed": {
+      "correct": 26,
+      "read_to_action": 48
+    },
+    "focused": {
+      "correct": 74,
+      "read_to_action": 20
+    }
+  },
+  "system": {
+    "n": 108,
+    "deployed": {
+      "correct": 74,
+      "read_to_action": 5
+    },
+    "focused": {
+      "correct": 94,
+      "read_to_action": 14
+    }
+  }
+}

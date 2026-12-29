@@ -1,0 +1,7 @@
+{
+  "purpose": "Paired interpretation stress test. Both variants of a pair must be correct. Diagnostic only.",
+  "recorded": "2026-12-27T11:26:43.617042+00:00",
+  "sha256": "74560f79727cf919af0d518ca9ad059f978d10b60a7da33ede0fe58a09e946bd",
+  "size": 288,
+  "source_sha256": "a2832aecf74cf3efd8b263d9b10f46577101abf7dc3e7be1f9810962a3ef3221"
+}

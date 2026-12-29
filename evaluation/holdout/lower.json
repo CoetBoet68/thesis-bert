@@ -1,0 +1,46 @@
+{
+  "seed": 2609,
+  "learning_rate": 2e-05,
+  "training": 9463,
+  "validation": 1429,
+  "device": "mps",
+  "parameters": 22715526,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3583952022426466,
+      "validation_loss": 0.5382589947268044,
+      "seconds": 42.61673854198307,
+      "validation_f1": 0.9292062813404961
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2373220502210636,
+      "validation_loss": 0.14073158023739463,
+      "seconds": 71.2992784579983,
+      "validation_f1": 0.9814877154091267
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.058985834514333875,
+      "validation_loss": 0.10730476596342507,
+      "seconds": 102.54271320800763,
+      "validation_f1": 0.9848432870731326
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.03637233233797957,
+      "validation_loss": 0.09952121769176488,
+      "seconds": 141.8780481669819,
+      "validation_f1": 0.9837726274556354
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.03237975151264792,
+      "validation_loss": 0.09947661207460956,
+      "seconds": 171.9017688750173,
+      "validation_f1": 0.9832123048170254
+    }
+  ],
+  "selected": 3
+}

@@ -1,0 +1,5 @@
+{
+  "numpy": "2.5.5",
+  "script_sha256": "1699dc4ba0497ad9863613b3ec8fa5c512bd9e380b8c7f7ffb27552cf92f4247",
+  "sklearn": "1.10.0"
+}

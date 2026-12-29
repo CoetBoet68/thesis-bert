@@ -1,0 +1,101 @@
+{
+  "components": 119,
+  "conflicting_keys": 0,
+  "cross_template_pairs": 7,
+  "near_pairs": 87,
+  "partitions": {
+    "test": {
+      "groups": 25,
+      "groups_per_label": {
+        "calendar_action": 2,
+        "calendar_context": 8,
+        "github_action": 2,
+        "github_context": 5,
+        "jira_action": 4,
+        "jira_context": 4
+      },
+      "rows": 961,
+      "rows_per_label": {
+        "calendar_action": 187,
+        "calendar_context": 31,
+        "github_action": 201,
+        "github_context": 152,
+        "jira_action": 190,
+        "jira_context": 200
+      }
+    },
+    "train": {
+      "groups": 69,
+      "groups_per_label": {
+        "calendar_action": 5,
+        "calendar_context": 22,
+        "github_action": 6,
+        "github_context": 15,
+        "jira_action": 11,
+        "jira_context": 10
+      },
+      "rows": 2805,
+      "rows_per_label": {
+        "calendar_action": 491,
+        "calendar_context": 93,
+        "github_action": 599,
+        "github_context": 454,
+        "jira_action": 570,
+        "jira_context": 598
+      }
+    },
+    "validation": {
+      "groups": 25,
+      "groups_per_label": {
+        "calendar_action": 2,
+        "calendar_context": 8,
+        "github_action": 2,
+        "github_context": 5,
+        "jira_action": 4,
+        "jira_context": 4
+      },
+      "rows": 932,
+      "rows_per_label": {
+        "calendar_action": 162,
+        "calendar_context": 31,
+        "github_action": 200,
+        "github_context": 151,
+        "jira_action": 190,
+        "jira_context": 198
+      }
+    }
+  },
+  "reconstructed": {
+    "exact_texts": 4698,
+    "labels": {
+      "calendar_action": 1002,
+      "calendar_context": 999,
+      "github_action": 1000,
+      "github_context": 1000,
+      "jira_action": 1000,
+      "jira_context": 1000
+    },
+    "normalised_excess": 1303,
+    "normalised_texts": 4698,
+    "records": 6001
+  },
+  "repaired_labels": {
+    "github_context": 111
+  },
+  "strict_two_fields": {
+    "exact_texts": 4624,
+    "labels": {
+      "calendar_action": 1002,
+      "calendar_context": 999,
+      "github_action": 1000,
+      "github_context": 889,
+      "jira_action": 1000,
+      "jira_context": 1000
+    },
+    "normalised_excess": 1266,
+    "normalised_texts": 4624,
+    "records": 5890
+  },
+  "templates": 120,
+  "unique": 4698
+}

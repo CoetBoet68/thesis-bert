@@ -1,0 +1,58 @@
+{
+  "checkpoint_sha256": "d1c6518b922900203ca02497cb0f5a2f8f937d1119ad050bf69324b4181dea8b",
+  "device": "mps",
+  "epoch": 4,
+  "finished": "2026-12-27T11:35:53.153647+00:00",
+  "initialisation": {
+    "error_msgs": [],
+    "mismatched_keys": [],
+    "missing_keys": [
+      "classifier.bias",
+      "classifier.weight"
+    ],
+    "unexpected_keys": [
+      "cls.predictions.bias",
+      "cls.predictions.decoder.bias",
+      "cls.predictions.decoder.weight",
+      "cls.predictions.transform.LayerNorm.bias",
+      "cls.predictions.transform.LayerNorm.weight",
+      "cls.predictions.transform.dense.bias",
+      "cls.predictions.transform.dense.weight",
+      "cls.seq_relationship.bias",
+      "cls.seq_relationship.weight"
+    ]
+  },
+  "inputs": {
+    "config.json": "72f6d3ca03071e48b789225880c29f24ff12873cf981f94577fb7fa031eb71f8",
+    "pytorch_model.bin": "916bbdfc8e404b2a2322a42efeea2375945c70d97c576f6bb0be8b3590816b5c",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "lr": 2e-05,
+  "max_train_tokens": 33,
+  "name": "fresh",
+  "plan_sha256": "b5189f2bd17e7c4345bfbb204e6ca407756118c042dd2c9d09952b9787ea9228",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.13",
+  "revision": "ce27ec2944bd32b66ed837edb9c77eb7301b8ecc",
+  "seed": 42,
+  "split_sha256": "84f7e4e8fa138c58d0b460a2d2909d562923666a680b032727be823b34bc35ec",
+  "started": "2026-12-27T11:29:42.672227+00:00",
+  "stopped_after": 5,
+  "test": {
+    "accuracy": 0.9979188345473465,
+    "loss": 0.006634294521063566,
+    "macro_f1": 0.9959679337828179,
+    "max_tokens": 27
+  },
+  "torch": "2.10.0",
+  "trainable_parameters": 41376262,
+  "trainer_sha256": "921eea9bbf1b6ac9473d05964e91cdcf035aabae893f1b179247e2f83875777d",
+  "transformers": "4.57.6",
+  "validation": {
+    "accuracy": 0.9871244635193133,
+    "loss": 0.04649893194437027,
+    "macro_f1": 0.9650836445671427,
+    "max_tokens": 29
+  },
+  "validation_f1": 0.9650836445671427
+}

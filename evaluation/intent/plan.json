@@ -1,0 +1,23 @@
+{
+  "frozen_split": "34d03cbc830bde3e46938f22ba47863e3a8c3e7a357344f09a2b670403150d41",
+  "primary": "Fresh BERT-medium seed 42, learning rate 2e-5, versus a linear SVM on word 1-2 gram TF-IDF. Primary endpoint is test macro F1 across six intents. Accuracy secondary.",
+  "controls": "Majority class, fixed keyword rules, deployed BERT checkpoint with unknown data overlap, no model selection on test.",
+  "inference": "10000 paired, within-label bootstrap draws of template components. Two-sided primary randomisation test swaps paired predictions by component. Enumerate if at most 18 differing groups, otherwise 50000 random draws. Seed 31071.",
+  "bert": {
+    "batch_size": 32, "max_length": 48, "max_epochs": 5, "patience": 2,
+    "weight_decay": 0.01, "clip_norm": 1.0, "warmup_fraction": 0.1,
+    "scheduler": "cosine",
+    "selection": "maximum validation macro F1, first tied epoch",
+    "experiments": {
+      "fresh": [42, 0.00002],
+      "lower": [42, 0.00001],
+      "higher": [42, 0.00005],
+      "replicate1": [17, 0.00002],
+      "replicate2": [71, 0.00002]
+    },
+    "sensitivity": "Lower and higher learning rates use validation only. Fixed seed repeats use the primary hyperparameters. Log any compute limits."
+  },
+  "replay": "Five nested group orderings, seeds 42, 17, 71, 91 and 137. Start at one fifth of each label's training groups rounded up and increase to two fifths, three fifths, four fifths and all. Refit the fixed TF-IDF SVM on all revealed training labels and separately on the initial set plus errors from each incoming batch. No validation or test labels enter any fit.",
+  "human": "Draw 15 test prompts per source label before inference, shuffled and blinded. Two independent annotators can mark one of six intents, ambiguous or outside scope. No simulated human labels.",
+  "diagnostic": "Recreate a stratified random 75:25 split with seed 42, both strict and reconstructed CSV. Measure leakage only. This cannot recover a historical partition."
+}
